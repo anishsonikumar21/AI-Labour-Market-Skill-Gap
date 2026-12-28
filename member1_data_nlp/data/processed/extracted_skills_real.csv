@@ -1,0 +1,1840 @@
+job_id,skill_id,skill_name,category,matched_phrase,extraction_method
+33b9ed422530,SK001,Python,Programming,Python,Dictionary Matching
+593f1ee6cb62,SK002,SQL,Database,SQL,Dictionary Matching
+c739f7a82445,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+f179019c9dc2,SK001,Python,Programming,Python,Dictionary Matching
+f179019c9dc2,SK002,SQL,Database,SQL,Dictionary Matching
+feb8f548cba0,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+724d5a2a544f,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+e659454b9b42,SK001,Python,Programming,Python,Dictionary Matching
+424a6019407c,SK002,SQL,Database,SQL,Dictionary Matching
+424a6019407c,SK012,JavaScript,Programming,js,Dictionary Matching
+81e40acf8dfe,SK009,Networking,Networking,Networking,Dictionary Matching
+3a4b38027657,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+59fb2aaa214a,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+fb35a0304166,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+07a855905a37,SK001,Python,Programming,Python,Dictionary Matching
+07a855905a37,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+0f24cdd6752a,SK002,SQL,Database,SQL,Dictionary Matching
+0f24cdd6752a,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+1607362189e3,SK012,JavaScript,Programming,js,Dictionary Matching
+1a5092802001,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+1a5092802001,SK007,AWS,Cloud,AWS,Dictionary Matching
+28fc50980406,SK002,SQL,Database,mysql,Dictionary Matching
+2bdf3c292d8b,SK007,AWS,Cloud,AWS,Dictionary Matching
+2bdf3c292d8b,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+2bdf3c292d8b,SK009,Networking,Networking,Networking,Dictionary Matching
+30ff65949342,SK011,CSS,Web Development,CSS,Dictionary Matching
+30ff65949342,SK012,JavaScript,Programming,js,Dictionary Matching
+398a8e58ba87,SK002,SQL,Database,SQL,Dictionary Matching
+3b93a64cc403,SK007,AWS,Cloud,AWS,Dictionary Matching
+3ca903f5f4bf,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+4c38ea8fcf5d,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+568ea9d18b12,SK001,Python,Programming,Python,Dictionary Matching
+5a7d71ae73fb,SK001,Python,Programming,Python,Dictionary Matching
+6ef204f35f10,SK002,SQL,Database,SQL,Dictionary Matching
+7520591593f4,SK002,SQL,Database,mysql,Dictionary Matching
+7c5561d26664,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+7cb559eba518,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+7eeda8b7f4f6,SK001,Python,Programming,Python,Dictionary Matching
+875d5e39f83b,SK007,AWS,Cloud,AWS,Dictionary Matching
+898bc0dcab46,SK001,Python,Programming,Python,Dictionary Matching
+898bc0dcab46,SK012,JavaScript,Programming,javascript,Dictionary Matching
+8af701251a36,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+93276ca1de22,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+9b58cd3017b5,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+9f08c53cd0a7,SK002,SQL,Database,SQL,Dictionary Matching
+a3408e5c0446,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+a3408e5c0446,SK007,AWS,Cloud,AWS,Dictionary Matching
+a706149084d8,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+a892be403542,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+abd5d12234fe,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+ac23ddff09d1,SK001,Python,Programming,Python,Dictionary Matching
+ac23ddff09d1,SK002,SQL,Database,SQL,Dictionary Matching
+ac23ddff09d1,SK007,AWS,Cloud,AWS,Dictionary Matching
+ac23ddff09d1,SK012,JavaScript,Programming,js,Dictionary Matching
+b1f1ab76632f,SK012,JavaScript,Programming,javascript,Dictionary Matching
+bcb00d313780,SK002,SQL,Database,SQL,Dictionary Matching
+c29567974ed0,SK007,AWS,Cloud,AWS,Dictionary Matching
+c29567974ed0,SK012,JavaScript,Programming,js,Dictionary Matching
+c39ba5bdd791,SK010,HTML,Web Development,HTML,Dictionary Matching
+c39ba5bdd791,SK011,CSS,Web Development,CSS,Dictionary Matching
+c39ba5bdd791,SK012,JavaScript,Programming,javascript,Dictionary Matching
+c5cbc8f7cbec,SK002,SQL,Database,SQL,Dictionary Matching
+c5cbc8f7cbec,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+c7284cacdcd9,SK002,SQL,Database,SQL,Dictionary Matching
+d511ca9ddba7,SK001,Python,Programming,Python,Dictionary Matching
+d511ca9ddba7,SK002,SQL,Database,SQL,Dictionary Matching
+d996b6d39b05,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+d9b1797daf6a,SK002,SQL,Database,SQL,Dictionary Matching
+d9b1797daf6a,SK012,JavaScript,Programming,javascript,Dictionary Matching
+df22c4f2bc6f,SK001,Python,Programming,Python,Dictionary Matching
+f3c16dec6ebd,SK001,Python,Programming,Python,Dictionary Matching
+f4f99269269a,SK007,AWS,Cloud,AWS,Dictionary Matching
+f981beac40c4,SK001,Python,Programming,Python,Dictionary Matching
+f981beac40c4,SK002,SQL,Database,SQL,Dictionary Matching
+f981beac40c4,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+f981beac40c4,SK007,AWS,Cloud,AWS,Dictionary Matching
+fd30f53105b6,SK002,SQL,Database,SQL,Dictionary Matching
+fd30f53105b6,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+84dc2ce51eb8,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+fed9d5b4736e,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+200fbeb351c2,SK007,AWS,Cloud,AWS,Dictionary Matching
+d7f3b3375bd8,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+eed129153586,SK001,Python,Programming,Python,Dictionary Matching
+eed129153586,SK002,SQL,Database,SQL,Dictionary Matching
+7e74a4e2d5c6,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+a0d0ebccb5c8,SK012,JavaScript,Programming,js,Dictionary Matching
+b3ea238a0300,SK001,Python,Programming,Python,Dictionary Matching
+b3ea238a0300,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+b3ea238a0300,SK007,AWS,Cloud,AWS,Dictionary Matching
+babb9e506fb6,SK001,Python,Programming,Python,Dictionary Matching
+babb9e506fb6,SK013,Scikit-learn,AI/ML,Scikit-learn,Dictionary Matching
+015d6d68446c,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+231838b835d2,SK001,Python,Programming,Python,Dictionary Matching
+231838b835d2,SK002,SQL,Database,SQL,Dictionary Matching
+231838b835d2,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+37831bd05a9d,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+580b47d65026,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+afccf53d355b,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+8f655d71cfd1,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+2fdd1b51d5d3,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+b01cb5e2c5d6,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+b01cb5e2c5d6,SK009,Networking,Networking,Networking,Dictionary Matching
+1481464eb50b,SK010,HTML,Web Development,HTML,Dictionary Matching
+1481464eb50b,SK011,CSS,Web Development,CSS,Dictionary Matching
+14f8fd638b73,SK001,Python,Programming,Python,Dictionary Matching
+14f8fd638b73,SK007,AWS,Cloud,AWS,Dictionary Matching
+152c17ee19f0,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+1535ac29a11f,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+2f61e40a1b66,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+39b93ade7550,SK002,SQL,Database,SQL,Dictionary Matching
+429e370dc87a,SK002,SQL,Database,SQL,Dictionary Matching
+456023dad30e,SK010,HTML,Web Development,HTML,Dictionary Matching
+456023dad30e,SK011,CSS,Web Development,CSS,Dictionary Matching
+461db134f18e,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+469bf2d18211,SK001,Python,Programming,Python,Dictionary Matching
+469bf2d18211,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+5e674a642205,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+661ac2e22f78,SK009,Networking,Networking,Networking,Dictionary Matching
+6809fbff1305,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+8a5cbcef4af7,SK005,Data Visualization,Data Analytics,Data Visualization,Dictionary Matching
+948df6e578fe,SK002,SQL,Database,mysql,Dictionary Matching
+948df6e578fe,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+95f6a1520161,SK002,SQL,Database,SQL,Dictionary Matching
+95f6a1520161,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+97cd30dbc046,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+aa430cebee82,SK001,Python,Programming,Python,Dictionary Matching
+aa430cebee82,SK002,SQL,Database,SQL,Dictionary Matching
+ab671211ae3c,SK002,SQL,Database,SQL,Dictionary Matching
+aeef4500c04a,SK005,Data Visualization,Data Analytics,Data Visualization,Dictionary Matching
+aeef4500c04a,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+b805ef3ed79f,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+b9b5a727d85a,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+ccb4cb02ae8b,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+d57a4a1b50e9,SK001,Python,Programming,Python,Dictionary Matching
+d57a4a1b50e9,SK002,SQL,Database,SQL,Dictionary Matching
+d57a4a1b50e9,SK007,AWS,Cloud,AWS,Dictionary Matching
+d7a111d8f61a,SK009,Networking,Networking,Networking,Dictionary Matching
+d982263a8329,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+daf550e806a5,SK001,Python,Programming,Python,Dictionary Matching
+e6e678132c5d,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+ec412e4f7c84,SK002,SQL,Database,SQL,Dictionary Matching
+ecb8bbbe6cdd,SK001,Python,Programming,Python,Dictionary Matching
+ecb8bbbe6cdd,SK002,SQL,Database,mysql,Dictionary Matching
+ecb8bbbe6cdd,SK010,HTML,Web Development,HTML,Dictionary Matching
+ecb8bbbe6cdd,SK011,CSS,Web Development,CSS,Dictionary Matching
+ecb8bbbe6cdd,SK012,JavaScript,Programming,js,Dictionary Matching
+fe987364c915,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+03bb8ce8c468,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+08f8735fc44d,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+09aea466b628,SK002,SQL,Database,mysql,Dictionary Matching
+09aea466b628,SK007,AWS,Cloud,AWS,Dictionary Matching
+09aea466b628,SK012,JavaScript,Programming,js,Dictionary Matching
+09e3d6deee77,SK007,AWS,Cloud,AWS,Dictionary Matching
+09e3d6deee77,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+09e3d6deee77,SK009,Networking,Networking,Networking,Dictionary Matching
+0be9e9d3510b,SK002,SQL,Database,mysql,Dictionary Matching
+0d7b7a125f54,SK001,Python,Programming,Python,Dictionary Matching
+0d7b7a125f54,SK002,SQL,Database,SQL,Dictionary Matching
+0d7b7a125f54,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+11e72fe6a255,SK001,Python,Programming,Python,Dictionary Matching
+11e72fe6a255,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+13ab92541377,SK001,Python,Programming,Python,Dictionary Matching
+13ab92541377,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+18932b208496,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+1bdfcb8fa0c5,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+1e8a10f93e42,SK002,SQL,Database,SQL,Dictionary Matching
+1e8a10f93e42,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+1e8a10f93e42,SK010,HTML,Web Development,HTML,Dictionary Matching
+1e8a10f93e42,SK012,JavaScript,Programming,javascript,Dictionary Matching
+225109ac5215,SK002,SQL,Database,SQL,Dictionary Matching
+225109ac5215,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+2377e9cade0d,SK002,SQL,Database,SQL,Dictionary Matching
+27850ffd94da,SK001,Python,Programming,Python,Dictionary Matching
+27850ffd94da,SK002,SQL,Database,SQL,Dictionary Matching
+27850ffd94da,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+28fd92cebf69,SK001,Python,Programming,Python,Dictionary Matching
+28fd92cebf69,SK007,AWS,Cloud,AWS,Dictionary Matching
+293a7dc0f258,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+3579f5e2fc29,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+3b294996ea9d,SK010,HTML,Web Development,HTML,Dictionary Matching
+3b294996ea9d,SK011,CSS,Web Development,CSS,Dictionary Matching
+3b294996ea9d,SK012,JavaScript,Programming,javascript,Dictionary Matching
+3c6bb586ff91,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+3d0dcca05e94,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+3f53c2f8c875,SK001,Python,Programming,Python,Dictionary Matching
+3f53c2f8c875,SK002,SQL,Database,SQL,Dictionary Matching
+3f53c2f8c875,SK012,JavaScript,Programming,javascript,Dictionary Matching
+40d44e2126b9,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+480420ff15d3,SK002,SQL,Database,SQL,Dictionary Matching
+480420ff15d3,SK012,JavaScript,Programming,js,Dictionary Matching
+4d1df69c0795,SK002,SQL,Database,SQL,Dictionary Matching
+4d1df69c0795,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+4dab63d44379,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+4f44aaa083a4,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+51fde61f7fb7,SK001,Python,Programming,Python,Dictionary Matching
+52159fbcbab3,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+52d304e40d6f,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+54e2f408a6fe,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+54f74795237b,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+59ed9d6acef6,SK001,Python,Programming,Python,Dictionary Matching
+59ed9d6acef6,SK002,SQL,Database,mysql,Dictionary Matching
+59ed9d6acef6,SK007,AWS,Cloud,AWS,Dictionary Matching
+59ed9d6acef6,SK012,JavaScript,Programming,js,Dictionary Matching
+5bf3492967bc,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+5bf3492967bc,SK009,Networking,Networking,Networking,Dictionary Matching
+62259fa6fcde,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+737f919de054,SK002,SQL,Database,mysql,Dictionary Matching
+737f919de054,SK007,AWS,Cloud,AWS,Dictionary Matching
+737f919de054,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+737f919de054,SK010,HTML,Web Development,HTML,Dictionary Matching
+737f919de054,SK012,JavaScript,Programming,js,Dictionary Matching
+743d7419a6b9,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+763d2d08c98a,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+7a0cd235fc8f,SK007,AWS,Cloud,AWS,Dictionary Matching
+82803f012309,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+83c283b5ddb2,SK002,SQL,Database,SQL,Dictionary Matching
+83c283b5ddb2,SK012,JavaScript,Programming,javascript,Dictionary Matching
+85c347b4d151,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+89b16bcb8c10,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+8caf78efd923,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+8d1c10d6644d,SK001,Python,Programming,Python,Dictionary Matching
+8d1c10d6644d,SK002,SQL,Database,SQL,Dictionary Matching
+8d3374427767,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+95a5f4a5c894,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+96e54b5315ce,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+9a5195615bdd,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+9be6b6fce3f9,SK001,Python,Programming,Python,Dictionary Matching
+9be6b6fce3f9,SK012,JavaScript,Programming,javascript,Dictionary Matching
+a321013188b3,SK001,Python,Programming,Python,Dictionary Matching
+a321013188b3,SK007,AWS,Cloud,AWS,Dictionary Matching
+a321013188b3,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+a321013188b3,SK010,HTML,Web Development,HTML,Dictionary Matching
+a59435fef51e,SK001,Python,Programming,Python,Dictionary Matching
+a5f35d68e2e7,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+a7b58c58b38e,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+ac270f27b2a2,SK001,Python,Programming,Python,Dictionary Matching
+ac270f27b2a2,SK002,SQL,Database,SQL,Dictionary Matching
+ac270f27b2a2,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+ad2303ebd95f,SK001,Python,Programming,Python,Dictionary Matching
+ad2303ebd95f,SK007,AWS,Cloud,AWS,Dictionary Matching
+ad2303ebd95f,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+af6cc44d38d3,SK010,HTML,Web Development,HTML,Dictionary Matching
+af6cc44d38d3,SK011,CSS,Web Development,CSS,Dictionary Matching
+b01d36878c94,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+b32f42f9b3cc,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+b932700f24a6,SK002,SQL,Database,SQL,Dictionary Matching
+bc58e8c9df83,SK009,Networking,Networking,Networking,Dictionary Matching
+c5b0cdbe6a66,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+c5cca0af4c40,SK007,AWS,Cloud,AWS,Dictionary Matching
+ce47518805cb,SK007,AWS,Cloud,AWS,Dictionary Matching
+d05e205d757c,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+d0649c8ad7d9,SK010,HTML,Web Development,HTML,Dictionary Matching
+d0649c8ad7d9,SK011,CSS,Web Development,CSS,Dictionary Matching
+d0649c8ad7d9,SK012,JavaScript,Programming,javascript,Dictionary Matching
+d3e59d65493e,SK002,SQL,Database,SQL,Dictionary Matching
+d3e59d65493e,SK012,JavaScript,Programming,javascript,Dictionary Matching
+dbba5b2b9dfc,SK009,Networking,Networking,Networking,Dictionary Matching
+e49d549bf169,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+ec3623c25e7e,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+f3e58ac3256a,SK001,Python,Programming,Python,Dictionary Matching
+f3e58ac3256a,SK007,AWS,Cloud,AWS,Dictionary Matching
+f3e58ac3256a,SK009,Networking,Networking,Networking,Dictionary Matching
+f5d71739e454,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+f86c64c1e558,SK002,SQL,Database,SQL,Dictionary Matching
+f86c64c1e558,SK007,AWS,Cloud,AWS,Dictionary Matching
+f86c64c1e558,SK010,HTML,Web Development,HTML,Dictionary Matching
+f86c64c1e558,SK011,CSS,Web Development,CSS,Dictionary Matching
+f86c64c1e558,SK012,JavaScript,Programming,js,Dictionary Matching
+fcdddccdcca5,SK001,Python,Programming,Python,Dictionary Matching
+fcdddccdcca5,SK002,SQL,Database,SQL,Dictionary Matching
+fcdddccdcca5,SK007,AWS,Cloud,AWS,Dictionary Matching
+fcdddccdcca5,SK013,Scikit-learn,AI/ML,Scikit-learn,Dictionary Matching
+72c0b2ed9e67,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+2d4c39fbd971,SK001,Python,Programming,Python,Dictionary Matching
+2d4c39fbd971,SK007,AWS,Cloud,AWS,Dictionary Matching
+391a2b7210d5,SK001,Python,Programming,Python,Dictionary Matching
+391a2b7210d5,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+391a2b7210d5,SK007,AWS,Cloud,AWS,Dictionary Matching
+391a2b7210d5,SK013,Scikit-learn,AI/ML,Scikit-learn,Dictionary Matching
+991e7d96363d,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+28defe9aa2ae,SK001,Python,Programming,Python,Dictionary Matching
+28defe9aa2ae,SK002,SQL,Database,SQL,Dictionary Matching
+28defe9aa2ae,SK005,Data Visualization,Data Analytics,Data Visualization,Dictionary Matching
+28defe9aa2ae,SK007,AWS,Cloud,AWS,Dictionary Matching
+bfa149145ffe,SK001,Python,Programming,Python,Dictionary Matching
+92018cd17a99,SK007,AWS,Cloud,AWS,Dictionary Matching
+92018cd17a99,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+92018cd17a99,SK009,Networking,Networking,Networking,Dictionary Matching
+24b749e79103,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+24b749e79103,SK007,AWS,Cloud,AWS,Dictionary Matching
+664ebc5d8c0a,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+6933ceac3b0f,SK002,SQL,Database,mysql,Dictionary Matching
+6933ceac3b0f,SK011,CSS,Web Development,CSS,Dictionary Matching
+6933ceac3b0f,SK012,JavaScript,Programming,js,Dictionary Matching
+054f2ab6a668,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+121cc3e5ca8e,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+1435bb5c60df,SK002,SQL,Database,SQL,Dictionary Matching
+1435bb5c60df,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+193a6edf5ead,SK001,Python,Programming,Python,Dictionary Matching
+193a6edf5ead,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+2d3e838ed3c7,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+354831737f33,SK001,Python,Programming,Python,Dictionary Matching
+354831737f33,SK007,AWS,Cloud,AWS,Dictionary Matching
+354831737f33,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+354831737f33,SK010,HTML,Web Development,HTML,Dictionary Matching
+3b180fe32f79,SK001,Python,Programming,Python,Dictionary Matching
+3b180fe32f79,SK007,AWS,Cloud,AWS,Dictionary Matching
+3b180fe32f79,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+3b180fe32f79,SK010,HTML,Web Development,HTML,Dictionary Matching
+41675f3bfd51,SK010,HTML,Web Development,HTML,Dictionary Matching
+41675f3bfd51,SK011,CSS,Web Development,CSS,Dictionary Matching
+41675f3bfd51,SK012,JavaScript,Programming,js,Dictionary Matching
+58aa3625e050,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+65bfec72e3b0,SK001,Python,Programming,Python,Dictionary Matching
+65bfec72e3b0,SK002,SQL,Database,SQL,Dictionary Matching
+69ccc8bdd6c7,SK007,AWS,Cloud,AWS,Dictionary Matching
+861adc8f967b,SK010,HTML,Web Development,HTML,Dictionary Matching
+861adc8f967b,SK011,CSS,Web Development,CSS,Dictionary Matching
+861adc8f967b,SK012,JavaScript,Programming,javascript,Dictionary Matching
+946073814a7b,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+9738fc39403b,SK001,Python,Programming,Python,Dictionary Matching
+9738fc39403b,SK002,SQL,Database,mysql,Dictionary Matching
+9738fc39403b,SK007,AWS,Cloud,AWS,Dictionary Matching
+9c749d524d6c,SK002,SQL,Database,SQL,Dictionary Matching
+9c749d524d6c,SK010,HTML,Web Development,HTML,Dictionary Matching
+9c749d524d6c,SK011,CSS,Web Development,CSS,Dictionary Matching
+9c749d524d6c,SK012,JavaScript,Programming,javascript,Dictionary Matching
+9f1fc5c2b204,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+a134496a66c5,SK012,JavaScript,Programming,js,Dictionary Matching
+a139b3862a58,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+a8b13c3d001d,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+aae909dcabac,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+c0c4eb041f71,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+d2aa16719195,SK001,Python,Programming,Python,Dictionary Matching
+d2aa16719195,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+d65231fa237a,SK002,SQL,Database,SQL,Dictionary Matching
+a53441c16e58,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+202400349e0c,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+138a344a4bdc,SK001,Python,Programming,Python,Dictionary Matching
+138a344a4bdc,SK002,SQL,Database,mysql,Dictionary Matching
+138a344a4bdc,SK007,AWS,Cloud,AWS,Dictionary Matching
+138a344a4bdc,SK012,JavaScript,Programming,js,Dictionary Matching
+6c8044f6e35f,SK001,Python,Programming,Python,Dictionary Matching
+6c8044f6e35f,SK004,Deep Learning,AI/ML,Deep Learning,Dictionary Matching
+6c8044f6e35f,SK007,AWS,Cloud,AWS,Dictionary Matching
+cdbe152526e4,SK001,Python,Programming,Python,Dictionary Matching
+cdbe152526e4,SK007,AWS,Cloud,AWS,Dictionary Matching
+cdbe152526e4,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+a55d462e9ea8,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+b25912f272f3,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+44d5acbf27b2,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+a30ba96a41fd,SK002,SQL,Database,mysql,Dictionary Matching
+a30ba96a41fd,SK011,CSS,Web Development,CSS,Dictionary Matching
+a30ba96a41fd,SK012,JavaScript,Programming,js,Dictionary Matching
+b01f2108e7ca,SK001,Python,Programming,Python,Dictionary Matching
+b01f2108e7ca,SK007,AWS,Cloud,AWS,Dictionary Matching
+c995574e5cef,SK002,SQL,Database,mysql,Dictionary Matching
+6411aec08ae5,SK009,Networking,Networking,Networking,Dictionary Matching
+89544af92d9c,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+5b3ff2bc9f52,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+9f25cb92613b,SK001,Python,Programming,Python,Dictionary Matching
+9f25cb92613b,SK002,SQL,Database,SQL,Dictionary Matching
+9f25cb92613b,SK007,AWS,Cloud,AWS,Dictionary Matching
+2ef63867df29,SK002,SQL,Database,mysql,Dictionary Matching
+2ef63867df29,SK007,AWS,Cloud,AWS,Dictionary Matching
+2ef63867df29,SK010,HTML,Web Development,HTML,Dictionary Matching
+2ef63867df29,SK011,CSS,Web Development,CSS,Dictionary Matching
+2ef63867df29,SK012,JavaScript,Programming,js,Dictionary Matching
+9302eeb0b6b3,SK001,Python,Programming,Python,Dictionary Matching
+9302eeb0b6b3,SK002,SQL,Database,SQL,Dictionary Matching
+095f81e8451d,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+c6af65ca518f,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+e63c7156374b,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+e9689574ee3b,SK010,HTML,Web Development,HTML,Dictionary Matching
+e9689574ee3b,SK011,CSS,Web Development,CSS,Dictionary Matching
+e9689574ee3b,SK012,JavaScript,Programming,javascript,Dictionary Matching
+0fc70da7d55c,SK004,Deep Learning,AI/ML,Deep Learning,Dictionary Matching
+0fc70da7d55c,SK007,AWS,Cloud,AWS,Dictionary Matching
+149bc0ec3823,SK012,JavaScript,Programming,javascript,Dictionary Matching
+2820237f43e8,SK001,Python,Programming,Python,Dictionary Matching
+2820237f43e8,SK002,SQL,Database,SQL,Dictionary Matching
+2820237f43e8,SK005,Data Visualization,Data Analytics,Data Visualization,Dictionary Matching
+2cdbd54419ab,SK002,SQL,Database,SQL,Dictionary Matching
+2cdbd54419ab,SK005,Data Visualization,Data Analytics,Data Visualization,Dictionary Matching
+406648cdfc0d,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+42c965523fc3,SK002,SQL,Database,mysql,Dictionary Matching
+42c965523fc3,SK011,CSS,Web Development,CSS,Dictionary Matching
+42c965523fc3,SK012,JavaScript,Programming,javascript,Dictionary Matching
+460262d4f6fe,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+47a347cd2620,SK001,Python,Programming,Python,Dictionary Matching
+47a347cd2620,SK007,AWS,Cloud,AWS,Dictionary Matching
+47a347cd2620,SK009,Networking,Networking,Networking,Dictionary Matching
+4974e0a5205e,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+4d4eaba986d0,SK002,SQL,Database,mysql,Dictionary Matching
+4d4eaba986d0,SK007,AWS,Cloud,AWS,Dictionary Matching
+4d4eaba986d0,SK010,HTML,Web Development,HTML,Dictionary Matching
+4d4eaba986d0,SK011,CSS,Web Development,CSS,Dictionary Matching
+4d4eaba986d0,SK012,JavaScript,Programming,javascript,Dictionary Matching
+5c90634dedf1,SK004,Deep Learning,AI/ML,Deep Learning,Dictionary Matching
+5c90634dedf1,SK007,AWS,Cloud,AWS,Dictionary Matching
+6594afa2a300,SK001,Python,Programming,Python,Dictionary Matching
+6594afa2a300,SK002,SQL,Database,SQL,Dictionary Matching
+6594afa2a300,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+65befa391af4,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+741c6a5b3d23,SK007,AWS,Cloud,AWS,Dictionary Matching
+7557e7cdbc93,SK002,SQL,Database,SQL,Dictionary Matching
+ba32fb65871e,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+d2fadac1342c,SK002,SQL,Database,SQL,Dictionary Matching
+fbeb1e774f2a,SK001,Python,Programming,Python,Dictionary Matching
+fbeb1e774f2a,SK002,SQL,Database,SQL,Dictionary Matching
+fbeb1e774f2a,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+152aeeacf79a,SK002,SQL,Database,SQL,Dictionary Matching
+152aeeacf79a,SK012,JavaScript,Programming,javascript,Dictionary Matching
+9252fe0cd7dc,SK002,SQL,Database,SQL,Dictionary Matching
+9252fe0cd7dc,SK012,JavaScript,Programming,js,Dictionary Matching
+99297791fb17,SK001,Python,Programming,Python,Dictionary Matching
+99297791fb17,SK007,AWS,Cloud,AWS,Dictionary Matching
+ac3eff2e48bf,SK002,SQL,Database,SQL,Dictionary Matching
+ac3eff2e48bf,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+f3ce65b56193,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+05bb3e4ff30e,SK002,SQL,Database,SQL,Dictionary Matching
+05bb3e4ff30e,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+113f2454655b,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+14c3923e69d3,SK001,Python,Programming,Python,Dictionary Matching
+17e3c2209b58,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+33a22f80c666,SK002,SQL,Database,SQL,Dictionary Matching
+33a22f80c666,SK010,HTML,Web Development,HTML,Dictionary Matching
+33a22f80c666,SK011,CSS,Web Development,CSS,Dictionary Matching
+33a22f80c666,SK012,JavaScript,Programming,javascript,Dictionary Matching
+3467012278b0,SK002,SQL,Database,SQL,Dictionary Matching
+425699bf0ed0,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+4418d68c4e5c,SK005,Data Visualization,Data Analytics,Data Visualization,Dictionary Matching
+4ba224409fb7,SK001,Python,Programming,Python,Dictionary Matching
+5b0c6a901795,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+5b0c6a901795,SK007,AWS,Cloud,AWS,Dictionary Matching
+5b0c6a901795,SK009,Networking,Networking,Networking,Dictionary Matching
+619bac1b8c92,SK009,Networking,Networking,Networking,Dictionary Matching
+6394f8afaa5e,SK007,AWS,Cloud,AWS,Dictionary Matching
+6aceb0e1c88e,SK001,Python,Programming,Python,Dictionary Matching
+6baee0952fb3,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+6eeabcb4be83,SK002,SQL,Database,SQL,Dictionary Matching
+7723ec5e3590,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+8707172d336a,SK001,Python,Programming,Python,Dictionary Matching
+8a8d2824ed32,SK007,AWS,Cloud,AWS,Dictionary Matching
+8a8d2824ed32,SK012,JavaScript,Programming,javascript,Dictionary Matching
+970a02c0a3e3,SK001,Python,Programming,Python,Dictionary Matching
+970a02c0a3e3,SK002,SQL,Database,SQL,Dictionary Matching
+991ccac730f4,SK009,Networking,Networking,Networking,Dictionary Matching
+9b5c86d37cce,SK001,Python,Programming,Python,Dictionary Matching
+a2c4a380428d,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+ac9cfbf5aad9,SK001,Python,Programming,Python,Dictionary Matching
+accaf74fb34e,SK001,Python,Programming,Python,Dictionary Matching
+accaf74fb34e,SK002,SQL,Database,SQL,Dictionary Matching
+accaf74fb34e,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+ad1178a0785e,SK010,HTML,Web Development,HTML,Dictionary Matching
+ad1178a0785e,SK011,CSS,Web Development,CSS,Dictionary Matching
+ad1178a0785e,SK012,JavaScript,Programming,js,Dictionary Matching
+af2ba4925742,SK001,Python,Programming,Python,Dictionary Matching
+af2ba4925742,SK007,AWS,Cloud,AWS,Dictionary Matching
+b0fdb248a471,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+b0fdb248a471,SK009,Networking,Networking,Networking,Dictionary Matching
+b4c49770b0a1,SK002,SQL,Database,SQL,Dictionary Matching
+be97f71cddc4,SK011,CSS,Web Development,CSS,Dictionary Matching
+d28f31c6d87f,SK010,HTML,Web Development,HTML,Dictionary Matching
+d28f31c6d87f,SK011,CSS,Web Development,CSS,Dictionary Matching
+d47d278b463f,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+d47d278b463f,SK007,AWS,Cloud,AWS,Dictionary Matching
+d95684e6637c,SK001,Python,Programming,Python,Dictionary Matching
+d95684e6637c,SK002,SQL,Database,SQL,Dictionary Matching
+dc011a004bec,SK002,SQL,Database,mysql,Dictionary Matching
+dd0c1783a91e,SK002,SQL,Database,SQL,Dictionary Matching
+dd0c1783a91e,SK007,AWS,Cloud,AWS,Dictionary Matching
+df48ab356630,SK001,Python,Programming,Python,Dictionary Matching
+df48ab356630,SK002,SQL,Database,mysql,Dictionary Matching
+df48ab356630,SK007,AWS,Cloud,AWS,Dictionary Matching
+df48ab356630,SK012,JavaScript,Programming,javascript,Dictionary Matching
+e4cdfefbc8aa,SK001,Python,Programming,Python,Dictionary Matching
+e5e9355dfdf4,SK001,Python,Programming,Python,Dictionary Matching
+ed35824afa0f,SK007,AWS,Cloud,AWS,Dictionary Matching
+eda5a514c5d9,SK001,Python,Programming,Python,Dictionary Matching
+fea002f2ad70,SK011,CSS,Web Development,CSS,Dictionary Matching
+fea002f2ad70,SK012,JavaScript,Programming,javascript,Dictionary Matching
+4be2bb5fdc4e,SK002,SQL,Database,SQL,Dictionary Matching
+4be2bb5fdc4e,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+9adb26680600,SK007,AWS,Cloud,AWS,Dictionary Matching
+9adb26680600,SK012,JavaScript,Programming,js,Dictionary Matching
+ab1f5d860247,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+bf251e4f18a8,SK002,SQL,Database,SQL,Dictionary Matching
+cd49b0cdb035,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+e4d142463b41,SK001,Python,Programming,Python,Dictionary Matching
+e4d142463b41,SK002,SQL,Database,mysql,Dictionary Matching
+856d2ff85e6e,SK002,SQL,Database,SQL,Dictionary Matching
+856d2ff85e6e,SK012,JavaScript,Programming,js,Dictionary Matching
+0be166599254,SK001,Python,Programming,Python,Dictionary Matching
+0be166599254,SK012,JavaScript,Programming,javascript,Dictionary Matching
+0cdcc832e76a,SK002,SQL,Database,SQL,Dictionary Matching
+0cdcc832e76a,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+0cdcc832e76a,SK012,JavaScript,Programming,js,Dictionary Matching
+3124fbcd8aeb,SK001,Python,Programming,Python,Dictionary Matching
+3124fbcd8aeb,SK002,SQL,Database,SQL,Dictionary Matching
+3124fbcd8aeb,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+3124fbcd8aeb,SK004,Deep Learning,AI/ML,Deep Learning,Dictionary Matching
+3124fbcd8aeb,SK007,AWS,Cloud,AWS,Dictionary Matching
+3124fbcd8aeb,SK012,JavaScript,Programming,js,Dictionary Matching
+5a94a1539832,SK002,SQL,Database,mysql,Dictionary Matching
+5a94a1539832,SK010,HTML,Web Development,HTML,Dictionary Matching
+5a94a1539832,SK011,CSS,Web Development,CSS,Dictionary Matching
+66917eb8b711,SK001,Python,Programming,Python,Dictionary Matching
+66917eb8b711,SK002,SQL,Database,SQL,Dictionary Matching
+66917eb8b711,SK007,AWS,Cloud,AWS,Dictionary Matching
+7cee7814d159,SK002,SQL,Database,SQL,Dictionary Matching
+7cee7814d159,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+895060087075,SK001,Python,Programming,Python,Dictionary Matching
+895060087075,SK004,Deep Learning,AI/ML,Deep Learning,Dictionary Matching
+8e882223a2b0,SK007,AWS,Cloud,AWS,Dictionary Matching
+8e882223a2b0,SK009,Networking,Networking,Networking,Dictionary Matching
+9f33209937b9,SK002,SQL,Database,SQL,Dictionary Matching
+b4b54596c88e,SK002,SQL,Database,SQL,Dictionary Matching
+b4b54596c88e,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+bcf19fa8857f,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+bcf19fa8857f,SK012,JavaScript,Programming,javascript,Dictionary Matching
+c3f2d873c7c6,SK002,SQL,Database,SQL,Dictionary Matching
+c3f2d873c7c6,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+d9a631ef86e2,SK002,SQL,Database,SQL,Dictionary Matching
+d9a631ef86e2,SK007,AWS,Cloud,AWS,Dictionary Matching
+d9a631ef86e2,SK012,JavaScript,Programming,js,Dictionary Matching
+e2f5134d736d,SK002,SQL,Database,SQL,Dictionary Matching
+e2f5134d736d,SK007,AWS,Cloud,AWS,Dictionary Matching
+e6acd721b331,SK001,Python,Programming,Python,Dictionary Matching
+ebf41ea6399d,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+ecc8f37d75bd,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+f07b2d9f1afa,SK009,Networking,Networking,Networking,Dictionary Matching
+005d147b0c79,SK007,AWS,Cloud,AWS,Dictionary Matching
+07d79a09f6d5,SK001,Python,Programming,Python,Dictionary Matching
+07d79a09f6d5,SK002,SQL,Database,SQL,Dictionary Matching
+07d79a09f6d5,SK007,AWS,Cloud,AWS,Dictionary Matching
+07d79a09f6d5,SK013,Scikit-learn,AI/ML,Scikit-learn,Dictionary Matching
+08fbed6f1bdc,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+094def1c08a0,SK012,JavaScript,Programming,javascript,Dictionary Matching
+0fa1e54c5c49,SK002,SQL,Database,SQL,Dictionary Matching
+0fa1e54c5c49,SK010,HTML,Web Development,HTML,Dictionary Matching
+0fa1e54c5c49,SK011,CSS,Web Development,CSS,Dictionary Matching
+103bad440fc2,SK001,Python,Programming,Python,Dictionary Matching
+103bad440fc2,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+1fe17f756fa0,SK002,SQL,Database,SQL,Dictionary Matching
+1fe17f756fa0,SK007,AWS,Cloud,AWS,Dictionary Matching
+291af689fb52,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+2a63ac9f2fdb,SK001,Python,Programming,Python,Dictionary Matching
+2a63ac9f2fdb,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+2b9b679e4b37,SK005,Data Visualization,Data Analytics,Data Visualization,Dictionary Matching
+2b9b679e4b37,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+351f3a2f8c40,SK001,Python,Programming,Python,Dictionary Matching
+3c50c9d593f9,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+3ca1e479e716,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+3eb6a86d7a4d,SK007,AWS,Cloud,AWS,Dictionary Matching
+4403e5c3ae1d,SK001,Python,Programming,Python,Dictionary Matching
+4403e5c3ae1d,SK012,JavaScript,Programming,javascript,Dictionary Matching
+4fd2b2c68a64,SK009,Networking,Networking,Networking,Dictionary Matching
+5075fd11af91,SK002,SQL,Database,mysql,Dictionary Matching
+5075fd11af91,SK010,HTML,Web Development,HTML,Dictionary Matching
+5075fd11af91,SK011,CSS,Web Development,CSS,Dictionary Matching
+5075fd11af91,SK012,JavaScript,Programming,javascript,Dictionary Matching
+518922bec155,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+52d6879b1257,SK001,Python,Programming,Python,Dictionary Matching
+53152012afc3,SK002,SQL,Database,SQL,Dictionary Matching
+53344fe8992d,SK012,JavaScript,Programming,javascript,Dictionary Matching
+5d057ccc5f97,SK001,Python,Programming,Python,Dictionary Matching
+5d057ccc5f97,SK002,SQL,Database,SQL,Dictionary Matching
+5d057ccc5f97,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+60c526679af8,SK002,SQL,Database,SQL,Dictionary Matching
+60c526679af8,SK012,JavaScript,Programming,js,Dictionary Matching
+60d4c85eb0ff,SK001,Python,Programming,Python,Dictionary Matching
+60d4c85eb0ff,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+616ea183f9f5,SK002,SQL,Database,mysql,Dictionary Matching
+70e4859eb448,SK007,AWS,Cloud,AWS,Dictionary Matching
+70e4859eb448,SK009,Networking,Networking,Networking,Dictionary Matching
+7121bd5a9325,SK011,CSS,Web Development,CSS,Dictionary Matching
+7121bd5a9325,SK012,JavaScript,Programming,js,Dictionary Matching
+71d08dcd0d7c,SK001,Python,Programming,Python,Dictionary Matching
+71d08dcd0d7c,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+71f699cb2926,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+751d946853f5,SK001,Python,Programming,Python,Dictionary Matching
+751d946853f5,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+751d946853f5,SK004,Deep Learning,AI/ML,Deep Learning,Dictionary Matching
+751d946853f5,SK007,AWS,Cloud,AWS,Dictionary Matching
+751d946853f5,SK013,Scikit-learn,AI/ML,Scikit-learn,Dictionary Matching
+75f5df8490f2,SK002,SQL,Database,mysql,Dictionary Matching
+75f5df8490f2,SK010,HTML,Web Development,HTML,Dictionary Matching
+75f5df8490f2,SK011,CSS,Web Development,CSS,Dictionary Matching
+75f5df8490f2,SK012,JavaScript,Programming,javascript,Dictionary Matching
+7a6a0824ece9,SK001,Python,Programming,Python,Dictionary Matching
+7a6a0824ece9,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+7a6a0824ece9,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+7ee55c9bcfb4,SK001,Python,Programming,Python,Dictionary Matching
+7ee55c9bcfb4,SK002,SQL,Database,mysql,Dictionary Matching
+7ee55c9bcfb4,SK007,AWS,Cloud,AWS,Dictionary Matching
+7ee55c9bcfb4,SK012,JavaScript,Programming,js,Dictionary Matching
+7f866b6f91aa,SK001,Python,Programming,Python,Dictionary Matching
+82e69c3791c2,SK002,SQL,Database,SQL,Dictionary Matching
+8319ff248f5e,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+90e9d19e4e0c,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+938be71e018b,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+99d29ed75d08,SK001,Python,Programming,Python,Dictionary Matching
+99d29ed75d08,SK002,SQL,Database,SQL,Dictionary Matching
+99d29ed75d08,SK012,JavaScript,Programming,javascript,Dictionary Matching
+9c8714777e34,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+9f876abe3ea9,SK007,AWS,Cloud,AWS,Dictionary Matching
+ad0001a7824e,SK001,Python,Programming,Python,Dictionary Matching
+ad0001a7824e,SK002,SQL,Database,SQL,Dictionary Matching
+adf68aeaa746,SK001,Python,Programming,Python,Dictionary Matching
+adf68aeaa746,SK002,SQL,Database,SQL,Dictionary Matching
+b2ab95485635,SK012,JavaScript,Programming,javascript,Dictionary Matching
+b9d729878191,SK001,Python,Programming,Python,Dictionary Matching
+b9d729878191,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+be8dc01f7e2d,SK001,Python,Programming,Python,Dictionary Matching
+be8dc01f7e2d,SK002,SQL,Database,SQL,Dictionary Matching
+bfdcd3132d3e,SK007,AWS,Cloud,AWS,Dictionary Matching
+c21b7571f415,SK002,SQL,Database,SQL,Dictionary Matching
+cfbccf20a415,SK007,AWS,Cloud,AWS,Dictionary Matching
+d97b22cc293d,SK001,Python,Programming,Python,Dictionary Matching
+d97b22cc293d,SK007,AWS,Cloud,AWS,Dictionary Matching
+f150ea2030fb,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+ff6c444049b9,SK001,Python,Programming,Python,Dictionary Matching
+ff6c444049b9,SK007,AWS,Cloud,AWS,Dictionary Matching
+ff6c444049b9,SK009,Networking,Networking,Networking,Dictionary Matching
+24858b0c0b37,SK001,Python,Programming,Python,Dictionary Matching
+42e0f78b0902,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+703e09e4e8b8,SK001,Python,Programming,Python,Dictionary Matching
+703e09e4e8b8,SK002,SQL,Database,SQL,Dictionary Matching
+8872241f917c,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+97d863bb6a67,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+9ec118473053,SK007,AWS,Cloud,AWS,Dictionary Matching
+d63765ff4b1d,SK001,Python,Programming,Python,Dictionary Matching
+d63765ff4b1d,SK002,SQL,Database,SQL,Dictionary Matching
+fb20e2a04183,SK002,SQL,Database,SQL,Dictionary Matching
+c7c1edc7d627,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+c7c1edc7d627,SK007,AWS,Cloud,AWS,Dictionary Matching
+c95711b6e3b7,SK002,SQL,Database,SQL,Dictionary Matching
+020fd019b394,SK010,HTML,Web Development,HTML,Dictionary Matching
+020fd019b394,SK011,CSS,Web Development,CSS,Dictionary Matching
+020fd019b394,SK012,JavaScript,Programming,javascript,Dictionary Matching
+9e34f80cdd6e,SK001,Python,Programming,Python,Dictionary Matching
+9e34f80cdd6e,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+9e34f80cdd6e,SK007,AWS,Cloud,AWS,Dictionary Matching
+a0b5fe4a3d01,SK007,AWS,Cloud,AWS,Dictionary Matching
+bc20571d4e79,SK002,SQL,Database,SQL,Dictionary Matching
+bc20571d4e79,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+cc5e94aa1991,SK002,SQL,Database,SQL,Dictionary Matching
+34117917cf46,SK002,SQL,Database,SQL,Dictionary Matching
+4ad0bcc37d75,SK002,SQL,Database,SQL,Dictionary Matching
+4ad0bcc37d75,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+a9305d676968,SK002,SQL,Database,SQL,Dictionary Matching
+a9305d676968,SK005,Data Visualization,Data Analytics,Data Visualization,Dictionary Matching
+ac75ea6d9828,SK002,SQL,Database,SQL,Dictionary Matching
+ac75ea6d9828,SK007,AWS,Cloud,AWS,Dictionary Matching
+adbc3b6c415d,SK001,Python,Programming,Python,Dictionary Matching
+adbc3b6c415d,SK002,SQL,Database,SQL,Dictionary Matching
+2e196188c2a0,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+4ad1e11baf6f,SK001,Python,Programming,Python,Dictionary Matching
+4ad1e11baf6f,SK002,SQL,Database,SQL,Dictionary Matching
+4ad1e11baf6f,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+4ad1e11baf6f,SK004,Deep Learning,AI/ML,Deep Learning,Dictionary Matching
+4ad1e11baf6f,SK007,AWS,Cloud,AWS,Dictionary Matching
+691d0624c72f,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+8fd9cd93e82c,SK007,AWS,Cloud,AWS,Dictionary Matching
+af323ec600b0,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+c224b5572b2f,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+19addfd71fb1,SK001,Python,Programming,Python,Dictionary Matching
+19addfd71fb1,SK002,SQL,Database,SQL,Dictionary Matching
+19addfd71fb1,SK012,JavaScript,Programming,js,Dictionary Matching
+68188a2885d7,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+68188a2885d7,SK009,Networking,Networking,Networking,Dictionary Matching
+7c864fcd4781,SK001,Python,Programming,Python,Dictionary Matching
+7c864fcd4781,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+7e141ed48e45,SK001,Python,Programming,Python,Dictionary Matching
+7e141ed48e45,SK002,SQL,Database,SQL,Dictionary Matching
+7e141ed48e45,SK007,AWS,Cloud,AWS,Dictionary Matching
+88d6fb6b2b32,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+95d0ecd20b73,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+a3a539c80379,SK001,Python,Programming,Python,Dictionary Matching
+c571ad660138,SK001,Python,Programming,Python,Dictionary Matching
+ef3faea9d71e,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+5f025716e5b0,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+b9450e6575d1,SK001,Python,Programming,Python,Dictionary Matching
+b9450e6575d1,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+b9450e6575d1,SK009,Networking,Networking,Networking,Dictionary Matching
+d741397ba05b,SK001,Python,Programming,Python,Dictionary Matching
+d741397ba05b,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+dc30184ff0ce,SK009,Networking,Networking,Networking,Dictionary Matching
+df0ded952816,SK001,Python,Programming,Python,Dictionary Matching
+df0ded952816,SK007,AWS,Cloud,AWS,Dictionary Matching
+35ecbcdb3457,SK012,JavaScript,Programming,js,Dictionary Matching
+6ede655c7f3e,SK002,SQL,Database,SQL,Dictionary Matching
+76e342d96e19,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+8d12a17276ce,SK001,Python,Programming,Python,Dictionary Matching
+8d12a17276ce,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+94e26cc218e9,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+34e61e5257e9,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+8133955aaee8,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+8d14055cb9d3,SK007,AWS,Cloud,amazon web services,Dictionary Matching
+8d14055cb9d3,SK010,HTML,Web Development,HTML,Dictionary Matching
+8d14055cb9d3,SK011,CSS,Web Development,CSS,Dictionary Matching
+8d14055cb9d3,SK012,JavaScript,Programming,javascript,Dictionary Matching
+05e18da04f9e,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+1d2fd4426496,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+31f9fe30b31c,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+36a75d177203,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+4c460020ffda,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+8078ca104f8c,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+b63218282282,SK001,Python,Programming,Python,Dictionary Matching
+b63218282282,SK007,AWS,Cloud,AWS,Dictionary Matching
+cd39e33cc6dd,SK009,Networking,Networking,Networking,Dictionary Matching
+e40d754e03b8,SK001,Python,Programming,Python,Dictionary Matching
+e40d754e03b8,SK002,SQL,Database,SQL,Dictionary Matching
+e40d754e03b8,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+ff28a49f19a9,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+42e37e9c1d4f,SK002,SQL,Database,SQL,Dictionary Matching
+d80f7efd6363,SK002,SQL,Database,SQL,Dictionary Matching
+da3d17bbefa3,SK002,SQL,Database,SQL,Dictionary Matching
+da3d17bbefa3,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+ec4c1bfa8f4c,SK002,SQL,Database,SQL,Dictionary Matching
+f1728da361ab,SK001,Python,Programming,Python,Dictionary Matching
+3a7261dad561,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+3e9507768108,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+4177e4971e7d,SK002,SQL,Database,SQL,Dictionary Matching
+4177e4971e7d,SK009,Networking,Networking,Networking,Dictionary Matching
+c6773011935f,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+cdf338dd66fe,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+d210c907948b,SK007,AWS,Cloud,AWS,Dictionary Matching
+df1aaf2cdf8c,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+ed0e08b00885,SK001,Python,Programming,Python,Dictionary Matching
+ed0e08b00885,SK002,SQL,Database,SQL,Dictionary Matching
+ed0e08b00885,SK007,AWS,Cloud,AWS,Dictionary Matching
+0a2c1f24e02e,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+0f1fd415abb3,SK007,AWS,Cloud,AWS,Dictionary Matching
+141b6df25af4,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+2040125128b0,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+2066779334ed,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+3269dd9dc14d,SK001,Python,Programming,Python,Dictionary Matching
+3269dd9dc14d,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+3269dd9dc14d,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+35ad774fe405,SK009,Networking,Networking,Networking,Dictionary Matching
+43e04cdd2bf2,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+4d10f82d3e4e,SK001,Python,Programming,Python,Dictionary Matching
+4d10f82d3e4e,SK002,SQL,Database,SQL,Dictionary Matching
+4d10f82d3e4e,SK005,Data Visualization,Data Analytics,Data Visualization,Dictionary Matching
+4d10f82d3e4e,SK013,Scikit-learn,AI/ML,Scikit-learn,Dictionary Matching
+607757065e8b,SK002,SQL,Database,SQL,Dictionary Matching
+607757065e8b,SK007,AWS,Cloud,AWS,Dictionary Matching
+607757065e8b,SK009,Networking,Networking,Networking,Dictionary Matching
+747f889b923e,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+775183bd651f,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+7ed90852f831,SK001,Python,Programming,Python,Dictionary Matching
+7ed90852f831,SK009,Networking,Networking,Networking,Dictionary Matching
+8327daaf13d7,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+83565cd5c8f1,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+95d314f0773f,SK012,JavaScript,Programming,javascript,Dictionary Matching
+979fcccced54,SK001,Python,Programming,Python,Dictionary Matching
+979fcccced54,SK007,AWS,Cloud,AWS,Dictionary Matching
+979fcccced54,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+979fcccced54,SK013,Scikit-learn,AI/ML,Scikit-learn,Dictionary Matching
+aaee5697a5a1,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+d1e2208b8422,SK001,Python,Programming,Python,Dictionary Matching
+d1e2208b8422,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+d1e2208b8422,SK004,Deep Learning,AI/ML,Deep Learning,Dictionary Matching
+d1e2208b8422,SK007,AWS,Cloud,AWS,Dictionary Matching
+e1bd350ba5b5,SK001,Python,Programming,Python,Dictionary Matching
+f915cf87cc10,SK002,SQL,Database,SQL,Dictionary Matching
+f915cf87cc10,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+3cc8eadd0ab0,SK001,Python,Programming,Python,Dictionary Matching
+3cc8eadd0ab0,SK002,SQL,Database,SQL,Dictionary Matching
+3cc8eadd0ab0,SK007,AWS,Cloud,AWS,Dictionary Matching
+83956835dbde,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+0cd8de88a581,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+288c98b0400b,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+288c98b0400b,SK007,AWS,Cloud,AWS,Dictionary Matching
+288c98b0400b,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+288c98b0400b,SK009,Networking,Networking,Networking,Dictionary Matching
+9102d74b91a6,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+9e8fe2580db5,SK001,Python,Programming,Python,Dictionary Matching
+9e8fe2580db5,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+ad36a1c3fd57,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+da2b8c717cde,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+1787406592b7,SK001,Python,Programming,Python,Dictionary Matching
+1787406592b7,SK007,AWS,Cloud,AWS,Dictionary Matching
+311e410584ee,SK001,Python,Programming,Python,Dictionary Matching
+311e410584ee,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+4c7e56b7a0e1,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+562e0c1f7eea,SK002,SQL,Database,mysql,Dictionary Matching
+562e0c1f7eea,SK007,AWS,Cloud,AWS,Dictionary Matching
+562e0c1f7eea,SK012,JavaScript,Programming,js,Dictionary Matching
+64911234293e,SK007,AWS,Cloud,AWS,Dictionary Matching
+8467edfbd500,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+90f6f5acad90,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+a47d498918af,SK001,Python,Programming,Python,Dictionary Matching
+a47d498918af,SK007,AWS,Cloud,AWS,Dictionary Matching
+a47d498918af,SK012,JavaScript,Programming,js,Dictionary Matching
+d3bad812758f,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+f49190fb0782,SK002,SQL,Database,SQL,Dictionary Matching
+11fa184f527f,SK001,Python,Programming,Python,Dictionary Matching
+11fa184f527f,SK007,AWS,Cloud,AWS,Dictionary Matching
+11fa184f527f,SK012,JavaScript,Programming,js,Dictionary Matching
+5cd020b26022,SK001,Python,Programming,Python,Dictionary Matching
+9429eae191aa,SK002,SQL,Database,SQL,Dictionary Matching
+9429eae191aa,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+9cc26609b7b0,SK009,Networking,Networking,Networking,Dictionary Matching
+aafed26a9012,SK001,Python,Programming,Python,Dictionary Matching
+aafed26a9012,SK002,SQL,Database,SQL,Dictionary Matching
+bb2a85ca10d0,SK002,SQL,Database,mysql,Dictionary Matching
+bb2a85ca10d0,SK007,AWS,Cloud,AWS,Dictionary Matching
+bb2a85ca10d0,SK011,CSS,Web Development,CSS,Dictionary Matching
+bb2a85ca10d0,SK012,JavaScript,Programming,js,Dictionary Matching
+da6305f7cb34,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+f91d2814b849,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+f91d2814b849,SK007,AWS,Cloud,AWS,Dictionary Matching
+3aadb1609c3a,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+57077d9976a1,SK002,SQL,Database,SQL,Dictionary Matching
+86bea62a3d13,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+9f20aa1d0c19,SK002,SQL,Database,SQL,Dictionary Matching
+0327a045ef05,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+033773705d0c,SK001,Python,Programming,Python,Dictionary Matching
+033773705d0c,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+033773705d0c,SK004,Deep Learning,AI/ML,Deep Learning,Dictionary Matching
+17c1c8ae2b7d,SK001,Python,Programming,Python,Dictionary Matching
+17c1c8ae2b7d,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+17c1c8ae2b7d,SK009,Networking,Networking,Networking,Dictionary Matching
+24430d449be9,SK002,SQL,Database,SQL,Dictionary Matching
+24430d449be9,SK007,AWS,Cloud,AWS,Dictionary Matching
+4fe51ed4e65d,SK009,Networking,Networking,Networking,Dictionary Matching
+550daa488d61,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+5e605f60905f,SK001,Python,Programming,Python,Dictionary Matching
+5e605f60905f,SK002,SQL,Database,SQL,Dictionary Matching
+5e605f60905f,SK007,AWS,Cloud,AWS,Dictionary Matching
+755181cb1604,SK002,SQL,Database,SQL,Dictionary Matching
+755181cb1604,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+8182a2089d46,SK002,SQL,Database,SQL,Dictionary Matching
+9c24fc1f638e,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+d2f483772e94,SK007,AWS,Cloud,AWS,Dictionary Matching
+d31a31a87a0f,SK007,AWS,Cloud,AWS,Dictionary Matching
+01a3a21b87ed,SK002,SQL,Database,SQL,Dictionary Matching
+01a3a21b87ed,SK007,AWS,Cloud,AWS,Dictionary Matching
+01a3a21b87ed,SK012,JavaScript,Programming,javascript,Dictionary Matching
+5390cc1d8fbf,SK005,Data Visualization,Data Analytics,Data Visualization,Dictionary Matching
+59ab154311d9,SK009,Networking,Networking,Networking,Dictionary Matching
+6ddf335ae23c,SK001,Python,Programming,Python,Dictionary Matching
+6ddf335ae23c,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+d0c1e55e5865,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+1fbd2d8fafe9,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+2f3171c94ebf,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+33789c26fdd3,SK012,JavaScript,Programming,javascript,Dictionary Matching
+4fede7c07ee0,SK002,SQL,Database,mysql,Dictionary Matching
+4fede7c07ee0,SK007,AWS,Cloud,AWS,Dictionary Matching
+4fede7c07ee0,SK012,JavaScript,Programming,js,Dictionary Matching
+5c8f64b83e59,SK001,Python,Programming,Python,Dictionary Matching
+5c8f64b83e59,SK002,SQL,Database,SQL,Dictionary Matching
+5c8f64b83e59,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+5cc797b3db7a,SK002,SQL,Database,SQL,Dictionary Matching
+5cc797b3db7a,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+5cc797b3db7a,SK012,JavaScript,Programming,javascript,Dictionary Matching
+5cd800446678,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+60dc2e21e8a7,SK010,HTML,Web Development,HTML,Dictionary Matching
+60dc2e21e8a7,SK011,CSS,Web Development,CSS,Dictionary Matching
+60dc2e21e8a7,SK012,JavaScript,Programming,javascript,Dictionary Matching
+745ec0ec9278,SK001,Python,Programming,Python,Dictionary Matching
+745ec0ec9278,SK002,SQL,Database,SQL,Dictionary Matching
+7c3e0ce1b7a1,SK002,SQL,Database,SQL,Dictionary Matching
+804ab207c66f,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+845e8e76d4a6,SK002,SQL,Database,SQL,Dictionary Matching
+845e8e76d4a6,SK010,HTML,Web Development,HTML,Dictionary Matching
+845e8e76d4a6,SK011,CSS,Web Development,CSS,Dictionary Matching
+845e8e76d4a6,SK012,JavaScript,Programming,javascript,Dictionary Matching
+9f90c8dc7896,SK001,Python,Programming,Python,Dictionary Matching
+9f90c8dc7896,SK002,SQL,Database,SQL,Dictionary Matching
+9f90c8dc7896,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+9f90c8dc7896,SK004,Deep Learning,AI/ML,Deep Learning,Dictionary Matching
+9f90c8dc7896,SK005,Data Visualization,Data Analytics,Data Visualization,Dictionary Matching
+9f90c8dc7896,SK013,Scikit-learn,AI/ML,Scikit-learn,Dictionary Matching
+ac28d2cb9303,SK010,HTML,Web Development,HTML,Dictionary Matching
+ac28d2cb9303,SK011,CSS,Web Development,CSS,Dictionary Matching
+ac28d2cb9303,SK012,JavaScript,Programming,javascript,Dictionary Matching
+b0083cbeaa2c,SK002,SQL,Database,SQL,Dictionary Matching
+c09f39fd9376,SK007,AWS,Cloud,AWS,Dictionary Matching
+c7180aca6b86,SK009,Networking,Networking,Networking,Dictionary Matching
+ce7f8149fd0b,SK001,Python,Programming,Python,Dictionary Matching
+ce7f8149fd0b,SK005,Data Visualization,Data Analytics,Data Visualization,Dictionary Matching
+d28f2d27a437,SK002,SQL,Database,SQL,Dictionary Matching
+d28f2d27a437,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+ebd1f929d90d,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+fe19b212870f,SK002,SQL,Database,SQL,Dictionary Matching
+fe19b212870f,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+feda491f080e,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+083dac383177,SK001,Python,Programming,Python,Dictionary Matching
+083dac383177,SK002,SQL,Database,SQL,Dictionary Matching
+083dac383177,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+0e50b5daff19,SK009,Networking,Networking,Networking,Dictionary Matching
+10dffd759bc3,SK007,AWS,Cloud,AWS,Dictionary Matching
+2756a35d6466,SK002,SQL,Database,SQL,Dictionary Matching
+4f8326033425,SK002,SQL,Database,mysql,Dictionary Matching
+4f8326033425,SK007,AWS,Cloud,AWS,Dictionary Matching
+4f8326033425,SK011,CSS,Web Development,CSS,Dictionary Matching
+4f8326033425,SK012,JavaScript,Programming,javascript,Dictionary Matching
+5e85be2cf3a8,SK001,Python,Programming,Python,Dictionary Matching
+5e85be2cf3a8,SK002,SQL,Database,mysql,Dictionary Matching
+5e85be2cf3a8,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+5fb72680dfab,SK005,Data Visualization,Data Analytics,Data Visualization,Dictionary Matching
+6f8c5aab083b,SK002,SQL,Database,mysql,Dictionary Matching
+6f8c5aab083b,SK012,JavaScript,Programming,javascript,Dictionary Matching
+81725455a583,SK009,Networking,Networking,Networking,Dictionary Matching
+951c673f952f,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+9ad81efc16dc,SK001,Python,Programming,Python,Dictionary Matching
+9ad81efc16dc,SK002,SQL,Database,SQL,Dictionary Matching
+9ad81efc16dc,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+b66670ef3397,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+ba2402cf1e6b,SK012,JavaScript,Programming,js,Dictionary Matching
+cb52088c7521,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+cf3c9f80b387,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+d9a2424ae283,SK007,AWS,Cloud,AWS,Dictionary Matching
+e13221a7e41b,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+eedfb1200eee,SK001,Python,Programming,Python,Dictionary Matching
+eedfb1200eee,SK002,SQL,Database,SQL,Dictionary Matching
+eedfb1200eee,SK007,AWS,Cloud,AWS,Dictionary Matching
+eedfb1200eee,SK012,JavaScript,Programming,javascript,Dictionary Matching
+a9cb6b2a178d,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+67e5519565ea,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+7ba2e273cb95,SK001,Python,Programming,Python,Dictionary Matching
+7ba2e273cb95,SK007,AWS,Cloud,AWS,Dictionary Matching
+08c82a26c6aa,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+0cad47338411,SK001,Python,Programming,Python,Dictionary Matching
+0cad47338411,SK012,JavaScript,Programming,javascript,Dictionary Matching
+0da7fdaff234,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+0f171f215ca3,SK001,Python,Programming,Python,Dictionary Matching
+0f171f215ca3,SK002,SQL,Database,SQL,Dictionary Matching
+0f171f215ca3,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+1103d5fb3537,SK010,HTML,Web Development,HTML,Dictionary Matching
+18b493f9c51f,SK007,AWS,Cloud,AWS,Dictionary Matching
+1bd627ac3e41,SK001,Python,Programming,Python,Dictionary Matching
+1bd627ac3e41,SK007,AWS,Cloud,AWS,Dictionary Matching
+2a246c088869,SK009,Networking,Networking,Networking,Dictionary Matching
+3d7ed099b652,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+3d7ed099b652,SK009,Networking,Networking,Networking,Dictionary Matching
+517c48d67cea,SK001,Python,Programming,Python,Dictionary Matching
+517c48d67cea,SK007,AWS,Cloud,AWS,Dictionary Matching
+5385e2bf9b36,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+56667673bfd8,SK001,Python,Programming,Python,Dictionary Matching
+56667673bfd8,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+697cb770cd1c,SK002,SQL,Database,mysql,Dictionary Matching
+6d7b0ebfca33,SK001,Python,Programming,Python,Dictionary Matching
+6d7b0ebfca33,SK012,JavaScript,Programming,javascript,Dictionary Matching
+7dec101a3fc1,SK002,SQL,Database,mysql,Dictionary Matching
+7dec101a3fc1,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+9b3d55230074,SK001,Python,Programming,Python,Dictionary Matching
+9b3d55230074,SK002,SQL,Database,SQL,Dictionary Matching
+9b3d55230074,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+9b3d55230074,SK007,AWS,Cloud,AWS,Dictionary Matching
+b0211f10025a,SK001,Python,Programming,Python,Dictionary Matching
+b0211f10025a,SK004,Deep Learning,AI/ML,neural networks,Dictionary Matching
+b2f33fd22f58,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+b53328294b5e,SK001,Python,Programming,Python,Dictionary Matching
+b53328294b5e,SK002,SQL,Database,SQL,Dictionary Matching
+bad5ce03c61b,SK005,Data Visualization,Data Analytics,Data Visualization,Dictionary Matching
+c0f40a90f376,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+c302542dbc97,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+c5c200230840,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+cbcb864ff4d9,SK007,AWS,Cloud,AWS,Dictionary Matching
+cbcb864ff4d9,SK010,HTML,Web Development,HTML,Dictionary Matching
+cbcb864ff4d9,SK011,CSS,Web Development,CSS,Dictionary Matching
+cbcb864ff4d9,SK012,JavaScript,Programming,javascript,Dictionary Matching
+cc7e2d4c12c7,SK001,Python,Programming,Python,Dictionary Matching
+cc7e2d4c12c7,SK004,Deep Learning,AI/ML,neural networks,Dictionary Matching
+d0630fcc1167,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+d3fb505d6107,SK007,AWS,Cloud,AWS,Dictionary Matching
+e3da358b02c0,SK001,Python,Programming,Python,Dictionary Matching
+e3da358b02c0,SK002,SQL,Database,SQL,Dictionary Matching
+e3da358b02c0,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+e8c0b2ddd206,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+f23a7cab918e,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+f23a7cab918e,SK009,Networking,Networking,Networking,Dictionary Matching
+f75342454ffb,SK002,SQL,Database,SQL,Dictionary Matching
+f75342454ffb,SK007,AWS,Cloud,AWS,Dictionary Matching
+fd4141bbc978,SK002,SQL,Database,mysql,Dictionary Matching
+fd4141bbc978,SK007,AWS,Cloud,AWS,Dictionary Matching
+fd4141bbc978,SK012,JavaScript,Programming,javascript,Dictionary Matching
+fd6f84cd9e98,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+fe5720c1158d,SK001,Python,Programming,Python,Dictionary Matching
+fe5720c1158d,SK002,SQL,Database,SQL,Dictionary Matching
+0caf77ea3678,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+13b3bc1ab600,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+179aaacfb2b5,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+18b7d4843d40,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+212a3adbac9f,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+225dab9da719,SK009,Networking,Networking,Networking,Dictionary Matching
+23b4d3ea6908,SK001,Python,Programming,Python,Dictionary Matching
+27b55d96fe7f,SK002,SQL,Database,SQL,Dictionary Matching
+29fe19530ba3,SK002,SQL,Database,SQL,Dictionary Matching
+2fa965a9fd89,SK001,Python,Programming,Python,Dictionary Matching
+2fa965a9fd89,SK007,AWS,Cloud,AWS,Dictionary Matching
+2fa965a9fd89,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+3e0665ab6472,SK001,Python,Programming,Python,Dictionary Matching
+3fcc5fe42078,SK007,AWS,Cloud,AWS,Dictionary Matching
+3fcc5fe42078,SK012,JavaScript,Programming,javascript,Dictionary Matching
+4396f75f2d55,SK002,SQL,Database,SQL,Dictionary Matching
+68eae2e6d59a,SK002,SQL,Database,mysql,Dictionary Matching
+68eae2e6d59a,SK010,HTML,Web Development,HTML,Dictionary Matching
+68eae2e6d59a,SK011,CSS,Web Development,CSS,Dictionary Matching
+68eae2e6d59a,SK012,JavaScript,Programming,js,Dictionary Matching
+7ddcd61cec06,SK012,JavaScript,Programming,javascript,Dictionary Matching
+87138d9909ec,SK002,SQL,Database,SQL,Dictionary Matching
+a2d3587b9c8e,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+a4ae264a6313,SK002,SQL,Database,SQL,Dictionary Matching
+a4ae264a6313,SK007,AWS,Cloud,AWS,Dictionary Matching
+a4ae264a6313,SK012,JavaScript,Programming,javascript,Dictionary Matching
+ac9d0958b7c8,SK002,SQL,Database,SQL,Dictionary Matching
+ac9d0958b7c8,SK007,AWS,Cloud,AWS,Dictionary Matching
+af3850602a57,SK010,HTML,Web Development,HTML,Dictionary Matching
+af3850602a57,SK011,CSS,Web Development,CSS,Dictionary Matching
+af3850602a57,SK012,JavaScript,Programming,js,Dictionary Matching
+b495b88f4839,SK001,Python,Programming,Python,Dictionary Matching
+b495b88f4839,SK002,SQL,Database,SQL,Dictionary Matching
+b495b88f4839,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+b59a20a0eed3,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+bea20846d025,SK002,SQL,Database,SQL,Dictionary Matching
+bea20846d025,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+c027b1fb80a1,SK010,HTML,Web Development,HTML,Dictionary Matching
+c027b1fb80a1,SK011,CSS,Web Development,CSS,Dictionary Matching
+c027b1fb80a1,SK012,JavaScript,Programming,javascript,Dictionary Matching
+ca41e5cc9e00,SK002,SQL,Database,SQL,Dictionary Matching
+ca41e5cc9e00,SK012,JavaScript,Programming,javascript,Dictionary Matching
+cc146fc47c0b,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+dd2bad20b8c7,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+de2097b11d3c,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+de2097b11d3c,SK009,Networking,Networking,Networking,Dictionary Matching
+df9235739123,SK001,Python,Programming,Python,Dictionary Matching
+ef4f7dc30e72,SK002,SQL,Database,SQL,Dictionary Matching
+03d8ebc04a03,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+0607d49c205d,SK002,SQL,Database,SQL,Dictionary Matching
+08afa7b170bd,SK002,SQL,Database,SQL,Dictionary Matching
+08afa7b170bd,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+11ff239bbb78,SK001,Python,Programming,Python,Dictionary Matching
+11ff239bbb78,SK012,JavaScript,Programming,javascript,Dictionary Matching
+13c84606a8a4,SK001,Python,Programming,Python,Dictionary Matching
+13c84606a8a4,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+13c84606a8a4,SK009,Networking,Networking,Networking,Dictionary Matching
+1ac9dd7fd58c,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+1ac9dd7fd58c,SK005,Data Visualization,Data Analytics,Data Visualization,Dictionary Matching
+1aec39739ca0,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+488f09839beb,SK009,Networking,Networking,Networking,Dictionary Matching
+4ac8201db3dc,SK001,Python,Programming,Python,Dictionary Matching
+4ce1a281ea1f,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+4ce1a281ea1f,SK004,Deep Learning,AI/ML,Deep Learning,Dictionary Matching
+4dc243d181e2,SK007,AWS,Cloud,AWS,Dictionary Matching
+4dc243d181e2,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+4dc243d181e2,SK009,Networking,Networking,Networking,Dictionary Matching
+51541ca710e7,SK001,Python,Programming,Python,Dictionary Matching
+51541ca710e7,SK007,AWS,Cloud,AWS,Dictionary Matching
+5a202e7bda33,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+5b8d439d0f62,SK001,Python,Programming,Python,Dictionary Matching
+5b8d439d0f62,SK002,SQL,Database,SQL,Dictionary Matching
+5b8d439d0f62,SK007,AWS,Cloud,AWS,Dictionary Matching
+5b8d439d0f62,SK013,Scikit-learn,AI/ML,Scikit-learn,Dictionary Matching
+5c2705d9959f,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+62e337b1034b,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+72be09ce5181,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+75098ed5d34c,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+7e86ea90203e,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+81e6e811f89a,SK010,HTML,Web Development,HTML,Dictionary Matching
+86d37d37c3a6,SK001,Python,Programming,Python,Dictionary Matching
+86d37d37c3a6,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+8b4ac7dffdd6,SK001,Python,Programming,Python,Dictionary Matching
+8b4ac7dffdd6,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+90597d8f92b0,SK001,Python,Programming,Python,Dictionary Matching
+90597d8f92b0,SK007,AWS,Cloud,AWS,Dictionary Matching
+90597d8f92b0,SK012,JavaScript,Programming,js,Dictionary Matching
+909f147da2da,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+961386c865fc,SK001,Python,Programming,Python,Dictionary Matching
+961386c865fc,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+961386c865fc,SK007,AWS,Cloud,AWS,Dictionary Matching
+961386c865fc,SK013,Scikit-learn,AI/ML,Scikit-learn,Dictionary Matching
+9f9d21ee74e3,SK001,Python,Programming,Python,Dictionary Matching
+a0dc484fec07,SK001,Python,Programming,Python,Dictionary Matching
+a0dc484fec07,SK002,SQL,Database,SQL,Dictionary Matching
+a0dc484fec07,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+b34e4e723ea1,SK002,SQL,Database,SQL,Dictionary Matching
+b34e4e723ea1,SK012,JavaScript,Programming,javascript,Dictionary Matching
+b3acadde6c11,SK007,AWS,Cloud,AWS,Dictionary Matching
+c743168c8ad3,SK001,Python,Programming,Python,Dictionary Matching
+ca58cfdb76ad,SK001,Python,Programming,Python,Dictionary Matching
+ca58cfdb76ad,SK002,SQL,Database,SQL,Dictionary Matching
+ca58cfdb76ad,SK007,AWS,Cloud,AWS,Dictionary Matching
+cc2389986296,SK001,Python,Programming,Python,Dictionary Matching
+cc2389986296,SK012,JavaScript,Programming,javascript,Dictionary Matching
+d30334189556,SK005,Data Visualization,Data Analytics,Data Visualization,Dictionary Matching
+d35e342cce83,SK001,Python,Programming,Python,Dictionary Matching
+d35e342cce83,SK002,SQL,Database,SQL,Dictionary Matching
+d35e342cce83,SK007,AWS,Cloud,AWS,Dictionary Matching
+da8a79f553da,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+db358a1d388e,SK001,Python,Programming,Python,Dictionary Matching
+e41605fe1dcc,SK002,SQL,Database,SQL,Dictionary Matching
+f2e60ff89f3a,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+f4d817ee150e,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+fd9b060641ab,SK002,SQL,Database,mysql,Dictionary Matching
+fd9b060641ab,SK007,AWS,Cloud,AWS,Dictionary Matching
+fd9b060641ab,SK011,CSS,Web Development,CSS,Dictionary Matching
+fd9b060641ab,SK012,JavaScript,Programming,js,Dictionary Matching
+0113c676651c,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+06da32160e01,SK010,HTML,Web Development,HTML,Dictionary Matching
+06da32160e01,SK011,CSS,Web Development,CSS,Dictionary Matching
+0b434181e749,SK002,SQL,Database,SQL,Dictionary Matching
+111bb22ebdca,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+17393836ce7e,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+210a17840152,SK002,SQL,Database,SQL,Dictionary Matching
+274179752c3d,SK002,SQL,Database,SQL,Dictionary Matching
+2b27b0ebbc4d,SK009,Networking,Networking,Networking,Dictionary Matching
+2c111490ff51,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+30e45602875f,SK001,Python,Programming,Python,Dictionary Matching
+30e45602875f,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+3123a3f321aa,SK010,HTML,Web Development,HTML,Dictionary Matching
+3123a3f321aa,SK012,JavaScript,Programming,javascript,Dictionary Matching
+43c28837a625,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+49c9855482cb,SK001,Python,Programming,Python,Dictionary Matching
+4dcbfb146dfa,SK001,Python,Programming,Python,Dictionary Matching
+4dcbfb146dfa,SK002,SQL,Database,SQL,Dictionary Matching
+4dcbfb146dfa,SK013,Scikit-learn,AI/ML,Scikit-learn,Dictionary Matching
+4e33d8da9751,SK001,Python,Programming,Python,Dictionary Matching
+4e33d8da9751,SK002,SQL,Database,mysql,Dictionary Matching
+4e33d8da9751,SK010,HTML,Web Development,HTML,Dictionary Matching
+4e33d8da9751,SK011,CSS,Web Development,CSS,Dictionary Matching
+4e33d8da9751,SK012,JavaScript,Programming,javascript,Dictionary Matching
+515d28e1291d,SK007,AWS,Cloud,AWS,Dictionary Matching
+56ee636a6280,SK001,Python,Programming,Python,Dictionary Matching
+56ee636a6280,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+59eb1448b954,SK001,Python,Programming,Python,Dictionary Matching
+59eb1448b954,SK012,JavaScript,Programming,javascript,Dictionary Matching
+5c0cc6008d0c,SK001,Python,Programming,Python,Dictionary Matching
+614d9dc0775a,SK007,AWS,Cloud,AWS,Dictionary Matching
+71da1cf9fa94,SK001,Python,Programming,Python,Dictionary Matching
+71da1cf9fa94,SK002,SQL,Database,SQL,Dictionary Matching
+71da1cf9fa94,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+743cb8da153b,SK002,SQL,Database,SQL,Dictionary Matching
+7f7ffd8ae579,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+840d03066834,SK007,AWS,Cloud,AWS,Dictionary Matching
+87721978ae8c,SK002,SQL,Database,SQL,Dictionary Matching
+87721978ae8c,SK005,Data Visualization,Data Analytics,Data Visualization,Dictionary Matching
+87721978ae8c,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+927b89c8d654,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+9529760da9d8,SK001,Python,Programming,Python,Dictionary Matching
+9529760da9d8,SK002,SQL,Database,SQL,Dictionary Matching
+9b53c6c88219,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+9da180cdd472,SK001,Python,Programming,Python,Dictionary Matching
+9da180cdd472,SK002,SQL,Database,SQL,Dictionary Matching
+9da180cdd472,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+a2bec565938e,SK002,SQL,Database,SQL,Dictionary Matching
+adac2c7dc241,SK002,SQL,Database,SQL,Dictionary Matching
+aed2a73ffc26,SK012,JavaScript,Programming,javascript,Dictionary Matching
+b0729fbee849,SK007,AWS,Cloud,AWS,Dictionary Matching
+b68db8436c4b,SK002,SQL,Database,SQL,Dictionary Matching
+b68db8436c4b,SK012,JavaScript,Programming,javascript,Dictionary Matching
+be13ca2d625a,SK001,Python,Programming,Python,Dictionary Matching
+be13ca2d625a,SK007,AWS,Cloud,AWS,Dictionary Matching
+be13ca2d625a,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+be13ca2d625a,SK009,Networking,Networking,Networking,Dictionary Matching
+c1ed71d9185a,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+c7fe1b6bb02e,SK012,JavaScript,Programming,javascript,Dictionary Matching
+ccfc8e5dc1a5,SK002,SQL,Database,SQL,Dictionary Matching
+ce397cee70f8,SK002,SQL,Database,SQL,Dictionary Matching
+ce397cee70f8,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+d9f0e7c1d5d5,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+da76fb92cc7e,SK001,Python,Programming,Python,Dictionary Matching
+da76fb92cc7e,SK002,SQL,Database,SQL,Dictionary Matching
+da76fb92cc7e,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+e13b27031f6a,SK001,Python,Programming,Python,Dictionary Matching
+e13b27031f6a,SK007,AWS,Cloud,AWS,Dictionary Matching
+e8de031abf9a,SK005,Data Visualization,Data Analytics,Data Visualization,Dictionary Matching
+ecf2e1aefd3a,SK002,SQL,Database,SQL,Dictionary Matching
+ecf2e1aefd3a,SK011,CSS,Web Development,CSS,Dictionary Matching
+ecf2e1aefd3a,SK012,JavaScript,Programming,js,Dictionary Matching
+f3482b41eff8,SK005,Data Visualization,Data Analytics,Data Visualization,Dictionary Matching
+f3c85a3a6233,SK012,JavaScript,Programming,js,Dictionary Matching
+f79fdbb69f5f,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+fb1c0b9feedb,SK002,SQL,Database,SQL,Dictionary Matching
+1589bae45016,SK001,Python,Programming,Python,Dictionary Matching
+1589bae45016,SK002,SQL,Database,SQL,Dictionary Matching
+1589bae45016,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+1589bae45016,SK012,JavaScript,Programming,javascript,Dictionary Matching
+2cc824c6c5bc,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+3ce633f1f01c,SK002,SQL,Database,mysql,Dictionary Matching
+3ce633f1f01c,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+60f8b6f891f1,SK001,Python,Programming,Python,Dictionary Matching
+60f8b6f891f1,SK002,SQL,Database,mysql,Dictionary Matching
+8495290d0c9f,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+9696930d9d2f,SK012,JavaScript,Programming,js,Dictionary Matching
+a7e8a6aa7e1b,SK001,Python,Programming,Python,Dictionary Matching
+a7e8a6aa7e1b,SK002,SQL,Database,SQL,Dictionary Matching
+a7e8a6aa7e1b,SK007,AWS,Cloud,AWS,Dictionary Matching
+b30227894219,SK001,Python,Programming,Python,Dictionary Matching
+b30227894219,SK009,Networking,Networking,Networking,Dictionary Matching
+c2f302d353f5,SK001,Python,Programming,Python,Dictionary Matching
+0b993dd064af,SK001,Python,Programming,Python,Dictionary Matching
+0b993dd064af,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+3bfb4337a13d,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+568f9290263b,SK002,SQL,Database,SQL,Dictionary Matching
+7fdf9a8f7853,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+85529afe2e49,SK002,SQL,Database,SQL,Dictionary Matching
+85f9b0dcf1aa,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+c2f10ec4023c,SK001,Python,Programming,Python,Dictionary Matching
+c2f10ec4023c,SK002,SQL,Database,SQL,Dictionary Matching
+c84006bf544f,SK002,SQL,Database,mysql,Dictionary Matching
+c84006bf544f,SK010,HTML,Web Development,HTML,Dictionary Matching
+c84006bf544f,SK011,CSS,Web Development,CSS,Dictionary Matching
+c84006bf544f,SK012,JavaScript,Programming,javascript,Dictionary Matching
+d59c2043c0b1,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+06d5f4f6fd92,SK001,Python,Programming,Python,Dictionary Matching
+06d5f4f6fd92,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+0f90fc2cd767,SK009,Networking,Networking,Networking,Dictionary Matching
+17b6102ead85,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+1c48df96c386,SK001,Python,Programming,Python,Dictionary Matching
+1c48df96c386,SK002,SQL,Database,SQL,Dictionary Matching
+210e110d1de4,SK012,JavaScript,Programming,javascript,Dictionary Matching
+21660d671467,SK009,Networking,Networking,Networking,Dictionary Matching
+218c4ab3e923,SK009,Networking,Networking,Networking,Dictionary Matching
+23e02e6eae8e,SK001,Python,Programming,Python,Dictionary Matching
+23e02e6eae8e,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+23e02e6eae8e,SK007,AWS,Cloud,AWS,Dictionary Matching
+296519e2012e,SK007,AWS,Cloud,AWS,Dictionary Matching
+2a7f774ad23d,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+2b5f7e88b3bd,SK007,AWS,Cloud,AWS,Dictionary Matching
+2b5f7e88b3bd,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+2b5f7e88b3bd,SK012,JavaScript,Programming,javascript,Dictionary Matching
+2d28960ce87d,SK010,HTML,Web Development,HTML,Dictionary Matching
+2d28960ce87d,SK011,CSS,Web Development,CSS,Dictionary Matching
+3161e6fd1064,SK012,JavaScript,Programming,js,Dictionary Matching
+355dc982dcf7,SK002,SQL,Database,SQL,Dictionary Matching
+3b44703fc2a1,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+3dc04c114631,SK002,SQL,Database,SQL,Dictionary Matching
+507033d067b7,SK002,SQL,Database,SQL,Dictionary Matching
+507033d067b7,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+5304ceaf8fc7,SK001,Python,Programming,Python,Dictionary Matching
+5304ceaf8fc7,SK002,SQL,Database,mysql,Dictionary Matching
+5304ceaf8fc7,SK007,AWS,Cloud,AWS,Dictionary Matching
+596474752a35,SK001,Python,Programming,Python,Dictionary Matching
+596474752a35,SK002,SQL,Database,SQL,Dictionary Matching
+68371732e4ba,SK001,Python,Programming,Python,Dictionary Matching
+68371732e4ba,SK002,SQL,Database,SQL,Dictionary Matching
+68371732e4ba,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+6d37bc2c86a6,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+743879168755,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+7c13aab7654f,SK001,Python,Programming,Python,Dictionary Matching
+7c13aab7654f,SK002,SQL,Database,mysql,Dictionary Matching
+7c13aab7654f,SK007,AWS,Cloud,AWS,Dictionary Matching
+7d67a3ddcf1c,SK010,HTML,Web Development,HTML,Dictionary Matching
+7d67a3ddcf1c,SK011,CSS,Web Development,CSS,Dictionary Matching
+7d67a3ddcf1c,SK012,JavaScript,Programming,javascript,Dictionary Matching
+880c2e671699,SK009,Networking,Networking,Networking,Dictionary Matching
+8836efdc1de8,SK012,JavaScript,Programming,javascript,Dictionary Matching
+898b199648bc,SK002,SQL,Database,SQL,Dictionary Matching
+898b199648bc,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+8c824c8ef0c1,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+8c824c8ef0c1,SK009,Networking,Networking,Networking,Dictionary Matching
+8e3b5dff437a,SK001,Python,Programming,Python,Dictionary Matching
+8e3b5dff437a,SK002,SQL,Database,SQL,Dictionary Matching
+8e3b5dff437a,SK007,AWS,Cloud,AWS,Dictionary Matching
+8e3b5dff437a,SK009,Networking,Networking,Networking,Dictionary Matching
+a3d19d4a184e,SK001,Python,Programming,Python,Dictionary Matching
+a3d19d4a184e,SK007,AWS,Cloud,AWS,Dictionary Matching
+a669d306dd94,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+ac40e5eaf6bd,SK002,SQL,Database,SQL,Dictionary Matching
+b8a450047ec1,SK002,SQL,Database,SQL,Dictionary Matching
+b8a450047ec1,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+bd186b38546c,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+c4ab83be9d8b,SK010,HTML,Web Development,HTML,Dictionary Matching
+c4ab83be9d8b,SK011,CSS,Web Development,CSS,Dictionary Matching
+c4ab83be9d8b,SK012,JavaScript,Programming,javascript,Dictionary Matching
+ce721f5c9ddb,SK012,JavaScript,Programming,javascript,Dictionary Matching
+d3d73c520534,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+d8c7bf19f827,SK001,Python,Programming,Python,Dictionary Matching
+d8c7bf19f827,SK002,SQL,Database,SQL,Dictionary Matching
+d8c7bf19f827,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+d8c7bf19f827,SK007,AWS,Cloud,AWS,Dictionary Matching
+e67c1f998949,SK009,Networking,Networking,Networking,Dictionary Matching
+e7fb18404626,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+e85e75ad9abc,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+edc273900730,SK002,SQL,Database,SQL,Dictionary Matching
+eed8a5c19de9,SK001,Python,Programming,Python,Dictionary Matching
+eed8a5c19de9,SK002,SQL,Database,SQL,Dictionary Matching
+eed8a5c19de9,SK005,Data Visualization,Data Analytics,Data Visualization,Dictionary Matching
+eed8a5c19de9,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+fa9b84542857,SK007,AWS,Cloud,AWS,Dictionary Matching
+fa9b84542857,SK012,JavaScript,Programming,javascript,Dictionary Matching
+fbb8f278c2ca,SK002,SQL,Database,SQL,Dictionary Matching
+fbb8f278c2ca,SK012,JavaScript,Programming,javascript,Dictionary Matching
+fe9da8668dd8,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+14b983afff53,SK001,Python,Programming,Python,Dictionary Matching
+14b983afff53,SK012,JavaScript,Programming,javascript,Dictionary Matching
+1c84bbd79abe,SK001,Python,Programming,Python,Dictionary Matching
+27c380b1e49d,SK009,Networking,Networking,Networking,Dictionary Matching
+2a7724481741,SK001,Python,Programming,Python,Dictionary Matching
+2a7724481741,SK002,SQL,Database,SQL,Dictionary Matching
+2a7724481741,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+4a6397548f11,SK012,JavaScript,Programming,js,Dictionary Matching
+4c64cb5f6e8d,SK002,SQL,Database,SQL,Dictionary Matching
+5024d8643744,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+56d7b3b83d57,SK001,Python,Programming,Python,Dictionary Matching
+56d7b3b83d57,SK002,SQL,Database,SQL,Dictionary Matching
+5b04188699f6,SK002,SQL,Database,SQL,Dictionary Matching
+5c3eea42a767,SK001,Python,Programming,Python,Dictionary Matching
+5c3eea42a767,SK002,SQL,Database,SQL,Dictionary Matching
+5c3eea42a767,SK007,AWS,Cloud,AWS,Dictionary Matching
+75bf080a3779,SK001,Python,Programming,Python,Dictionary Matching
+7bfdc8754cae,SK007,AWS,Cloud,AWS,Dictionary Matching
+7c575a18908f,SK005,Data Visualization,Data Analytics,Data Visualization,Dictionary Matching
+7c575a18908f,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+7e848cf094fa,SK001,Python,Programming,Python,Dictionary Matching
+836298bf899a,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+8e06c9f3e33a,SK001,Python,Programming,Python,Dictionary Matching
+8e06c9f3e33a,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+8e06c9f3e33a,SK009,Networking,Networking,Networking,Dictionary Matching
+a28291f70ab6,SK001,Python,Programming,Python,Dictionary Matching
+a28291f70ab6,SK002,SQL,Database,SQL,Dictionary Matching
+a44ca528c7ca,SK001,Python,Programming,Python,Dictionary Matching
+afbd3e34fb33,SK002,SQL,Database,mysql,Dictionary Matching
+afbd3e34fb33,SK007,AWS,Cloud,AWS,Dictionary Matching
+b576e9abf5a6,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+c6c4d91b1144,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+c814877847a0,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+d0dcc197ac5a,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+d71529bc6ed5,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+f83f2c62c2ec,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+0ba95a37238b,SK001,Python,Programming,Python,Dictionary Matching
+0ba95a37238b,SK007,AWS,Cloud,AWS,Dictionary Matching
+0ba95a37238b,SK012,JavaScript,Programming,javascript,Dictionary Matching
+16426806a2f3,SK001,Python,Programming,Python,Dictionary Matching
+16426806a2f3,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+18b34c7a1d3c,SK012,JavaScript,Programming,javascript,Dictionary Matching
+1b0e7de963c0,SK001,Python,Programming,Python,Dictionary Matching
+1b0e7de963c0,SK002,SQL,Database,SQL,Dictionary Matching
+363388cb37cc,SK002,SQL,Database,SQL,Dictionary Matching
+363388cb37cc,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+3a3dd9a60a97,SK001,Python,Programming,Python,Dictionary Matching
+3a3dd9a60a97,SK002,SQL,Database,SQL,Dictionary Matching
+3a3dd9a60a97,SK005,Data Visualization,Data Analytics,Data Visualization,Dictionary Matching
+3a3dd9a60a97,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+4294303608ba,SK002,SQL,Database,SQL,Dictionary Matching
+4bfc8d5a75be,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+63ecb391c7db,SK001,Python,Programming,Python,Dictionary Matching
+697747d0312a,SK007,AWS,Cloud,AWS,Dictionary Matching
+697747d0312a,SK012,JavaScript,Programming,js,Dictionary Matching
+6be464bb1aad,SK002,SQL,Database,SQL,Dictionary Matching
+7ca34be719b5,SK012,JavaScript,Programming,javascript,Dictionary Matching
+7db02c98cbda,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+849ecf162300,SK007,AWS,Cloud,AWS,Dictionary Matching
+849ecf162300,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+849ecf162300,SK009,Networking,Networking,Networking,Dictionary Matching
+84b102087fda,SK009,Networking,Networking,Networking,Dictionary Matching
+8db1b0038281,SK002,SQL,Database,SQL,Dictionary Matching
+97893103ff68,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+bdbe99bc5194,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+c372349df64d,SK001,Python,Programming,Python,Dictionary Matching
+c372349df64d,SK002,SQL,Database,SQL,Dictionary Matching
+c372349df64d,SK005,Data Visualization,Data Analytics,Data Visualization,Dictionary Matching
+c372349df64d,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+d9d53ce86246,SK009,Networking,Networking,Networking,Dictionary Matching
+e588168c429b,SK001,Python,Programming,Python,Dictionary Matching
+e588168c429b,SK007,AWS,Cloud,AWS,Dictionary Matching
+120911389478,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+1b9c6450f6e9,SK010,HTML,Web Development,HTML,Dictionary Matching
+1b9c6450f6e9,SK011,CSS,Web Development,CSS,Dictionary Matching
+1b9c6450f6e9,SK012,JavaScript,Programming,javascript,Dictionary Matching
+4684d402c209,SK007,AWS,Cloud,AWS,Dictionary Matching
+54b7e9d83691,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+56210d814b0d,SK010,HTML,Web Development,HTML,Dictionary Matching
+56210d814b0d,SK011,CSS,Web Development,CSS,Dictionary Matching
+56210d814b0d,SK012,JavaScript,Programming,javascript,Dictionary Matching
+62c7f2c6c9a0,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+65bc0a61e203,SK002,SQL,Database,SQL,Dictionary Matching
+82130dff1817,SK001,Python,Programming,Python,Dictionary Matching
+8b2f719e30cb,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+8b2f719e30cb,SK009,Networking,Networking,Networking,Dictionary Matching
+8cc68e267b2d,SK001,Python,Programming,Python,Dictionary Matching
+8cc68e267b2d,SK007,AWS,Cloud,AWS,Dictionary Matching
+902415d52c89,SK007,AWS,Cloud,AWS,Dictionary Matching
+902415d52c89,SK010,HTML,Web Development,HTML,Dictionary Matching
+902415d52c89,SK011,CSS,Web Development,CSS,Dictionary Matching
+902415d52c89,SK012,JavaScript,Programming,javascript,Dictionary Matching
+93b99aebc536,SK001,Python,Programming,Python,Dictionary Matching
+93b99aebc536,SK002,SQL,Database,SQL,Dictionary Matching
+93b99aebc536,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+93b99aebc536,SK005,Data Visualization,Data Analytics,Data Visualization,Dictionary Matching
+ca8fe5eba48c,SK002,SQL,Database,SQL,Dictionary Matching
+d5a0679abab2,SK002,SQL,Database,mysql,Dictionary Matching
+d5a0679abab2,SK007,AWS,Cloud,AWS,Dictionary Matching
+e69fabee3ec5,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+f2bb7665debe,SK007,AWS,Cloud,AWS,Dictionary Matching
+3719b410f58e,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+9802cf4dc461,SK001,Python,Programming,Python,Dictionary Matching
+df27daa66377,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+f4f5a8d16f2d,SK001,Python,Programming,Python,Dictionary Matching
+f4f5a8d16f2d,SK007,AWS,Cloud,AWS,Dictionary Matching
+218eb450ebbc,SK002,SQL,Database,SQL,Dictionary Matching
+2a271ce583ca,SK009,Networking,Networking,Networking,Dictionary Matching
+59bd7144671f,SK002,SQL,Database,SQL,Dictionary Matching
+637331bd3c7e,SK012,JavaScript,Programming,js,Dictionary Matching
+b5c39deb323d,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+cafe66aed39f,SK007,AWS,Cloud,AWS,Dictionary Matching
+3f5e7d996d60,SK009,Networking,Networking,Networking,Dictionary Matching
+44c938417742,SK001,Python,Programming,Python,Dictionary Matching
+44c938417742,SK002,SQL,Database,SQL,Dictionary Matching
+47919ba5d53e,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+60a6e9c48647,SK001,Python,Programming,Python,Dictionary Matching
+60a6e9c48647,SK007,AWS,Cloud,AWS,Dictionary Matching
+60a6e9c48647,SK013,Scikit-learn,AI/ML,Scikit-learn,Dictionary Matching
+77b5408bb774,SK007,AWS,Cloud,AWS,Dictionary Matching
+89a4e959c321,SK010,HTML,Web Development,HTML,Dictionary Matching
+89a4e959c321,SK011,CSS,Web Development,CSS,Dictionary Matching
+89a4e959c321,SK012,JavaScript,Programming,js,Dictionary Matching
+961f385c6c08,SK001,Python,Programming,Python,Dictionary Matching
+961f385c6c08,SK002,SQL,Database,SQL,Dictionary Matching
+9b61ea66bc42,SK009,Networking,Networking,Networking,Dictionary Matching
+9bcea1c5751a,SK001,Python,Programming,Python,Dictionary Matching
+bde68cd784f9,SK002,SQL,Database,SQL,Dictionary Matching
+d44dd75227c1,SK002,SQL,Database,SQL,Dictionary Matching
+ddfb89823c15,SK012,JavaScript,Programming,js,Dictionary Matching
+e6fe929f4e02,SK001,Python,Programming,Python,Dictionary Matching
+0f54db703f1f,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+1bf5c83b3b75,SK002,SQL,Database,SQL,Dictionary Matching
+1c61e4121f08,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+2b50278506e4,SK001,Python,Programming,Python,Dictionary Matching
+2b50278506e4,SK002,SQL,Database,SQL,Dictionary Matching
+2b50278506e4,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+2e207e4ec31f,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+507d2e944013,SK002,SQL,Database,SQL,Dictionary Matching
+507d2e944013,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+5dbd1a13b50e,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+6af882152caa,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+71891c628bdc,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+7aec8e98a316,SK001,Python,Programming,Python,Dictionary Matching
+7aec8e98a316,SK002,SQL,Database,SQL,Dictionary Matching
+7aec8e98a316,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+8782ee7eb489,SK002,SQL,Database,SQL,Dictionary Matching
+8c02dcee0282,SK002,SQL,Database,SQL,Dictionary Matching
+9648eda9ba86,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+9b37eea64f08,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+9febc52a54fa,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+a7102748b36c,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+a98f395f7ecc,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+b87b9edba986,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+c6c4aaa76e7e,SK007,AWS,Cloud,AWS,Dictionary Matching
+c7ddb5cc047a,SK002,SQL,Database,mysql,Dictionary Matching
+c7ddb5cc047a,SK007,AWS,Cloud,AWS,Dictionary Matching
+c7e2afd15ed1,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+cf26d7f2772c,SK009,Networking,Networking,Networking,Dictionary Matching
+d54bbde1a948,SK002,SQL,Database,SQL,Dictionary Matching
+d54bbde1a948,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+dc3af6978ddb,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+e43657d32935,SK001,Python,Programming,Python,Dictionary Matching
+e77a4eda60f4,SK001,Python,Programming,Python,Dictionary Matching
+fb7aa8189673,SK001,Python,Programming,Python,Dictionary Matching
+fb7aa8189673,SK002,SQL,Database,mysql,Dictionary Matching
+fb7aa8189673,SK007,AWS,Cloud,AWS,Dictionary Matching
+fb7aa8189673,SK012,JavaScript,Programming,js,Dictionary Matching
+132591f250cf,SK002,SQL,Database,SQL,Dictionary Matching
+34c56a0c7f7c,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+38aa9faaf0a2,SK001,Python,Programming,Python,Dictionary Matching
+3f74f47514af,SK002,SQL,Database,SQL,Dictionary Matching
+40bb1efa4dd8,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+67cf02fa435a,SK002,SQL,Database,SQL,Dictionary Matching
+67cf02fa435a,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+67e89b3a6c79,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+6870763de80c,SK002,SQL,Database,SQL,Dictionary Matching
+6f4506431051,SK001,Python,Programming,Python,Dictionary Matching
+7920816da78b,SK002,SQL,Database,SQL,Dictionary Matching
+97303a62fa18,SK001,Python,Programming,Python,Dictionary Matching
+97303a62fa18,SK007,AWS,Cloud,AWS,Dictionary Matching
+a3f9a045942f,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+ac2565c01565,SK002,SQL,Database,SQL,Dictionary Matching
+b63ca2b7a079,SK012,JavaScript,Programming,js,Dictionary Matching
+baf286b59862,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+c514f1ff42b4,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+cbd6904c428d,SK001,Python,Programming,Python,Dictionary Matching
+cbd6904c428d,SK002,SQL,Database,SQL,Dictionary Matching
+cbd6904c428d,SK007,AWS,Cloud,AWS,Dictionary Matching
+cc46d91e2af1,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+e0993cb0150f,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+e260375b9122,SK001,Python,Programming,Python,Dictionary Matching
+e260375b9122,SK012,JavaScript,Programming,js,Dictionary Matching
+ed6097b6f20d,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+0473959606bc,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+05417381b2a7,SK010,HTML,Web Development,HTML,Dictionary Matching
+05417381b2a7,SK011,CSS,Web Development,CSS,Dictionary Matching
+05417381b2a7,SK012,JavaScript,Programming,javascript,Dictionary Matching
+0e742bab4b25,SK002,SQL,Database,SQL,Dictionary Matching
+0e742bab4b25,SK007,AWS,Cloud,AWS,Dictionary Matching
+14f44ac1d99e,SK002,SQL,Database,SQL,Dictionary Matching
+173801e6d198,SK009,Networking,Networking,Networking,Dictionary Matching
+271b56831aa8,SK002,SQL,Database,SQL,Dictionary Matching
+271b56831aa8,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+2bade20c4586,SK001,Python,Programming,Python,Dictionary Matching
+2bade20c4586,SK002,SQL,Database,mysql,Dictionary Matching
+2bade20c4586,SK007,AWS,Cloud,AWS,Dictionary Matching
+2bade20c4586,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+2bade20c4586,SK009,Networking,Networking,Networking,Dictionary Matching
+2bade20c4586,SK012,JavaScript,Programming,javascript,Dictionary Matching
+4678de227350,SK001,Python,Programming,Python,Dictionary Matching
+4f013c40db31,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+54ed82515cf0,SK002,SQL,Database,SQL,Dictionary Matching
+54ed82515cf0,SK012,JavaScript,Programming,javascript,Dictionary Matching
+6438290ed78c,SK002,SQL,Database,mysql,Dictionary Matching
+6438290ed78c,SK010,HTML,Web Development,HTML,Dictionary Matching
+6438290ed78c,SK011,CSS,Web Development,CSS,Dictionary Matching
+6438290ed78c,SK012,JavaScript,Programming,javascript,Dictionary Matching
+6818b7dfe930,SK001,Python,Programming,Python,Dictionary Matching
+7d1796e615ec,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+7fb7af6f9858,SK001,Python,Programming,Python,Dictionary Matching
+7fb7af6f9858,SK002,SQL,Database,SQL,Dictionary Matching
+93e080f5b11d,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+944dd32f434a,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+9a1f52e0a78c,SK002,SQL,Database,SQL,Dictionary Matching
+a097efcd0d20,SK001,Python,Programming,Python,Dictionary Matching
+a097efcd0d20,SK004,Deep Learning,AI/ML,Deep Learning,Dictionary Matching
+a097efcd0d20,SK007,AWS,Cloud,AWS,Dictionary Matching
+a225f33fd9ca,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+a44ebda351d8,SK007,AWS,Cloud,AWS,Dictionary Matching
+a44ebda351d8,SK012,JavaScript,Programming,javascript,Dictionary Matching
+b277311c7061,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+b299191a3563,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+b34335bfd079,SK002,SQL,Database,SQL,Dictionary Matching
+b8c0f329f360,SK005,Data Visualization,Data Analytics,Data Visualization,Dictionary Matching
+b9f2ea04f263,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+bb557825b0b0,SK002,SQL,Database,SQL,Dictionary Matching
+bb557825b0b0,SK012,JavaScript,Programming,javascript,Dictionary Matching
+c05253629ddf,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+c05253629ddf,SK009,Networking,Networking,Networking,Dictionary Matching
+c11cc1cd7634,SK005,Data Visualization,Data Analytics,Data Visualization,Dictionary Matching
+c224ec30fc32,SK001,Python,Programming,Python,Dictionary Matching
+c224ec30fc32,SK007,AWS,Cloud,AWS,Dictionary Matching
+c224ec30fc32,SK011,CSS,Web Development,CSS,Dictionary Matching
+c224ec30fc32,SK012,JavaScript,Programming,javascript,Dictionary Matching
+cfca3a2b2600,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+d1138fc04523,SK001,Python,Programming,Python,Dictionary Matching
+d1138fc04523,SK002,SQL,Database,SQL,Dictionary Matching
+d1138fc04523,SK007,AWS,Cloud,AWS,Dictionary Matching
+da03c8ea517b,SK001,Python,Programming,Python,Dictionary Matching
+da03c8ea517b,SK002,SQL,Database,mysql,Dictionary Matching
+da03c8ea517b,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+da03c8ea517b,SK007,AWS,Cloud,AWS,Dictionary Matching
+da03c8ea517b,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+da03c8ea517b,SK010,HTML,Web Development,HTML,Dictionary Matching
+da03c8ea517b,SK011,CSS,Web Development,CSS,Dictionary Matching
+da03c8ea517b,SK012,JavaScript,Programming,javascript,Dictionary Matching
+de804acd2125,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+e19d7ffb2bff,SK001,Python,Programming,Python,Dictionary Matching
+e19d7ffb2bff,SK002,SQL,Database,SQL,Dictionary Matching
+e19d7ffb2bff,SK007,AWS,Cloud,AWS,Dictionary Matching
+e19d7ffb2bff,SK012,JavaScript,Programming,js,Dictionary Matching
+e65e34ff8882,SK001,Python,Programming,Python,Dictionary Matching
+edbe34e12875,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+efbec414e5d5,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+efbec414e5d5,SK009,Networking,Networking,Networking,Dictionary Matching
+f37bbf2255bb,SK012,JavaScript,Programming,javascript,Dictionary Matching
+f9c1159ad429,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+fd36bb96a985,SK001,Python,Programming,Python,Dictionary Matching
+fd36bb96a985,SK002,SQL,Database,mysql,Dictionary Matching
+fd36bb96a985,SK007,AWS,Cloud,AWS,Dictionary Matching
+133dd637f4b1,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+256b44b8c7c5,SK001,Python,Programming,Python,Dictionary Matching
+256b44b8c7c5,SK004,Deep Learning,AI/ML,Deep Learning,Dictionary Matching
+256b44b8c7c5,SK007,AWS,Cloud,AWS,Dictionary Matching
+256b44b8c7c5,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+256b44b8c7c5,SK009,Networking,Networking,Networking,Dictionary Matching
+27ea89463297,SK007,AWS,Cloud,AWS,Dictionary Matching
+4c2af5abedea,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+4f1ce23c9211,SK001,Python,Programming,Python,Dictionary Matching
+4f1ce23c9211,SK002,SQL,Database,SQL,Dictionary Matching
+50d264f2c80b,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+6452b8579062,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+65d049e2d36a,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+77160d8b82c4,SK001,Python,Programming,Python,Dictionary Matching
+77160d8b82c4,SK010,HTML,Web Development,HTML,Dictionary Matching
+77160d8b82c4,SK011,CSS,Web Development,CSS,Dictionary Matching
+77160d8b82c4,SK012,JavaScript,Programming,js,Dictionary Matching
+83d2f62f202a,SK009,Networking,Networking,Networking,Dictionary Matching
+88ac13f06561,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+8d07950d2550,SK007,AWS,Cloud,AWS,Dictionary Matching
+8fc8cf866070,SK002,SQL,Database,SQL,Dictionary Matching
+99b20ea2dbae,SK001,Python,Programming,Python,Dictionary Matching
+99b20ea2dbae,SK007,AWS,Cloud,AWS,Dictionary Matching
+9e77baf9af59,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+9e77baf9af59,SK005,Data Visualization,Data Analytics,Data Visualization,Dictionary Matching
+a28c1ecf7faf,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+a5c172c4d27f,SK001,Python,Programming,Python,Dictionary Matching
+a5c172c4d27f,SK002,SQL,Database,mysql,Dictionary Matching
+a5c172c4d27f,SK007,AWS,Cloud,AWS,Dictionary Matching
+a5c172c4d27f,SK012,JavaScript,Programming,js,Dictionary Matching
+b3483cddb202,SK002,SQL,Database,SQL,Dictionary Matching
+d549c7e32982,SK001,Python,Programming,Python,Dictionary Matching
+d549c7e32982,SK002,SQL,Database,SQL,Dictionary Matching
+d88e99196c1d,SK002,SQL,Database,structured query language,Dictionary Matching
+d88e99196c1d,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+f43ccef54028,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+0066875492d5,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+02b2dd6ac173,SK001,Python,Programming,Python,Dictionary Matching
+0684fe4a19bf,SK002,SQL,Database,SQL,Dictionary Matching
+0ee9502cdf0c,SK001,Python,Programming,Python,Dictionary Matching
+12883792258e,SK002,SQL,Database,SQL,Dictionary Matching
+1622e8344e0c,SK002,SQL,Database,SQL,Dictionary Matching
+1622e8344e0c,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+206995601672,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+275bc80a4b34,SK002,SQL,Database,SQL,Dictionary Matching
+275bc80a4b34,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+2af077d7631d,SK012,JavaScript,Programming,javascript,Dictionary Matching
+38d2b7eae225,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+40a1300b91be,SK002,SQL,Database,mysql,Dictionary Matching
+455f662faa81,SK001,Python,Programming,Python,Dictionary Matching
+455f662faa81,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+5609547c2284,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+567893ed1711,SK002,SQL,Database,SQL,Dictionary Matching
+56939edef3e6,SK001,Python,Programming,Python,Dictionary Matching
+56939edef3e6,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+56939edef3e6,SK004,Deep Learning,AI/ML,Deep Learning,Dictionary Matching
+56939edef3e6,SK007,AWS,Cloud,AWS,Dictionary Matching
+58420a1a5f85,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+6087d8c07ab9,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+61e4e59654f0,SK001,Python,Programming,Python,Dictionary Matching
+6d1883c9ddff,SK002,SQL,Database,SQL,Dictionary Matching
+6d1883c9ddff,SK010,HTML,Web Development,HTML,Dictionary Matching
+6d1883c9ddff,SK011,CSS,Web Development,CSS,Dictionary Matching
+6d1883c9ddff,SK012,JavaScript,Programming,javascript,Dictionary Matching
+7084ceb5dd7b,SK002,SQL,Database,mysql,Dictionary Matching
+7084ceb5dd7b,SK007,AWS,Cloud,AWS,Dictionary Matching
+7084ceb5dd7b,SK012,JavaScript,Programming,js,Dictionary Matching
+71831741328d,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+762876d7c2e0,SK002,SQL,Database,SQL,Dictionary Matching
+7679948f772e,SK002,SQL,Database,SQL,Dictionary Matching
+7679948f772e,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+78d8ab359f4f,SK001,Python,Programming,Python,Dictionary Matching
+7a1ae15ac6ff,SK012,JavaScript,Programming,javascript,Dictionary Matching
+7a783d7110bc,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+7d0a46390c1c,SK010,HTML,Web Development,HTML,Dictionary Matching
+7d0a46390c1c,SK011,CSS,Web Development,CSS,Dictionary Matching
+7d0a46390c1c,SK012,JavaScript,Programming,javascript,Dictionary Matching
+8a76ae4d70b4,SK002,SQL,Database,SQL,Dictionary Matching
+8a76ae4d70b4,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+8b88f5809911,SK001,Python,Programming,Python,Dictionary Matching
+8b88f5809911,SK002,SQL,Database,SQL,Dictionary Matching
+9433bee63975,SK005,Data Visualization,Data Analytics,Data Visualization,Dictionary Matching
+9518e4548629,SK001,Python,Programming,Python,Dictionary Matching
+959f4ed165d8,SK001,Python,Programming,Python,Dictionary Matching
+959f4ed165d8,SK002,SQL,Database,SQL,Dictionary Matching
+959f4ed165d8,SK007,AWS,Cloud,AWS,Dictionary Matching
+9832679488a7,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+9b85febfe549,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+9c8c4b9277f0,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+9da002de7d3c,SK001,Python,Programming,Python,Dictionary Matching
+9da002de7d3c,SK002,SQL,Database,SQL,Dictionary Matching
+9da002de7d3c,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+a17b66a0a6ee,SK001,Python,Programming,Python,Dictionary Matching
+a17b66a0a6ee,SK007,AWS,Cloud,AWS,Dictionary Matching
+a55789177ea5,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+b3c18a3c479e,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+b942502976ff,SK009,Networking,Networking,Networking,Dictionary Matching
+cbcd342dc4a9,SK002,SQL,Database,mysql,Dictionary Matching
+ce53e215aa3a,SK001,Python,Programming,Python,Dictionary Matching
+cf9bb2ddbd90,SK010,HTML,Web Development,HTML,Dictionary Matching
+cf9bb2ddbd90,SK011,CSS,Web Development,CSS,Dictionary Matching
+cf9bb2ddbd90,SK012,JavaScript,Programming,javascript,Dictionary Matching
+d0c1d891146d,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+d106a05f8862,SK001,Python,Programming,Python,Dictionary Matching
+d8799c371994,SK002,SQL,Database,SQL,Dictionary Matching
+d8799c371994,SK010,HTML,Web Development,HTML,Dictionary Matching
+d8799c371994,SK011,CSS,Web Development,CSS,Dictionary Matching
+d8799c371994,SK012,JavaScript,Programming,javascript,Dictionary Matching
+d8f4e47415b1,SK002,SQL,Database,SQL,Dictionary Matching
+dd435882674f,SK001,Python,Programming,Python,Dictionary Matching
+dd435882674f,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+e17a0bc191a8,SK001,Python,Programming,Python,Dictionary Matching
+e17a0bc191a8,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+e8c7096938b3,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+e8c7096938b3,SK007,AWS,Cloud,AWS,Dictionary Matching
+e8c7096938b3,SK009,Networking,Networking,Networking,Dictionary Matching
+f25016fc4935,SK002,SQL,Database,SQL,Dictionary Matching
+f2878d095ceb,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+f2878d095ceb,SK007,AWS,Cloud,AWS,Dictionary Matching
+f3023609ed16,SK012,JavaScript,Programming,javascript,Dictionary Matching
+f3836d61b37c,SK012,JavaScript,Programming,javascript,Dictionary Matching
+f7e1830281c6,SK007,AWS,Cloud,AWS,Dictionary Matching
+f80e357c1302,SK001,Python,Programming,Python,Dictionary Matching
+f80e357c1302,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+f80e357c1302,SK012,JavaScript,Programming,javascript,Dictionary Matching
+fff833db8722,SK002,SQL,Database,SQL,Dictionary Matching
+0a590fe94fda,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+0a590fe94fda,SK007,AWS,Cloud,AWS,Dictionary Matching
+1aa1e0747dde,SK001,Python,Programming,Python,Dictionary Matching
+377dbf4493c6,SK012,JavaScript,Programming,javascript,Dictionary Matching
+6009d6749c65,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+8456c494d978,SK001,Python,Programming,Python,Dictionary Matching
+8456c494d978,SK002,SQL,Database,SQL,Dictionary Matching
+90363b042071,SK001,Python,Programming,Python,Dictionary Matching
+90363b042071,SK007,AWS,Cloud,AWS,Dictionary Matching
+90363b042071,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+9b21a7823090,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+a6499b421ba1,SK007,AWS,Cloud,AWS,Dictionary Matching
+a6c9ffb30f3d,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+aacc8d866d3b,SK001,Python,Programming,Python,Dictionary Matching
+aacc8d866d3b,SK002,SQL,Database,SQL,Dictionary Matching
+aacc8d866d3b,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+c2b478e07e56,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+c7e4cb588962,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+e64dcf60e4a1,SK001,Python,Programming,Python,Dictionary Matching
+e64dcf60e4a1,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+e83e1e39c308,SK009,Networking,Networking,Networking,Dictionary Matching
+ef977efb16f9,SK007,AWS,Cloud,AWS,Dictionary Matching
+f2a2f9a5cb49,SK001,Python,Programming,Python,Dictionary Matching
+f2a2f9a5cb49,SK002,SQL,Database,SQL,Dictionary Matching
+f2a2f9a5cb49,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+f2a2f9a5cb49,SK005,Data Visualization,Data Analytics,Data Visualization,Dictionary Matching
+f2a2f9a5cb49,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+0c4388bffe83,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+cbb4f42b4dd2,SK001,Python,Programming,Python,Dictionary Matching
+cbb4f42b4dd2,SK002,SQL,Database,SQL,Dictionary Matching
+cbb4f42b4dd2,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+de3f8974a6fd,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+b948b92e8fde,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+c6283610088f,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+d34285bc9908,SK001,Python,Programming,Python,Dictionary Matching
+d34285bc9908,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+d8320bc92d81,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+083e66dd2127,SK001,Python,Programming,Python,Dictionary Matching
+08dbb82064d9,SK001,Python,Programming,Python,Dictionary Matching
+08dbb82064d9,SK002,SQL,Database,SQL,Dictionary Matching
+152f08707f91,SK001,Python,Programming,Python,Dictionary Matching
+152f08707f91,SK007,AWS,Cloud,AWS,Dictionary Matching
+208b04e537d5,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+2f87c894e2b5,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+33039160f1da,SK002,SQL,Database,SQL,Dictionary Matching
+4001d02c43fe,SK001,Python,Programming,Python,Dictionary Matching
+4001d02c43fe,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+56262d09c33d,SK002,SQL,Database,SQL,Dictionary Matching
+56262d09c33d,SK012,JavaScript,Programming,javascript,Dictionary Matching
+5650e53ac8d9,SK002,SQL,Database,SQL,Dictionary Matching
+6109cdc8dd7a,SK001,Python,Programming,Python,Dictionary Matching
+6acf94103d85,SK002,SQL,Database,SQL,Dictionary Matching
+6acf94103d85,SK010,HTML,Web Development,HTML,Dictionary Matching
+6acf94103d85,SK012,JavaScript,Programming,javascript,Dictionary Matching
+7f6bd0b4717a,SK002,SQL,Database,SQL,Dictionary Matching
+8f4cb71c4dc7,SK001,Python,Programming,Python,Dictionary Matching
+8f4cb71c4dc7,SK010,HTML,Web Development,HTML,Dictionary Matching
+ac151622f0fb,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+b09b723e1258,SK012,JavaScript,Programming,javascript,Dictionary Matching
+bdaaf7ff40eb,SK002,SQL,Database,SQL,Dictionary Matching
+de7c24e6eeed,SK002,SQL,Database,SQL,Dictionary Matching
+088e271eeaec,SK002,SQL,Database,SQL,Dictionary Matching
+13c2ff1ff78b,SK002,SQL,Database,mysql,Dictionary Matching
+1561b00d9303,SK001,Python,Programming,Python,Dictionary Matching
+1561b00d9303,SK002,SQL,Database,SQL,Dictionary Matching
+1561b00d9303,SK003,Machine Learning,AI/ML,ml,Dictionary Matching
+20c6c2c8077b,SK012,JavaScript,Programming,javascript,Dictionary Matching
+2922d97d0a0a,SK002,SQL,Database,mysql,Dictionary Matching
+2b84379e6505,SK009,Networking,Networking,Networking,Dictionary Matching
+3376de956700,SK005,Data Visualization,Data Analytics,Data Visualization,Dictionary Matching
+3376de956700,SK007,AWS,Cloud,AWS,Dictionary Matching
+36c75fd1d7f5,SK002,SQL,Database,mysql,Dictionary Matching
+36c75fd1d7f5,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+377da2df5d31,SK002,SQL,Database,SQL,Dictionary Matching
+377da2df5d31,SK007,AWS,Cloud,AWS,Dictionary Matching
+4019805f0e3d,SK005,Data Visualization,Data Analytics,Data Visualization,Dictionary Matching
+5219d9e171e9,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+52f09adf3ad7,SK009,Networking,Networking,Networking,Dictionary Matching
+545fbf263f26,SK009,Networking,Networking,Networking,Dictionary Matching
+54c6dfdb2f94,SK002,SQL,Database,SQL,Dictionary Matching
+56a7d44da734,SK007,AWS,Cloud,AWS,Dictionary Matching
+56c22d50f0e2,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+56ea85321bc3,SK002,SQL,Database,SQL,Dictionary Matching
+5b9646adfbac,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+5e97943f5392,SK009,Networking,Networking,Networking,Dictionary Matching
+600d7ed18264,SK010,HTML,Web Development,HTML,Dictionary Matching
+600d7ed18264,SK012,JavaScript,Programming,javascript,Dictionary Matching
+61002fc800e1,SK009,Networking,Networking,Networking,Dictionary Matching
+63ef6a9deb90,SK001,Python,Programming,Python,Dictionary Matching
+63ef6a9deb90,SK002,SQL,Database,mysql,Dictionary Matching
+63ef6a9deb90,SK010,HTML,Web Development,HTML,Dictionary Matching
+63ef6a9deb90,SK011,CSS,Web Development,CSS,Dictionary Matching
+63ef6a9deb90,SK012,JavaScript,Programming,js,Dictionary Matching
+6b438be9beed,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+6fbed5045aa8,SK001,Python,Programming,Python,Dictionary Matching
+6fbed5045aa8,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+73ad1b99360e,SK009,Networking,Networking,Networking,Dictionary Matching
+7791e8d0fecb,SK001,Python,Programming,Python,Dictionary Matching
+7791e8d0fecb,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+7791e8d0fecb,SK012,JavaScript,Programming,javascript,Dictionary Matching
+7a0e2e30bf19,SK002,SQL,Database,SQL,Dictionary Matching
+7e45e16bc463,SK001,Python,Programming,Python,Dictionary Matching
+7ef1ba60dd82,SK002,SQL,Database,SQL,Dictionary Matching
+845766212be5,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+8821fd1fb964,SK002,SQL,Database,mysql,Dictionary Matching
+8821fd1fb964,SK010,HTML,Web Development,HTML,Dictionary Matching
+8821fd1fb964,SK011,CSS,Web Development,CSS,Dictionary Matching
+8821fd1fb964,SK012,JavaScript,Programming,javascript,Dictionary Matching
+8b06cfa91118,SK001,Python,Programming,Python,Dictionary Matching
+8b06cfa91118,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+8cb2f5ce3645,SK001,Python,Programming,Python,Dictionary Matching
+8cb2f5ce3645,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+8cbd97bec4e8,SK007,AWS,Cloud,AWS,Dictionary Matching
+8fd6d12ef6db,SK007,AWS,Cloud,AWS,Dictionary Matching
+8fd6d12ef6db,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+989d6186bc08,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+9e6a2c3d3278,SK001,Python,Programming,Python,Dictionary Matching
+9e6a2c3d3278,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+a21f5850521d,SK002,SQL,Database,SQL,Dictionary Matching
+a21f5850521d,SK012,JavaScript,Programming,javascript,Dictionary Matching
+afb43edf9bae,SK001,Python,Programming,Python,Dictionary Matching
+afb43edf9bae,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+b10e4d322ff4,SK002,SQL,Database,SQL,Dictionary Matching
+b2bf9552de7c,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+bf23162c8a18,SK002,SQL,Database,mysql,Dictionary Matching
+c5f47b876e0d,SK001,Python,Programming,Python,Dictionary Matching
+cd04481ddf9a,SK001,Python,Programming,Python,Dictionary Matching
+cd04481ddf9a,SK002,SQL,Database,SQL,Dictionary Matching
+cd04481ddf9a,SK007,AWS,Cloud,AWS,Dictionary Matching
+ce2e5c2b39ab,SK001,Python,Programming,Python,Dictionary Matching
+ce2e5c2b39ab,SK003,Machine Learning,AI/ML,Machine Learning,Dictionary Matching
+d4fa2c53269d,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+d6f2208bf481,SK002,SQL,Database,mysql,Dictionary Matching
+d7c25cb20bf9,SK009,Networking,Networking,Networking,Dictionary Matching
+d7c25cb20bf9,SK010,HTML,Web Development,HTML,Dictionary Matching
+d7c25cb20bf9,SK011,CSS,Web Development,CSS,Dictionary Matching
+dad5ecefcb82,SK002,SQL,Database,SQL,Dictionary Matching
+dad5ecefcb82,SK005,Data Visualization,Data Analytics,Data Visualization,Dictionary Matching
+dad5ecefcb82,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+dec7469d9ade,SK001,Python,Programming,Python,Dictionary Matching
+e21043ce470a,SK007,AWS,Cloud,amazon web services,Dictionary Matching
+e5369fc10bbf,SK001,Python,Programming,Python,Dictionary Matching
+e838c1e7bba4,SK001,Python,Programming,Python,Dictionary Matching
+e838c1e7bba4,SK002,SQL,Database,SQL,Dictionary Matching
+e838c1e7bba4,SK007,AWS,Cloud,AWS,Dictionary Matching
+e838c1e7bba4,SK012,JavaScript,Programming,javascript,Dictionary Matching
+ebe9e684960d,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+fb5199b73ec8,SK012,JavaScript,Programming,javascript,Dictionary Matching
+fd04c3ea8882,SK002,SQL,Database,SQL,Dictionary Matching
+fd04c3ea8882,SK007,AWS,Cloud,AWS,Dictionary Matching
+ff79595019a0,SK005,Data Visualization,Data Analytics,Data Visualization,Dictionary Matching
+ff79595019a0,SK006,Excel,Data Analytics,Excel,Dictionary Matching

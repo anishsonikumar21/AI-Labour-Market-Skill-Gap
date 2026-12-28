@@ -1,0 +1,3029 @@
+
+
+===== PAGE 1 =====
+
+ 
+ 
+ 
+ 
+ 
+ 
+GOVERNMENT OF INDIA 
+MINISTRY OF SKILL  
+DEVELOPMENT & ENTREPRENEURSHIP 
+DIRECTORATE GENERAL OF TRAINING 
+ 
+COMPETENCY BASED CURRICULUM 
+ 
+COMPUTER OPERATOR AND PROGRAMMING 
+ASSISTANT (COPA) 
+(Duration: One Year) 
+CRAFTSMEN TRAINING SCHEME (CTS) 
+NSQF LEVEL- 3.5 
+ 
+SECTOR – IT & ITeS 
+ 
+ 
+ 
+ 
+
+
+
+===== PAGE 2 =====
+
+  
+  
+ 
+ 
+ 
+COMPUTER OPERATOR  
+AND PROGRAMMING ASSISTANT 
+ 
+(Non-Engineering Trade) 
+ 
+ 
+(Revised in March 2023) 
+ 
+Version: 2.0 
+ 
+ 
+ 
+CRAFTSMEN TRAINING SCHEME (CTS) 
+ 
+NSQF LEVEL – 3.5 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Developed By 
+ 
+Ministry of Skill Development and Entrepreneurship 
+Directorate General of Training  
+CENTRAL STAFF TRAINING AND RESEARCH INSTITUTE 
+EN-81, Sector-V, Salt Lake City, 
+ Kolkata – 700 091  
+www.cstaricalcutta.gov.in 
+ 
+  
+
+
+===== PAGE 3 =====
+
+  
+  
+ 
+ 
+ 
+ 
+S No. Topics Page No. 
+1.  Course Information 1 
+2.  Training System 2 
+3.  Job Role 6 
+4.  General Information 8 
+5.  Learning Outcome 10 
+6.   Assessment Criteria 11 
+7.  Trade Syllabus  14 
+8.  Annexure I (List of Trade Tools & Equipment) 38 
+9.  Annexure II (List of Trade experts) 40 
+ 
+ 
+ 
+ 
+ 
+ 
+CONTENTS 
+
+
+===== PAGE 4 =====
+
+  
+  
+ 
+1 
+ 
+Computer Operator and Programming Assistant 
+ 
+ 
+ 
+During the one-year duration of Computer Operator and Programming Assistant trade a 
+candidate is trained on professional skill, professional knowledge and Employability skill related 
+to job role. In addition to this a candidate is entrusted to undertake project work and 
+extracurricular activities to build up confidence. The Broad components covered under the 
+professional skill subject are as below: 
+ 
+The trainee learns about safety and environment, use of fire extinguishers. He learns 
+about trade tools, identifies computer peripherals, internal components, basic DOS commands, 
+Windows and Linux interface and its related software installation process. Trainees will work with 
+MS Office package to create word document, practice with excel sheet and get idea to create a 
+good power point presentation, maintain database with MS Access. They will set up and 
+configure a network system of an organization. They will understand and able to work on 
+Advanced excel concepts. They will use internet to search information using browser along with 
+official/ social communication process. Trainees will learn E-commerce system and will be able to 
+browse, select and transact using different E-commerce websites. They will identify different type 
+of cybercrimes now days and will be able to secure information from Internet by using cyber 
+security concept. The trainees will be able to use cloud for their projects. They will comprehend 
+the basic programming techniques and can create algorithms and flow charts. Trainees will create 
+basic static webpage using HTML. Trainees can go on industrial visit or projects specified in the 
+syllabus.  The trainee learns scripting language i.e. JavaScript and will develop dynamic webpage 
+and hosting technique in a registered domain.  They will be able to develop programmes using 
+Python. 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+1. COURSE INFORMATION 
+
+
+===== PAGE 5 =====
+
+  
+  
+ 
+2 
+ 
+Computer Operator and Programming Assistant 
+ 
+ 
+2.1 GENERAL 
+ 
+The Directorate General of Training (DGT) under Ministry of Skill Development & 
+Entrepreneurship offers a range of vocational training courses catering to the need of different 
+sectors of economy/ Labour market. The vocational training programmes are delivered under the 
+aegis of Directorate General of Training (DGT). Craftsman Training Scheme (CTS) with variants 
+and Apprenticeship Training Scheme (ATS) are two pioneer schemes of DGT for strengthening 
+vocational training. 
+“Computer Operator and Programming Assistant” trade under CTS is one of the most 
+popular courses delivered nationwide through network of ITIs. The course is of one year duration. 
+It mainly consists of Domain area and Core area. The Domain area (Trade Theory & Practical) 
+imparts professional skills and knowledge, while Core area (Employability Skills) imparts requisite 
+core skill, knowledge and life skills. After passing out the training program, the trainee is awarded 
+National Trade Certificate (NTC) by DGT which is recognized worldwide. 
+ 
+Trainee needs to demonstrate broadly that they are able to: 
+● Read and interpret technical parameters/ documentation, plan and organize work 
+processes, identify necessary materials and tools. 
+● Perform task with due consideration to safety rules, accident prevention regulations and 
+environmental protection stipulations. 
+● Apply professional knowledge & employability skills while performing the job and repair & 
+maintenance work. 
+● Check the job/ assembly as per drawing for functioning identify and rectify errors in job/ 
+assembly. 
+● Document the technical parameter related to the task undertaken. 
+ 
+2.2 PROGRESSION PATHWAYS 
+ 
+● Can join industry as computer operator and will progress further as assistant programmer, 
+programmer and can rise up to the level of senior programmer. 
+● Can become Entrepreneur in the related field. 
+● Can join Apprenticeship programme in different types of industries leading to National 
+Apprenticeship certificate (NAC). 
+● Can join Crafts Instructor Training Scheme (CITS) in the trade for becoming instructor in 
+ITIs.  
+● Can join Advanced Diploma (Vocational) courses under DGT as applicable.  
+2. TRAINING SYSTEM 
+
+
+===== PAGE 6 =====
+
+  
+  
+ 
+3 
+ 
+Computer Operator and Programming Assistant 
+ 
+2.3 COURSE STRUCTURE 
+ 
+Table below depicts the distribution of training hours across various course elements 
+during a period of one year: - 
+S No. Course Element Notional Training Hours 
+1 Professional Skill (Trade Practical) 840 
+2 Professional Knowledge (Trade Theory) 240 
+3 Employability Skills 120 
+ Total 1200 
+ 
+Every year 150 hours of mandatory OJT (On the Job Training) at nearby industry, wherever not 
+available then group project is mandatory. 
+On the Job Training (OJT)/ Group Project 150 
+Optional Courses (10th/ 12th class certificate along with ITI 
+certification or add on short term courses) 
+240 
+ 
+Trainees of one-year or two-year trade can also opt for optional courses of up to 240 hours  in 
+each year for 10th/ 12th class certificate along with ITI certification, or, add on short term courses 
+ 
+2.4 ASSESSMENT & CERTIFICATION 
+ 
+The trainee will be tested for his skill, knowledge, and attitude during the period of course 
+through formative assessment and at the end of the training programme through summative 
+assessment as notified by the DGT from time to time. 
+a) The Continuous Assessment (Internal) during the period of training will be done by Formative 
+assessment method by testing for assessment criteria listed against learning outcomes. The 
+training institute must maintain individual trainee portfolio as detailed in assessment guideline. 
+The marks of internal assessment will be as per the formative assessment template provided on 
+www.bharatskills.gov.in 
+b) The final assessment will be in the form of summative assessment. The All-India Trade Test for 
+awarding NTC will be conducted by Controller of examinations, DGT as per the guideline. The 
+pattern and marking structure are being notified by DGT from time to time. The learning 
+outcome and assessment criteria will be basis for setting question papers for final assessment. 
+The examiner during final examination will also check individual trainee’s profile as detailed in 
+assessment guideline before giving marks for practical examination. 
+ 
+
+
+===== PAGE 7 =====
+
+  
+  
+ 
+4 
+ 
+Computer Operator and Programming Assistant 
+ 
+2.4.1 PASS REGULATION 
+ 
+For the purposes of determining the overall result, weightage of 100% is applied for six 
+months and one year duration courses and 50% weightage is applied to each examination for two 
+years courses. The minimum pass percent for Trade Practical and Formative assessment is 60% & 
+for all other subjects is 33%.  
+ 
+2.4.2 ASSESSMENT GUIDELINE 
+ 
+Appropriate arrangements should be made to ensure that there will be no artificial 
+barriers to assessment. The nature of special needs should be taken into account while 
+undertaking assessment. Due consideration should be given while assessing for teamwork, 
+avoidance/reduction of scrap/wastage and disposal of scarp/wastage as per procedure, 
+behavioural attitude, sensitivity to environment and regularity in training. The sensitivity towards 
+OSHE and self-learning attitude are to be considered while assessing competency. 
+ 
+Assessment will be evidence based comprising some of the following: 
+● Job carried out in labs/workshop 
+● Record book/ daily diary 
+● Answer sheet of assessment 
+● Viva-voce  
+● Progress chart 
+● Attendance and punctuality  
+● Assignment  
+● Project work 
+● Computer based multiple choice question examination  
+● Practical Examination 
+ 
+Evidence and records of internal (Formative) assessments are to be preserved until 
+forthcoming year examination for audit and verification by examination body. The following 
+marking pattern to be adopted while assessing: 
+ 
+Performance Level Evidence 
+(a) Marks  in the range of 60 -75% to be allotted during assessment 
+For performance in this grade, the candidate 
+with occasional guidance and showing due 
+regard for safety procedures and practices, has 
+produced work which demonstrates attainment 
+of an acceptable standard of craftsmanship.  
+ 
+● Demonstration of good skills and accuracy in 
+the field of work/ assignments.  
+● A fairly good level of neatness and 
+consistency to accomplish job activities. 
+● Occasional support in completing the task/ 
+job. 
+
+
+===== PAGE 8 =====
+
+  
+  
+ 
+5 
+ 
+Computer Operator and Programming Assistant 
+ 
+(b)Marks in the range of above75% - 90% to be allotted during assessment 
+For this grade, the candidate, with little guidance 
+and showing due regard for safety procedures 
+and practices, has produced work which 
+demonstrates attainment of a reasonable 
+standard of craftsmanship.  
+ 
+● Good skill levels and accuracy in the field of 
+work/ assignments.  
+● A good level of neatness and consistency to 
+accomplish job activities. 
+● Little support in completing the task/ job. 
+(c) Marks in the range of above 90% to be allotted during assessment 
+ 
+For performance in this grade, the candidate, 
+with minimal or no support in organization and 
+execution and with due regard for safety 
+procedures and practices, has produced work 
+which demonstrates attainment of a high 
+standard of craftsmanship.  
+● High skill levels and accuracy in the field of 
+work/ assignments.  
+● A high level of neatness and consistency to 
+accomplish job activities. 
+● Minimal or no support in completing the 
+task/ job. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+
+
+===== PAGE 9 =====
+
+  
+  
+ 
+6 
+ 
+Computer Operator and Programming Assistant 
+ 
+ 
+ 
+ 
+Computer Operator: operates computer and peripheral equipment to process business, 
+scientific, engineering, or other data, according to operating instructions. Enters commands, 
+using keyboard of computer terminal, and presses buttons and flips switches on computer and 
+peripheral equipment, such as tape drive, printer, data communications equipment, and plotter, 
+to integrate and operate equipment, following operating instructions and schedule. Loads 
+peripheral equipment with selected materials, such as tapes and printer paper for operating runs, 
+or oversees loading of peripheral equipment by Peripheral Equipment Operators. Enters 
+commands to clear computer system and start operation, using keyboard of computer terminal. 
+Observes peripheral equipment and error messages displayed on monitor of terminal to detect 
+faulty output or machine stoppage. Enters commands to correct error or stoppage and resume 
+operations. Notifies supervisor of errors or equipment stoppage. Clears equipment at end of 
+operating run and reviews schedule to determine next assignment. Records problems which 
+occurred, such as down time, and actions taken. May answer telephone calls to assist computer 
+users encountering problem. May assist workers in classifying, cataloguing, and maintaining 
+tapes. 
+ 
+Programming Assistant: installs, maintains, and updates computer programs by making minor 
+changes and adjustments to them under the guidance of computing professionals. Maintains and 
+updates documents of computer programs and installations. Applies knowledge of principles and 
+practices in programming and computing in order to identify and solve problems arising in the 
+course of their work. They may receive guidance from managers or professionals. May supervise 
+other workers also. 
+ 
+Web Developer: Web Developer is responsible for designing and maintaining web-based 
+applications that include static and dynamic content. This includes the design, layout, and coding 
+of a website. They may work standalone or along with application/functional developers as part 
+of the overall solution that includes a web-based component. 
+ 
+User Interface Developer: I Developer is responsible for creating complex user interfaces for a 
+variety of applications, such as computer programs, databases, and websites. 
+ 
+Data Communication Analyst/Network Administrator: Data Communication Analyst researches, 
+tests, evaluates, and recommends data communications hardware and software: Identifies areas 
+of operation which need upgraded equipment, such as modems, fibre optic cables and telephone 
+wires. Conducts survey to determine user needs. Reads technical manuals and brochures to 
+determine equipment which meets establishment requirements. Visits vendors to learn about 
+available products or services. Tests and evaluates hardware and software to determine 
+3. JOB ROLE 
+
+
+===== PAGE 10 =====
+
+  
+  
+ 
+7 
+ 
+Computer Operator and Programming Assistant 
+ 
+efficiency, reliability, and compatibility with existing system, using equipment such as computer 
+terminal and modem. Analyses test data and recommends hardware or software for purchase. 
+Develops and writes procedures for installation, use, and solving problems of communications 
+hardware and software. Monitors system performance. Trains users in use of equipment. Assists 
+users to identify and solve data communication problem. May write technical specifications to 
+send to vendors for bid. May oversee or assist in the installation of communications hardware. 
+May perform minor equipment repairs. 
+ 
+Reference NCO-2015: - 
+i) 4131.0600 – Computer Operator 
+i) 3514.0300 – Programming Assistant 
+ii) 2513.0101 – Web Developer  
+iii) 2513.0201 – User Interface Developer 
+iv) 2523.0100 – Data Communication Analyst/Network Administrator 
+ 
+Reference NOS: 
+i) SSC/N3022 
+ii) SSC/N0503 
+iii) SSC/N0501 
+iv) SSC/N8115 
+v) SSC/N8116 
+vi)  SSC/N8117  
+vii) SSC/N9402 
+viii) SSC/N9403 
+ix) SSC/N0305 
+x) SSC/N0901 
+xi) SSC/N0922 
+xii) SSC/N9405 
+xiii) SSC/N9406 
+xiv) SSC/N9407 
+  
+
+
+===== PAGE 11 =====
+
+  
+  
+ 
+8 
+ 
+Computer Operator and Programming Assistant 
+ 
+ 
+ 
+Name of the Trade COMPUTER OPERATOR AND PROGRAMMING ASSISTANT 
+NCO - 2015 4131.0600, 3514.0300, 2513.0101, 2513.0201, 2523.0100 
+NOS Covered 
+SSC/N3022, SSC/N0503, SSC/N0501, SSC/N9402, SSC/N9403, 
+SSC/N0305, SSC/N0901, SSC/N0922, SSC/N9405, SSC/N9406, 
+SSC/N9407, SSC/N8115, SSC/N8116,  SSC/N8117 
+NSQF Level Level-3.5 
+Duration of Craftsmen 
+Training One Year (1200 Hours + 150 hours OJT/Group Project) 
+Entry Qualification Passed 10th class examination  
+Minimum Age  14 years as on first day of academic session. 
+Eligibility for PwD LD, CP, LC, DW, AA, LV, HH, AUTISM, SLD 
+Unit Strength (No. Of 
+Student) 24 (There is no separate provision of supernumerary seats) 
+Space Norms 60 sq. metre 
+Power Norms 5.5 KW 
+Instructors Qualification for 
+1. Computer Operator 
+And Programming 
+Assistant Trade 
+B.Voc/Degree in Computer Science/ Computer Application/ IT from 
+AITCE/UGC Recognized University with one year experience in the 
+relevant field. 
+OR 
+Post Graduate in Computer Science /Computer Application / IT from 
+UGC Recognized University or NIELIT B Level with one year experience 
+in the relevant field. 
+OR 
+PGDCA from UGC recognized University or NIELIT A Level with two 
+year experience in the relevant field. 
+OR 
+03 years Diploma in Computer Science / IT from recognized Board/ 
+Institute or relevant Advanced Diploma (Vocational) from DGT with 
+two year experience in the relevant field. 
+OR 
+NTC/NAC in COPA or any trade in IT-ITeS sector trade with three year 
+experience in the relevant field. 
+Essential Qualification:  
+Relevant Regular / RPL variants of National Craft Instructor Certificate 
+(NCIC) under DGT. 
+2. Employability Skill MBA/ BBA / Any Graduate/ Diploma in any discipline with Two years’ 
+experience with short term ToT Course in Employability Skills from 
+4. GENERAL INFORMATION 
+
+
+===== PAGE 12 =====
+
+  
+  
+ 
+9 
+ 
+Computer Operator and Programming Assistant 
+ 
+DGT institutes. 
+(Must have studied English/ Communication Skills and Basic Computer 
+at 12th / Diploma level and above)  
+OR 
+Existing Social Studies Instructors in ITIs with short term ToT Course in 
+Employability Skills from DGT institutes. 
+3. Minimum Age for 
+Instructor 
+21 Years 
+List of Tools & 
+Equipment As per Annexure-I 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+
+
+===== PAGE 13 =====
+
+  
+  
+ 
+10 
+ 
+Computer Operator and Programming Assistant 
+ 
+ 
+Learning outcomes are a reflection of total competencies of a trainee and assessment will 
+be carried out as per the assessment criteria. 
+ 
+5.1 LEARNING OUTCOMES 
+1. Install and setup operating system and related software in a computer following safety 
+precautions. (NOS: SSC/N3022) 
+2. Create, format and edit document using word processing application software. (NOS: 
+SSC/N3022) 
+3. Create, format, edit and develop a workbook by using spreadsheet application software. 
+(NOS: SSC/N3022) 
+4. Create and customize slides for presentation. (NOS: SSC/N3022) 
+5. Create and manage database file using MySQL.  (SSC/N8115, SSC/N8116, SSC/N8117) 
+6. Install, setup/configure, troubleshoot and secure computer network including Internet. 
+(NOS: SSC/N3022) 
+7. Develop web pages using HTML and CSS.  (NOS: SSC/N0503, SSC/N0501) 
+8. Develop web pages using Java Script. (NOS: SSC/N0503, SSC/N0501) 
+9. Create workbooks with advanced formulae, macros, charts, pivot tables and 
+demonstrate ability to use Power tools. (NOS: SSC/N9402) 
+10. Browse, select and transact using E commerce websites. (NOS: SSC/N9403) 
+11. Secure information from Internet by using cyber security concept. NOS (SSC/N0305, 
+SSC/N0901, SSC/N0922) 
+12. Explain Cloud concepts & services. (NOS: SSC/N9405) 
+13. Write programs using Python / Java language. (NOS: SSC/N9406, SSC/N9407) 
+ 
+ 
+  
+5. LEARNING OUTCOME 
+
+
+===== PAGE 14 =====
+
+  
+  
+ 
+11 
+ 
+Computer Operator and Programming Assistant 
+ 
+ 
+ 
+LEARNING OUTCOMES ASSESSMENT CRITERIA 
+1. Install and setup 
+operating system and 
+related software in a 
+computer following 
+safety precautions. 
+(NOS: SSC/N3022) 
+Identify basic first aid and use them under different circumstances. 
+Identify different fire extinguisher and use the same as per 
+requirement. 
+Assemble a computer 
+Install and configure Windows OS. 
+Install the printer and other peripheral devices. 
+Install application software. 
+Troubleshoot the PC. 
+Execute DOS and LINUX commands. 
+Customize Windows and LINUX OS settings. 
+ 
+2. Create, format and edit 
+document using word 
+processing application 
+software. 
+(NOS: SSC/N3022) 
+Create your resume using editing/formatting options in a document. 
+Create purchase order using tables and images. 
+Create magazine using columns page borders, header footers. 
+Create an invitation letter using mail merge for n invitees. 
+ 
+3. Create, format, edit and 
+develop a workbook by 
+using spreadsheet 
+application software. 
+      (NOS: SSC/N3022) 
+Identify Excel tools in the Ribbon. 
+Create mark sheet using a spreadsheet with data validation. 
+Create a chart for the mark sheet.  
+Create Pay slip using functions and formulae with sharing two 
+different sheets/files. 
+Create a table and Perform Sorting; filtering, Subtotal, validation, and 
+goal seek on a table.  
+Prepare a pivot table on any existing table with data. 
+Create a table and Perform Sorting; filtering, Subtotal, validation, and 
+goal seek on a table.  
+Prepare a pivot table on any existing table with data. 
+ 
+4. Create and customize 
+slides for presentation. 
+      (NOS: SSC/N3022) 
+Create simple presentations 
+Create presentations with tables, images & graphic elements 
+Create presentations with audio & video elements with transitions 
+ 
+5. Create and manage 
+database file by using 
+MySQL.  
+(NOS: SSC/N8115, 
+SSC/N8116, SSC/N8117) 
+ 
+ 
+Create simple database on Relational Database in MySQL using data 
+validation, filters, sorting, query.  
+Import, Export, Link, Backup and Retrieve database in MySQL. 
+Create query with functions, joins, sub-query. 
+ 
+6. ASSESSMENT CRITERIA 
+
+
+===== PAGE 15 =====
+
+  
+  
+ 
+12 
+ 
+Computer Operator and Programming Assistant 
+ 
+6. Install, setup/configure, 
+troubleshoot and secure 
+computer network 
+including Internet. 
+(NOS: SSC/N3022) 
+ 
+ 
+Identify different cables and connectors used in networking. 
+Assign Computer Name and workgroup to a computer Prepare UTP 
+cross cable & connect computers. 
+Share a printer with Network. 
+Share Internet using Windows Tools. 
+Check Network connectivity. 
+Configure HUB & Switch. 
+Configure DHCP and firewall. 
+Secure Network with various tools. 
+Create E Mail ID and sending / receiving mails Perform text chat and 
+video chat using social network sites Configure Outlook Express. 
+ 
+7. Develop web pages 
+using HTML, CSS. 
+(NOS: SSC/N0503, 
+SSC/N0501) 
+ 
+Create Text, Lists, Tables, and Frames with HTML. 
+Create Hyperlinks, Images and Multimedia Working with Forms and 
+controls. 
+Create Lists and Tables with CSS. 
+Create Box Model by using borders, Padding, and Margin with CSS. 
+Create CSS document by Grouping, Dimension, Display, Positioning, 
+Floating, Align, Pseudo class, Navigation Bar, Image Sprites, Attribute 
+sector. 
+Create simple static Web Pages using internal styles (CSS) and external 
+style. 
+ 
+8. Develop web pages 
+using Java Script. 
+(NOS: SSC/N0503, 
+SSC/N0501) 
+ 
+Design a dynamic Web Page in JavaScript using various operators. 
+Design a dynamic Web Page in JavaScript using various control 
+statements and looping structures. 
+Design a dynamic Web Page in JavaScript using strings and functions. 
+Design a dynamic Web Page in JavaScript using Arrays and objects. 
+Design a dynamic Web Page in JavaScript using Web Forms and 
+images. 
+ 
+9. Create workbooks with 
+advanced formulas, 
+macros, charts, pivot 
+tables and demonstrate 
+ability to use Power 
+tools.  
+(NOS: SSC/N9402) 
+Create workbooks with advanced functionalities in Excel. 
+Create advanced charts & Pivot Tables. 
+Create output files using specific Power tool. 
+ 
+10. Browse, select and 
+transact using E-
+commerce websites. 
+      (NOS: SSC/N9403) 
+Place order for products from E commerce websites for purchase. 
+Upload a product in E Commerce site for sale. 
+Identify security issues in E- commerce and payment operations. 
+ 
+
+
+===== PAGE 16 =====
+
+  
+  
+ 
+13 
+ 
+Computer Operator and Programming Assistant 
+ 
+11. Secure information from 
+Internet by using cyber 
+security concept.  
+(NOS: SSC/N0305, 
+SSC/N0901, SSC/N0922) 
+Provide firewall security for Internet connection and Network System.  
+Make backup copies of important file, data, and information.  
+Secure your Wi-Fi networks using wireless security features.  
+ 
+12. Explain Cloud concepts 
+& services and Describe 
+Application 
+Development Life Cycle. 
+(NOS: SSC/N9405) 
+ 
+Create cloud concepts. 
+Use common cloud services such as Office 365, Google Drive, 
+Dropbox. 
+Identify the phases of Application Development Life Cycle. 
+Describe Roles in each of phases of the Application Development Life 
+Cycle. 
+ 
+13. Write programs using 
+Python / Java language. 
+(NOS: SSC/N9406, 
+SSC/N9407) 
+ 
+ 
+Install Python / Java. 
+Perform operations on Python / Java; construct simple code and 
+document these. 
+Perform Document code segments using comments and 
+documentation strings. 
+Perform operations using in-built modules / libraries. 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+
+
+===== PAGE 17 =====
+
+  
+  
+ 
+14 
+ 
+Computer Operator and Programming Assistant 
+ 
+ 
+ 
+SYLLABUS FOR COMPUTER OPERATOR AND PROGRAMMING ASSISTANT 
+DURATION: ONE YEAR 
+Duration  Reference Learning Outcome  Professional Skills (Trade Practical) Professional Knowledge (Trade Theory) 
+Professional 
+Skill - 94 Hrs; 
+ 
+Professional 
+Knowledge - 
+32 Hrs 
+Install and setup 
+operating system 
+and related 
+software in a 
+computer following 
+safety precautions.  
+Safe working practices  
+1. Visit COPA Lab. of the 
+institutes and locate the 
+electrical connections with 
+computer system setup.  
+2. Identifying safety symbols 
+and hazard identification.  
+3. Practice safe methods of 
+fire fighting in case of 
+electrical fire.   
+4. Use of fire extinguishers.  
+Assemble a Desktop PC  
+5. Identify computer 
+peripherals and internal 
+components of a desktop 
+computer.  
+6. Assemble components of 
+desktop computer.  
+Using Windows Operating 
+Systems  
+7. Practice on Windows 
+interface and navigating 
+windows.   
+8. Practice on managing files 
+and folders using 
+removable drives.  
+9. Customize the desktop  
+10. Settings and manage user 
+accounts.   
+11. View system properties and 
+control panel details.   
+12. Work with keyboard 
+shortcut commands.   
+13. Print and scan document 
+using different commands.  
+Computer basics and Software 
+Installation  
+Introduction to Computers  
+● Safe working practices  
+● Scope of the COPA 
+trade.  
+● Safety rules and safety 
+signs.  
+● Types and working of 
+fire extinguishers. 
+Introduction to 
+Computer components 
+Introduction to computer 
+system  
+● Concepts of Hardware 
+and Software. 
+● Function of 
+motherboard 
+components and 
+various processors. 
+● Various Input/ Output 
+devices in use and their 
+features 
+Introduction Windows 
+Operating System  
+● Introduction to 
+operating System 
+● Main features of 
+Windows OS  
+● Concept of various 
+shortcut commands.  
+Introduction to the booting 
+process  
+● Introduction to various 
+types of memories and 
+their features.  
+● Basic Hardware and 
+software issues and 
+their solutions. 
+7. TRADE SYLLABUS 
+
+
+===== PAGE 18 =====
+
+  
+  
+ 
+15 
+ 
+Computer Operator and Programming Assistant 
+ 
+14. View the BIOS settings and 
+their modifications.   
+15. Install Windows operating 
+system.   
+16. Format hard disk and 
+create partition.   
+17. Identify and rectify 
+common hardware and 
+software issues during OS 
+installation.   
+18. Install necessary application 
+software for Windows i.e. 
+Office Package, PDF Reader, 
+Media Player etc.   
+19. Configure Bluetooth and 
+Wi-Fi settings.   
+20. Install Drivers for printer, 
+scanner, webcam and DVD 
+etc.  
+21. Burn data, video and audio 
+files on CD/DVD using 
+application software.  
+DOS Command Line Interface  
+22. Use basic DOS commands 
+for directory listing.   
+23. Manage files and folders 
+using DOS commands.  
+Install Ubuntu Linux operating 
+system and execute basic Linux 
+commands  
+24. Installation of Ubuntu Linux 
+operating system  
+25. Install necessary application 
+software for Linux i.e. 
+Office Package, PDF Reader, 
+Media Player etc.  
+26. Use Basic Linux commands 
+for directory listing, file and 
+folder management, 
+password etc.   
+27. Use the Linux graphical user 
+interface for file and folder 
+management, exploring the 
+system etc.  
+28. Customize desktop settings 
+and manage user accounts 
+● Usage of Application 
+software and Antivirus. 
+Introduction to DOS 
+Command Line Interface & 
+Linux Operating Systems  
+● Introduction to basic 
+DOS Internal and 
+External Commands.  
+● Introduction to Open 
+Source Software 
+● Introduction to Linux 
+Operating System 
+features, structure, files 
+and processes 
+● Basic Linux commands. 
+ 
+
+
+===== PAGE 19 =====
+
+  
+  
+ 
+16 
+ 
+Computer Operator and Programming Assistant 
+ 
+in Linux.  
+29. View system properties and 
+manage system setting in 
+Linux.  
+Professional 
+Skill – 47 
+Hrs.; 
+ 
+Professional 
+Knowledge - 
+14 Hrs 
+Create, format, and 
+edit document 
+using word 
+processing 
+application 
+software. 
+Using Word Processing 
+Software  
+Manage documents  
+30. Navigate within 
+documents  
+● Search for text  
+● Link to locations within 
+documents  
+● Move to specific 
+locations and objects in 
+documents  
+● Show and hide 
+formatting symbols and 
+hidden text  
+31. Format documents 
+● Set up document pages 
+● Apply style sets 
+● Insert and modify 
+headers and footers 
+● Configure page 
+background elements 
+32. Save and share documents  
+● Save documents in 
+alternative file formats 
+● Modify basic document 
+properties 
+● Modify print settings 
+● Share documents 
+electronically 
+33. Inspect documents for 
+issues 
+● Locate and remove 
+hidden properties and 
+personal information  
+● Locate and correct 
+accessibility issues  
+● Locate and correct 
+compatibility issues  
+Format documents 
+34. Insert text and paragraphs  
+● Find and replace text  
+● Insert symbols and 
+Using Word Processing 
+Software  
+● Introduction to the 
+various applications in 
+MS office.  
+● Introduction to Word 
+features, Office button, 
+toolbars.  
+● Creating, saving and 
+formatting and printing 
+documents using Word. 
+● Working with objects, 
+macro, mail merge, 
+templates and other 
+tools in Word. 
+ 
+
+
+===== PAGE 20 =====
+
+  
+  
+ 
+17 
+ 
+Computer Operator and Programming Assistant 
+ 
+special characters  
+35. Format text and 
+paragraphs  
+● Apply text effects  
+● Apply formatting by 
+using Format Painter  
+● Set line and paragraph 
+spacing and indentation  
+● Apply built-in styles to 
+text  
+● Clear formatting  
+36. Create and configure 
+document sections  
+● Format text in multiple 
+columns  
+● Insert page, section, and 
+column breaks  
+● Change page setup 
+options for a section  
+Manage tables and lists 
+37. Create tables  
+● Convert text to tables  
+● Convert tables to text  
+● Create tables by 
+specifying rows and 
+columns  
+38. Modify tables  
+● Sort table data  
+● Configure cell margins 
+and spacing  
+● Merge and split cells  
+● Resize tables, rows, and 
+columns  
+● Split tables  
+● Configure a repeating 
+row header  
+39. Create and modify lists  
+● Format paragraphs as 
+numbered and bulleted 
+lists  
+● Change bullet characters 
+and number formats  
+● Define custom bullet 
+characters and number 
+formats  
+● Increase and decrease 
+
+
+===== PAGE 21 =====
+
+  
+  
+ 
+18 
+ 
+Computer Operator and Programming Assistant 
+ 
+list levels  
+● Restart and continue list 
+numbering  
+● Set starting number 
+values  
+Create and manage references  
+40. Create and manage 
+reference elements  
+● Insert footnotes and 
+endnotes  
+● Modify footnote and 
+endnote properties  
+● Create and modify 
+bibliography citation 
+sources  
+● Insert citations for 
+bibliographies  
+41. Create and manage 
+reference tables  
+● Insert tables of contents  
+● Customize tables of 
+contents  
+● Insert bibliographies  
+Manage graphic elements  
+42. Insert illustrations and text 
+boxes  
+● Insert shapes  
+● Insert pictures  
+● Insert 3D models  
+● Insert Smart Art graphics  
+● Insert screenshots and 
+screen clippings  
+● Insert text boxes  
+43. Format illustrations and 
+text boxes  
+● Apply artistic effects  
+● Apply picture effects and 
+picture styles  
+● Remove picture 
+backgrounds  
+● Format graphic elements  
+● Format SmartArt 
+graphics  
+● Format 3D models  
+44. Add text to graphic 
+elements  
+
+
+===== PAGE 22 =====
+
+  
+  
+ 
+19 
+ 
+Computer Operator and Programming Assistant 
+ 
+● Add and modify text in 
+text boxes  
+● Add and modify text in 
+shapes  
+● Add and modify SmartArt 
+graphic content  
+45. Modify graphic elements 
+● Position objects  
+● Wrap text around objects  
+● Add alternative text to 
+objects for accessibility  
+Manage document 
+collaboration 
+46. Add and manage 
+comments 
+● Add comments  
+● Review and reply to 
+comments  
+● Resolve comments  
+● Delete comments  
+47. Manage change tracking 
+● Track changes  
+● Review tracked changes  
+● Accept and reject tracked 
+changes  
+● Lock and unlock change 
+tracking 
+Manage Mailings  
+48. Perform mail merge  
+● Create envelopes 
+● Create labels 
+● Create a new mailing list 
+● Perform mail merge 
+using an existing list 
+Professional 
+Skill - 72 
+Hrs.; 
+ 
+Professional 
+Knowledge - 
+18 Hrs 
+Create, format, edit 
+and develop a 
+workbook by using 
+spreadsheet 
+application 
+software. 
+Spread Sheet Application  
+Manage Worksheets and 
+Workbooks  
+49. Open files in MS Excel  
+● Open MS Excel 
+● Create a new Excel file 
+● Create a new Excel file 
+from a template 
+● Open an existing Excel 
+file 
+50. Import data  
+● Import data from txt files  
+Spread Sheet Application  
+● Introduction to Excel 
+features and Data 
+Types.  
+● Cell referencing and 
+linking Sheets.  
+● Introduction to various 
+functions in all 
+categories of Excel.  
+● Concepts of sorting, 
+filtering and validating 
+data. 
+
+
+===== PAGE 23 =====
+
+  
+  
+ 
+20 
+ 
+Computer Operator and Programming Assistant 
+ 
+● Import data from csv files  
+51. Navigate within workbooks  
+● Search data  
+● Navigate to named cells, 
+ranges or workbook 
+elements  
+● Insert and remove 
+hyperlinks  
+52. Format worksheets and 
+workbooks  
+● Modify page setup  
+● Adjust row height and 
+column width  
+● Customize headers and 
+footers  
+53. Customize options and 
+views  
+● Display and modify 
+content in different 
+views  
+● Freeze rows and columns  
+● Change window views  
+● Modify basic workbook 
+properties  
+● Display formulas  
+54. Configure content for 
+collaboration  
+● Set a print area  
+● Save workbooks in 
+alternative file formats  
+● Configure print settings  
+Manage data cells and ranges  
+55. Manipulate data  
+● Paste data by using 
+special paste options 
+● Fill cells by using Auto Fill 
+● Insert and delete 
+multiple columns or rows 
+● Insert and delete cells 
+56. Format cells and ranges  
+● Merge and Unmerge cells 
+● Modify cell alignment, 
+orientation and 
+indentation 
+● Format cells using 
+Format Painter 
+● Analyzing data using 
+charts, data tables, 
+pivot tables, goal seek 
+and scenarios 
+ 
+
+
+===== PAGE 24 =====
+
+  
+  
+ 
+21 
+ 
+Computer Operator and Programming Assistant 
+ 
+● Wrap text within cells 
+● Apply number formats 
+● Apply cell formats from 
+the Format cells dialog 
+box 
+● Apply cell styles 
+● Clear cell formatting 
+57. Define and reference 
+named ranges  
+● Define a named range 
+● Name a table 
+● Summarize data visually 
+Insert spark lines 
+● Apply built in conditional 
+formatting 
+● Remove conditional 
+formatting 
+Manage tables and table data  
+58. Create and format tables  
+● Create excel tables from 
+cell ranges 
+● Apply table styles 
+● Convert tables to cell 
+ranges 
+59. Manage tables and table 
+data  
+● Add or remove table 
+rows and columns 
+● Configure table style 
+options 
+● Insert and configure total 
+rows 
+60. Filter and sort table data  
+● Filter records 
+● Sort data by multiple 
+columns 
+Perform operations using 
+formulas and functions  
+61. Insert references  
+● Insert relative, absolute 
+and mixed references  
+● Reference named ranges 
+and named tables in 
+formulas 
+62. Calculate and transform 
+data  
+
+
+===== PAGE 25 =====
+
+  
+  
+ 
+22 
+ 
+Computer Operator and Programming Assistant 
+ 
+● Perform calculations 
+using AVERAGE(), MIN(), 
+MAX() and SUM()  
+● Count cells by using 
+COUNT(), COUNTIF() and 
+COUNTBLANK() 
+● Perform conditional 
+operations by using the 
+IF() function 
+63. Format and modify text  
+● Format text using 
+RIGHT(),LEFT() and MID() 
+functions 
+● Format text using 
+UPPER(), LOWER() and 
+LEN() functions 
+● Format text using 
+CONCAT() and 
+TEXTJOIN() functions 
+Manage Charts  
+64. Create Charts  
+● Create charts 
+● Create chart sheets 
+65. Modify charts  
+● Add data series to charts 
+● Switch between rows 
+and columns in source 
+data 
+● Add and modify chart 
+elements 
+● Add trend lines to chart 
+66. Format charts  
+● Apply chart layouts 
+● Apply chart styles 
+● Add alternative text to 
+charts for accessibility 
+Manage Pivot Tables  
+67. Create Pivot Tables 
+● Create Pivot tables from 
+cell ranges 
+● Manipulate fields 
+(columns) to get desired 
+analysis 
+● Use Filters for pivot 
+tables 
+● Represent data as Count, 
+
+
+===== PAGE 26 =====
+
+  
+  
+ 
+23 
+ 
+Computer Operator and Programming Assistant 
+ 
+Sum, Average & % of row 
+/ column 
+● Group data in Columns & 
+rows for aggregate 
+reports 
+Professional 
+Skill - 53 Hrs; 
+ 
+Professional 
+Knowledge -
+13 Hrs 
+Create and 
+customize slides for 
+presentation. 
+Power point Presentations  
+68. Open files in MS 
+PowerPoint  
+● Open MS PowerPoint 
+● Create a new PowerPoint 
+file 
+● Create a new PowerPoint 
+file from a template 
+● Open an existing 
+PowerPoint file 
+69. Format PowerPoint 
+Presentations  
+● Add slides 
+● Add titles and text 
+● Select slide layouts 
+● Add PowerPoint 
+templates  
+● Duplicate slides 
+70. Modify slide masters, 
+handout masters, and note 
+masters  
+● Change the slide master 
+theme or background 
+● Modify slide master 
+content 
+● Modify slide layouts 
+71. Change presentation 
+options and views  
+● Change slide size 
+● Display presentations in 
+different views 
+72. Save and share PowerPoint 
+Presentations  
+● Save presentations in 
+alternative file formats 
+● Configure different Print 
+settings  
+● Share presentations 
+electronically 
+73. Configure and present slide 
+shows  
+Power point Presentations  
+● Image editing, 
+Presentations  
+● Introduction to Open 
+Office. 
+● Introduction to the 
+properties and editing 
+of images. 
+● Introduction to 
+different formats of 
+images and their uses. 
+● Introduction to Power 
+Point and its 
+advantages. 
+● Creating Slide Shows.  
+Fine tuning the presentation 
+and good presentation 
+technique 
+
+
+===== PAGE 27 =====
+
+  
+  
+ 
+24 
+ 
+Computer Operator and Programming Assistant 
+ 
+● Hide unwanted slides 
+while presenting 
+● Configure slide show 
+options 
+● Present slide shows by 
+using Presenter View 
+74. Prepare presentations for 
+collaboration 
+● Protect presentations by 
+using passwords 
+● Export presentations to 
+other formats 
+Format presentations  
+75. Insert text and paragraphs  
+● Find and replace text  
+● Insert symbols and 
+special characters  
+76. Format text and 
+paragraphs  
+● Apply text effects  
+● Apply formatting by 
+using Format Painter  
+● Set line and paragraph 
+spacing and indentation 
+● Apply built-in styles to 
+text  
+77. Create and configure 
+sections 
+● Format text in multiple 
+columns  
+● Text and image 
+presentation styles 
+● Clear formatting  
+Manage tables and bulleted 
+text  
+78. Create tables  
+● Insert tables in 
+PowerPoint 
+● Apply built-in table styles 
+● Create tables by 
+specifying rows and 
+columns  
+79. Modify tables  
+● Insert and delete table 
+rows and columns 
+● Configure cell margins 
+
+
+===== PAGE 28 =====
+
+  
+  
+ 
+25 
+ 
+Computer Operator and Programming Assistant 
+ 
+and spacing  
+● Merge and split cells  
+● Resize tables, rows, and 
+columns  
+80. Create and modify bulleted 
+text  
+● Format paragraphs as 
+numbered and bulleted 
+lists  
+● Change bullet characters 
+and number formats  
+● Increase and decrease 
+list indents 
+● Set starting number 
+values  
+● Restart and continue list 
+numbering on different 
+slides 
+Create and manage reference 
+elements (hyperlinks)  
+● Create hyperlinks within 
+presentations 
+● Create hyperlinks in 
+presentations for files 
+and other sources 
+Manage graphic elements  
+81. Insert illustrations and text 
+boxes  
+● Insert shapes  
+● Insert pictures  
+● Insert SmartArt graphics  
+● Insert screenshots and 
+screen clippings  
+82. Format illustrations and 
+text boxes  
+● Apply artistic effects  
+● Apply picture effects and 
+picture styles  
+● Remove picture 
+backgrounds  
+● Crop images 
+● Format graphic elements  
+● Format SmartArt 
+graphics  
+83. Add and modify text in 
+graphic elements  
+
+
+===== PAGE 29 =====
+
+  
+  
+ 
+26 
+ 
+Computer Operator and Programming Assistant 
+ 
+● Add and modify text in 
+text boxes  
+● Add and modify text in 
+shapes  
+● Add and modify SmartArt 
+graphic text 
+● Create, insert and modify 
+charts 
+Manage Audio & Video 
+elements 
+84. Add Audio elements  
+● Import audio files in 
+presentations 
+● Configure audio playback 
+options 
+85. Add Video elements  
+● Import video files in 
+presentations 
+● Resize video to fit slide 
+● Configure video playback 
+options 
+Manage transitions and 
+animations  
+86. Add slide transitions  
+● Add same slide transition 
+for all slides 
+● Set transition effect 
+duration 
+● Configure transition start 
+and finish options 
+● Customise select slide 
+transitions 
+87. Add animations  
+● Animate text and graphic 
+elements 
+● Order shapes, images, 
+and text boxes 
+● Group shapes, images, 
+and text boxes 
+● Configure animation 
+effects 
+● Configure animation 
+paths 
+● Reorder animations on a 
+slide 
+Manage collaboration  
+
+
+===== PAGE 30 =====
+
+  
+  
+ 
+27 
+ 
+Computer Operator and Programming Assistant 
+ 
+88. Add and manage 
+comments  
+● Add comments  
+● Review and reply to 
+comments  
+Professional 
+Skill - 53 
+Hrs.; 
+ 
+Professional 
+Knowledge - 
+13 Hrs 
+Create and manage 
+database file by 
+using MySQL.  
+Demonstrate on  
+89. Installation of MySQL.  
+90. Troubleshooting basic 
+installation issues.  
+91. Creation and use of 
+database.  
+92. Designing of tables.  
+93. Applying data integrity 
+rules. 
+94. Using the DDL, DCL and 
+DML statements.  
+95. Enforcing constraints, 
+primary key and foreign 
+key.  
+96. Adding indices to Tables.  
+Demonstrate on  
+97. Simple select queries.  
+98. Insert and delete queries 
+Update queries.  
+Demonstrate on  
+99. Using the Number, Date 
+and Character functions. 
+Joins and Functions  
+100. Joins, Group by, 
+Having, Sub query.  
+Database Concepts 
+∙ Concept of DBMS, RDBMS.  
+∙ Data Models, Concept of 
+DBA, Database Users.  
+∙ Database Schema.  
+∙ Designing Database using 
+Normalization Rules.  
+∙ Various data types Data 
+integrity, DDL DML and DCL 
+statements.  
+∙ Enforcing Primary key and 
+foreign key.  
+∙ Adding Indices. 
+ 
+Queries  
+∙ Concepts of Transactions  
+∙ ACID Property of 
+Transaction Constraints. 
+ 
+Joins and Functions  
+∙ Joining of tables  
+∙ Sub Queries 
+∙ Functions used in query 
+like sum, average, max, min, 
+count etc. 
+Professional 
+Skill - 68 Hrs; 
+ 
+Professional 
+Knowledge - 
+16 Hrs 
+Install, setup/ 
+configure, 
+troubleshoot, and 
+secure computer 
+network including 
+Internet.  
+Computer Network  
+Set-up & configure a Computer 
+Network  
+101. View Network 
+connections.  
+102. Connect a computer to a 
+network and share 
+Devices i.e. Printers, files, 
+folders and drives.   
+103. Work with various 
+Network devices, 
+connectors and cables. 
+Create straight and cross 
+cable and punch a UTP 
+cable in the patch socket 
+Communicating in a 
+Connected World  
+● Local Networks,  
+● Communicating on a 
+Local Network, 
+Principles of 
+Communications,  
+● How do Ethernet 
+Networks Work? 
+● How are Networks 
+Built? 
+● Routing Across 
+Networks 
+● Explain how end-user 
+devices and local 
+
+
+===== PAGE 31 =====
+
+  
+  
+ 
+28 
+ 
+Computer Operator and Programming Assistant 
+ 
+and test the connectivity.   
+104. Practice IP Addressing 
+and Subnet masking for 
+IPV4/ IPV6 and pinging to 
+test networks.  
+105. Configure Hub and 
+Switch.  
+106. Set up and configure 
+wired and wireless LAN in 
+a Computer Lab within at 
+least three computers.  
+107. Use patch panel & I/O Box 
+for wired LAN and 
+installing & configuring 
+Internet connection in a 
+single PC and in a LAN.  
+108. Set up a proxy server/ 
+DHCP Server with firewall.   
+109. Set up video conferencing 
+using open-source 
+software.   
+110. Use various tools (by 
+open source /free) for 
+network troubleshooting, 
+maintenance and security 
+for both Wired and 
+Wireless  
+111. Set up Internet access & 
+communication  
+● Set-up internet 
+connectivity 
+● Set-up digital 
+communication 
+112. Use the Internet  
+● Browse the Internet 
+● Use e-mail 
+● Use Social Media 
+● Use the phone for online 
+activities 
+networks interact with 
+the global Internet. 
+● Communicating in a 
+Connected World 
+Explain the concept of 
+network 
+communication.  
+● Local Networks Explain 
+the roles of devices in a 
+network.  
+● What Does a Home 
+Network Look Like? 
+● How Does Wi-Fi Work? 
+● Introduction to LAN 
+Devices, 
+Internetworking 
+Devices, 
+Internet Concepts  
+● Introduction to www, 
+Concept of Internet, 
+Web Browsers, internet 
+servers and search 
+engines. 
+● Concepts of Domain 
+naming Systems and E 
+mail communication. 
+● Introduction to video 
+chatting tools and 
+Social Networking 
+concepts. 
+Professional 
+Skill - 67 Hrs; 
+ 
+Professional 
+Knowledge - 
+17 Hrs 
+Develop web pages 
+using HTML and 
+CSS.  
+Create simple static web pages 
+using HTML tags  
+113. Practice HTML  
+● Practice with basic HTML 
+elements (e.g. head, title, 
+body), tag and attributes.  
+● Design simple web page 
+Web Design Concepts  
+● Concepts of Static and 
+Dynamic Web pages. 
+● Introduction to HTML 
+and various tags in 
+HTML. 
+● Concepts of different 
+
+
+===== PAGE 32 =====
+
+  
+  
+ 
+29 
+ 
+Computer Operator and Programming Assistant 
+ 
+with text, paragraph and 
+line break using HTML 
+tags  
+● Format text, change 
+background colour and 
+insert pictures in web 
+page   
+● Design simple web page 
+with tables and lists.  
+● Use marquees, 
+hyperlinks and mail to 
+link in designing web 
+pages  
+● Create frames, add style 
+and design layout.   
+● Display a web page 
+within a web page using 
+iframes.  
+● Insert text, check and 
+combo box in web page.  
+● Design web page using 
+password field, submit 
+button  
+● Reset button and radio 
+button etc. 
+● Design a web page 
+adding flash file, audio 
+and video files. 
+● Design web page with 
+forms and form controls 
+using HTML tags 
+114. Create simple static web 
+pages using CSS 
+● CSS syntax, Adding 
+colors, fonts, 
+backgrounds, images 
+borders, text alignment, 
+text transformation, Lists 
+etc. 
+● 3 types of CSS   
+● Adding a Navigation 
+Bars(vertical/horizontal 
+bars)  
+● CSS drop downs & Forms  
+● CSS counters and website 
+layout, Multiple 
+controls used in Web 
+Pages. 
+● Concepts of CSS and 
+applying CSS to HTML. 
+● Introduction to open 
+source CMS viz, Joomla, 
+Word press etc. and 
+Web authoring tools 
+viz. Kompozer, Word 
+Press, Front Page etc. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PAGE 33 =====
+
+  
+  
+ 
+30 
+ 
+Computer Operator and Programming Assistant 
+ 
+backgrounds & Putting 
+the stylesheet in a 
+separate file  
+● CSS Animations & CSS 
+Buttons  
+Professional 
+Skill - 173 
+Hrs; 
+ 
+Professional 
+Knowledge -
+35 Hrs 
+Develop web pages 
+using JavaScript.  
+JavaScript 
+Embed JavaScript in HTML 
+Pages  
+115. Practicing the JavaScript 
+in creating dynamic HTML 
+pages.  
+116. Embed JavaScript in HTML 
+to Display Information in 
+Web pages.  
+117. Use error handling 
+techniques in JavaScript.  
+118. Use objects and classes in 
+JavaScript.  
+119. Describe Animation and 
+Multimedia using 
+JavaScript.   
+Create a dynamic website using 
+an open-source tool  
+120. Develop dynamic HTML 
+pages using JavaScript. 
+Deploy a simple web project  
+121. Deploy web project using 
+IIS. 
+Introduction to JavaScript 
+● Introduction to 
+Programming and 
+Scripting Languages. 
+● Introduction to 
+JavaScript and its 
+application for the web. 
+● Introduction to Web 
+Servers and their 
+features. 
+● JavaScript Basics – Data 
+types, Variables, 
+Constants and 
+Conversion between 
+data types.  
+● Arithmetic, 
+Comparison, Logical 
+Operators in JavaScript. 
+Operator precedence.  
+● Program Control 
+Statements and loops 
+in JavaScript.  
+● Arrays in JavaScript – 
+concepts, types and 
+usage.  
+● The String data type in 
+JavaScript. Introduction 
+to String, Math and 
+Date. 
+● Introduction to 
+Functions in JavaScript.  
+● Built in JavaScript 
+functions overview.  
+● Concepts of Pop Up 
+boxes in JavaScript.  
+● Introduction to the 
+Document Object 
+Model.  
+● Concepts of using 
+Animation and 
+multimedia files in Java 
+
+
+===== PAGE 34 =====
+
+  
+  
+ 
+31 
+ 
+Computer Operator and Programming Assistant 
+ 
+Script. 
+Professional 
+Skill – 73 Hrs 
+ 
+Professional 
+Knowledge -  
+17 Hrs. 
+Create workbooks 
+with advanced 
+formulas, macros, 
+charts, pivot tables 
+and demonstrate 
+ability to use Power 
+tools.  
+Data Visualization or analysis 
+using Excel – 
+Create advanced formulas and 
+macros 
+122. Create and modify simple 
+macros  
+123. Perform form controls 
+and create simple data 
+entry form with macros.  
+124. Look up data by using 
+functions.  
+125. Use advanced date 
+functions. 
+Manage advanced charts and 
+tables  
+126. Create and modify 
+advanced charts.  
+127. Create and modify 
+PivotTables.  
+Use Power Query and Power BI  
+128. Create a Power Query, 
+Power Query Function. 
+Invoking the Power Query 
+function and combining 
+queries. Organize the 
+workbook queries  
+129. Use Power BI for simple 
+data visualizations.  
+Make a dashboard in Excel  
+Advanced Excel Concepts - 
+Theory-  
+● MS excel revision (row, 
+columns, basic 
+formatting, insert 
+menu, Print setup, etc.) 
+and Look up 
+introduction and 
+functions 
+● Types of references and 
+cell naming 
+● Excel Linkage Custom 
+Format and Excel 
+Protection 
+● Tips and tricks  
+● Pivot table and Pivot 
+chart  
+● Conditional formatting  
+● Advanced Graphs  
+● Power Queries 
+Professional 
+Skill - 25hrs; 
+ 
+Professional 
+Knowledge - 
+10 Hrs. 
+Browse, select, and 
+transact using E-
+commerce 
+websites.  
+Browse e-Commerce sites to 
+identify products & services  
+130. Demonstrate e-
+Commerce sites.  
+131. List features of e-
+commerce sites.  
+132. Use e-commerce sites to 
+source an item.  
+Shop online  
+133. Undertake transactions 
+on an e-commerce site.  
+Manage e-commerce 
+operations  
+134. Add products to an 
+ecommerce website.  
+e-Commerce  
+● Introduction to E 
+Commerce and 
+advantages.  
+● Building business on 
+the net.  
+● Payment and Order 
+Processing, 
+Authorization, 
+Chargeback and other 
+payment methods.  
+● Security issues and 
+payment gateways. 
+
+
+===== PAGE 35 =====
+
+  
+  
+ 
+32 
+ 
+Computer Operator and Programming Assistant 
+ 
+135. Practice order processing.  
+136. Practice payment 
+processing.  
+137. Identify common security 
+issues. 
+Professional 
+Skill - 20 Hrs 
+ 
+Professional 
+Knowledge - 
+10 Hrs. 
+Secure information 
+from Internet by 
+using cyber security 
+concept. 
+138. Protect information, 
+computers and networks 
+from viruses, spyware 
+and other malicious code  
+● Explain Cyber security  
+● Secure computers & the 
+network  
+● Reduce cyber security 
+threats  
+● Secure a Wi-Fi Network  
+● Use Anti-Virus software  
+● Perform back-ups of files, 
+data & information  
+139. Explain compliance with 
+IT Act  
+● Identify steps for 
+information privacy.  
+● Identify common 
+cybercrimes and 
+penalties applicable.  
+Cyber Security  
+● Overview of 
+Information Security, 
+SSL, HTTPS, Security 
+threats, information 
+Security vulnerability 
+and Risk management.  
+● Introduction to 
+Directory Services, 
+Access Control, 
+Security, Privacy 
+protection, Audit and 
+Security.  
+● Introduction to IT Act 
+and penalties for 
+cybercrimes. 
+Professional 
+Skill –25 Hrs; 
+ 
+Professional 
+Knowledge 
+15 Hrs. 
+Explain Cloud 
+concepts &services 
+and Describe 
+Application 
+Development Life 
+Cycle. 
+Cloud Computing  
+Working with Cloud Services  
+140. Practice with IaaS using 
+free cloud services.  
+141. Practice with PaaS using 
+free cloud services.  
+142. Practice with SaaS using 
+free cloud services.  
+ 
+Web hosting in Cloud  
+143. Host a website in a free 
+cloud.  
+Develop an application and 
+perform the Application 
+Development Life Cycle  
+144. Identify Phases of the 
+Application Development 
+Life Cycle.  
+145. Describe Roles in each of 
+the phases of Application 
+Introduction to Cloud 
+Computing  
+● Benefits of cloud 
+services, different 
+categories. 
+● Resources available in 
+cloud. 
+Explain the Application 
+Development Life Cycle  
+● Identify Phases of the 
+Application 
+Development Life 
+Cycle. 
+● Describe Roles in each 
+of phases of the 
+Application 
+Development Life 
+Cycle. 
+ 
+
+
+===== PAGE 36 =====
+
+  
+  
+ 
+33 
+ 
+Computer Operator and Programming Assistant 
+ 
+Development Life Cycle.  
+ 
+To be selected either “Programming in Python” or “Programming in Java” as 
+Elective Module for COPA. 
+ 
+COPA - Elective Module – I                                       Programming in Python 
+ 
+Professional 
+Skill - 70 Hrs; 
+ 
+Professional 
+Knowledge -  
+30 Hrs. 
+Write programs 
+using Python 
+language.  
+Programming language (Python)  
+Use Python from command line  
+146. Install, set up the 
+environment & run Python.  
+147. Use Command Line and IDE to 
+create and execute a python 
+program.  
+Perform Operations using Data 
+Types and Operators  
+148. Write and test a python 
+program to demonstrate print 
+statement, comments, 
+different types of variables.  
+149. Write and test a python 
+program to perform data and 
+data type operations, string 
+operations, date, input and 
+output, output formatting 
+and operators.  
+150. Determine the sequence of 
+execution based on operator 
+precedence.  
+Control Flow with Decisions and 
+Loops 
+151. Construct and analyze code 
+segments that use branching 
+statements.  
+152. Construct and analyze code 
+segments that perform 
+iteration.  
+Document and Structure Code  
+153. Document code segments 
+using comments and 
+documentation strings.  
+154. Construct and analyze code 
+segments that include List 
+Programming language 
+(Python) 
+● Introduction to 
+Python History 
+● Features, Setting up 
+path Basic Syntax, 
+Comments, 
+Variable 
+● Different Data 
+Types  
+● Casting, string, 
+Boolean 
+● Python Operators  
+● Conditional 
+Statements 
+● Looping  
+● Control Statements, 
+String 
+Manipulation, Lists, 
+Tuple, sets 
+● Dictionaries 
+● Arrays 
+● Iterators, modules, 
+dates, math,  
+● Modules, Input and 
+Output. 
+ 
+
+
+===== PAGE 37 =====
+
+  
+  
+ 
+34 
+ 
+Computer Operator and Programming Assistant 
+ 
+comprehensions, tuple, set 
+and Dictionary 
+comprehensions. 
+ 
+Perform Operations Using Modules 
+and Tools  
+155. Perform basic operations 
+using built-in modules.  
+156. Solve complex computing 
+problems by using built-in 
+modules.  
+ 
+COPA - Elective Module – II                                       Programming in JAVA 
+Professional 
+Skill - 70 
+Hrs; 
+ 
+Professional 
+Knowledge 
+- 30 Hrs. 
+Writing programs 
+using JAVA. 
+Object Oriented Programming and 
+JAVA Language  
+1. Installing JAVA.  
+2. Setting the Class path.  
+3. Writing and Executing a 
+simple JAVA Program to 
+display “Hello”.  
+ 
+Demonstrate writing JAVA 
+programs:  
+4. Use of various data types in 
+JAVA.  
+5. Use of various operators in 
+JAVA.  
+6. Create and use of Local, 
+Instance and Class variables.  
+7. Read text from the 
+keyboard using scanner 
+class read text from the 
+keyboard using console 
+class.  
+Explain the following: 
+• Object  Oriented  
+Programming with Core 
+Java  
+• Java Programming 
+features  
+• JVM, Byte codes and 
+Class path  
+• Java Program 
+Development  
+• Compilation and 
+Execution of JAVA 
+programs  
+• Basic JAVA language 
+elements – keywords, 
+comments, data types 
+and variables.  
+• JAVA  Arithmetic,  
+Assignment, 
+Relational, Logical, 
+Increment / 
+Decrement operators 
+and expressions.  
+• JAVA String Operators  
+• JAVA Input and Output 
+streams, System in, 
+System out.  
+• Input using Scanner 
+
+
+===== PAGE 38 =====
+
+  
+  
+ 
+35 
+ 
+Computer Operator and Programming Assistant 
+ 
+class and Console class 
+methods. 
+JAVA Program Flow Control  
+Demonstrate writing JAVA 
+programs:  
+8. Use of the if and if … else 
+statements.  
+9. Use of the Switch 
+statement.  
+10. Use of the Do … While and 
+while – do loops.  
+11. Use of the For Loop.  
+12. Use of the Break and 
+Continue Keywords.  
+13. Use of the JAVA Numbers  
+Class methods.  
+14. Use of the JAVA Character 
+Class methods.  
+15. Use of the JAVA String Class 
+methods.  
+16. Create and use of arrays.  
+Explain the following:  
+• Decision making and 
+flow control using 
+if…then, if then else, 
+nested if, switch case 
+and the conditional 
+ternary operators in 
+JAVA.  
+• Loop control flow 
+using while – do, do – 
+while loops, for loop, 
+using the break, 
+continue statements.  
+• Terminating  the 
+ JAVA program.  
+• JAVA Number, 
+Character and String 
+Classes.  
+• Arrays in JAVA. 
+JAVA Classes, Overloading and  
+Inheritance  
+Demonstrate writing JAVA 
+programs:  
+17. Create and use of simple 
+classes, objects and 
+methods in JAVA.  
+18. Pass data and Objects to 
+Methods.  
+19. Return data and Objects 
+from Methods.  
+20. use of constructors in JAVA.  
+21. Create and use of 
+Overloaded methods in 
+JAVA.  
+ Explain the following: 
+  
+• JAVA Objects, Classes 
+and Methods.  
+• Passing data and 
+objects as parameters 
+to methods.  
+• Method Overloading.  
+• Constructors  and  
+Overloaded constructors.  
+• Inheritance in JAVA.  
+• Method Overriding in 
+JAVA. 
+
+
+===== PAGE 39 =====
+
+  
+  
+ 
+36 
+ 
+Computer Operator and Programming Assistant 
+ 
+22. Override methods in JAVA.  
+23. Create and use of Super 
+class, Sub class in JAVA.  
+Abstract Classes and Interfaces in 
+JAVA  
+Demonstrate writing JAVA 
+programs: 
+24. Create  and use virtual 
+methods.  
+25. Create abstract classes and  
+methods.  
+26. Create interfaces in JAVA.  
+27. Override methods in JAVA.  
+28. Create and implement an 
+interface.  
+29. Extend interfaces in JAVA.  
+30. Create and use a package in 
+JAVA.  
+Troubleshooting Java issues 
+Download and Install Java, Check 
+and Verify Java Configurations, Test 
+Java, Remove Old Versions of Java, 
+ Find Java version, Always 
+redirected to the java.com 
+download page.   
+Explain the following: 
+•      Concept of 
+Virtual methods.  
+• Concept of Abstract 
+classes and methods  
+• Features of Abstract 
+Classes  
+• JAVA Interfaces and 
+their advantages  
+• Method Overriding in 
+JAVA  
+• Polymorphism in JAVA  
+• Creating, 
+implementing and 
+extending interfaces  
+• Creating and using 
+Packages in JAVA. 
+Industrial Visit/Project work  
+Broad Area: 
+a) Create and host a web site of at least 6 web pages using JavaScript & CSS containing 
+interactive objects, functions etc.       
+b) Create a project with Excel on Payroll Systems.       
+c) Create a database with MySQL on Library management system. 
+d) Create project in Python/Java programming language. 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PAGE 40 =====
+
+  
+  
+ 
+37 
+ 
+Computer Operator and Programming Assistant 
+ 
+SYLLABUS FOR CORE SKILLS 
+1. Employability Skills (Common for all CTS trades) (120 Hrs) 
+ 
+Learning outcomes, assessment criteria, syllabus and Tool List of Core Skills subjects which is 
+common for a group of trades, provided separately in www.bharatskills.gov.in/ dgt.gov.in 
+  
+
+
+===== PAGE 41 =====
+
+  
+  
+ 
+38 
+ 
+Computer Operator and Programming Assistant 
+ 
+ 
+ 
+LIST OF TOOLS & EQUIPMENT 
+COMPUTER OPERATOR AND PROGRAMMING ASSISTANT (for Batch of 24 Candidates) 
+S No. Name of the Tools and Equipment Specification Quantity 
+A. Trainees Tools/ Equipment 
+1.  Desktop Computer CPU: 32/64 Bit, 7th Generation or higher, i3 
+or latest processor, Speed: 3 GHz or Higher. 
+RAM: 8 GB or higher, 1TB HDD/SDD, Wi-Fi 
+Enabled. Network Card: Integrated Gigabit 
+Ethernet, with USB Mouse, USB Keyboard 
+and Monitor (as available in the market). 
+Or  
+All in one PC 
+Licensed Operating System and Antivirus 
+compatible with trade related software.         
+24 Nos. 
+2.  Laptop 4th Gen Ci5 or higher Processor, 4GB RAM, 
+1TB Hard Disk, Win8/latest Preloaded 
+Licensed OS, 2GB Graphics Card, DVD Writer, 
+Standard Ports and Connectors. 
+01 No. 
+3.  Wi–Fi Router With Wireless Connectivity 01 No. 
+4.  Switch 24 Port 02 Nos. 
+5.  Structured cabling in Lab To enable working with Wired Networks for 
+Practical 
+As required 
+6.  Internet Connectivity Broadband connection with min. 2 Mbps 
+speed/Optical Fiber 
+As required 
+7.  Registered Domain At least 100 MB Web Space As required 
+8.  All in One printer  A4 size 01 No. 
+9.  Digital Web Cam High Resolution (3.1 Megapixel or higher) 04 Nos. 
+10.  DLP Projector with 
+Screen/Multimedia 
+Projector with 
+screen/Smart Interactive 
+Board/Smart TV 
+ 01 No. 
+11.  Online UPS  5 KVA 01 No. 
+12.  Crimping Tool RJ-45 05 Nos. 
+13.  Network Rack 4U for 24 ports   02 Nos. 
+14.  Digital Multimeters 3.5-digit handheld type. 04 Nos. 
+15.  Screwdriver Set Standard  04 Sets 
+16.  Mini Dongle for Bluetooth 
+devices Connection 
+USB 04 Nos. 
+17.  Headphone &mic. set Wired 05 Nos. 
+ANNEXURE-I 
+
+
+===== PAGE 42 =====
+
+  
+  
+ 
+39 
+ 
+Computer Operator and Programming Assistant 
+ 
+18.  Sound System 2:1  01 No. 
+19.  External Hard Disk 1 TB 02 Nos. 
+20.  Patch Panel 24 Port 02 Nos. 
+21.  LAN Tester UTP cat5 cable tester (RJ 45) 05 Nos. 
+22.  Punching Tool for punching RJ 45 socket with cat 5 cable 05 Nos. 
+B.  Software 
+23.  MS Office 2010 (Academic) or the latest version 
+available at the time of procurement 
+25 Licenses 
+24.  Antivirus for – clients / 
+workstations in profile 
+As required 25 Licenses 
+25.  Open Office or equivalent Latest version Open-source 
+software 
+26.  Python / Java JDK Latest Version Open-source 
+software 
+27.  GIMP or equivalent Latest version Open-source 
+software 
+28.  LINUX OS Latest version Open-source 
+software 
+29.  E Commerce Simulation 
+Software 
+Latest version Open-source 
+software 
+30.  Web Server HTTP Web server / XAMPP or any other 
+similar server 
+Open-source 
+software 
+31.  MySQL Latest version Open-source 
+software 
+C.  List Of Other Items/Furniture 
+32.  Chair and table for the 
+instructor 
+As required 01 each (for 
+classroom & 
+laboratory) 
+33.  Dual Desk or Chair and 
+Tables for Trainees 
+As required 12 / 24 Nos. 
+34.  Computer table/Work 
+benches 
+As required For 24 
+Computers 
+35.  Operators chair As required 24 Nos. 
+36.  Air conditioner As required As required  
+37.  White Board As required 01 No. 
+38.  Almirah As required 01 No. 
+39.  Fire Extinguisher  Arrange all proper NOCs and equipments from 
+Municipal/Competent authorities. 
+
+
+===== PAGE 43 =====
+
+    
+ 
+40 
+ 
+Computer Operator and Programming Assistant 
+ 
+ 
+The DGT sincerely acknowledges contributions of the Industries, State Directorates, Trade 
+Experts, Domain Experts, trainers of ITIs, NSTIs, faculties from universities and all others who 
+contributed in revising the curriculum. Special acknowledgement is extended by DGT to the 
+following expert members who had contributed immensely in this curriculum.     
+ 
+ 
+ 
+ 
+List of Expert Members contributed/ participated for finalizing the course curriculum of 
+Computer Operator and Programming Assistant trade on 13.01.2017 at CSTARI, Kolkata. 
+S No. Name & Designation Sh/Mr./Ms. Organization Mentor Council Designation 
+1.  DEEPANKAR MALLICK, 
+DDG (Trg.)  
+DGT, MSDE, New Delhi Chairman 
+2.  H. V. SAMVATSAR, 
+Director 
+CSTARI, Kolkata Secretary (Trade 
+Committee) 
+3.  SANJAY KUMAR 
+Joint Director of Trg. 
+CSTARI, Kolkata Member 
+4.  L. K. MUKHERJEE 
+Dy. Director of Trg. 
+CSTARI, Kolkata Member 
+5.  R. N. BADYOPADHYAYA 
+Chairman 
+Board of Studies & Skill, 
+WBSCT&VE&SD 
+Member 
+6.  AMALENDU JANA 
+Manager 
+TATA Communication Pvt. Ltd. 
+Ultadanga, Kolkata 
+Member 
+7.  NIRMALYA NATH 
+Asst. Director of Trg. 
+CSTARI, Kolkata Member 
+8.  BRINDABAN DAS 
+Asst. Director of Trg. 
+CSTARI, Kolkata Member 
+9.  Sk. ALTAF HOSSAIN 
+Training Officer 
+ATI Kolkata, Dasnagar, Howrah - 
+711105 
+Member 
+10.  D. W. PATNE, 
+Secretary/Principal 
+Association of Non Govt. ITI, 
+Maharastra 
+Member 
+11.  BUDHADITYA BISWAS 
+Training Officer 
+RDAT, Kolkata Member 
+12.  B. K. Nigam 
+Training Officer 
+CSTARI, Kokata Member 
+13.  SOMNATH B. SAPKAL, 
+Instructor 
+ITI Anudh, Pune, Maharastra Member 
+ANNEXURE-II 
+
+
+===== PAGE 44 =====
+
+    
+ 
+41 
+ 
+Computer Operator and Programming Assistant 
+ 
+MEMBERS OF SECTOR MENTOR COUNCIL 
+S 
+No. 
+Name of the member with 
+Post (Shri /Smt/Ms) Organisation Position in SMC 
+1 R Chandrasekaran, Chief 
+Executive, Technology & 
+Operations 
+Cognizant Technology Solutions India Pvt. 
+Ltd., 12th & 13th Floor, "A" wing, 
+Kensington Building, Hiranandani Business 
+Park, Powai, Mumbai - 400 076 
+Member 
+2 Srikantan Moorthy, SVP & 
+Head, Education & 
+Research 
+Infosys Electronics City, Hosur Road, 
+Bangalore 560 100 Member 
+3 Deepak Jain, Senior VP & 
+Global Head-Work Force 
+Planning 
+WIPRO, Doddakannelli, Sarjapur Road, 
+Bangalore - 560 035 Member 
+4 K. Ganesan 
+Vice President -Global Head 
+Talent Acquisition Group 
+TCS 
+TCS House, Raveline street 
+Fort, Mumbai - 400 001 
+TCS, TCS House, Raveline street, Fort, 
+Mumbai - 400 001 
+Member 
+5 Avinsh Vashishta, Chairman 
+& GU Managing Director 
+Accenture Services Pvt. Ltd., 71, 
+Cunningham Road, Bangalore – 560052 Member 
+6 Ravi Shankar B.  Mindtree Ltd, Global Village, RCVE Post, 
+Mysore Road, Bangalore 59 Member 
+7 Mr. Umesh Gupta, Network 
+of ICT Entrepreneurs and 
+Enterprises 
+USO House, USO Road, 6 Special 
+Institutional Area, New Delhi-110067 Member 
+8 Prof. S.C.  De Sarkar,  Indian Institute of Technology 
+Bhubaneswar, Bhubaneswar-751 013 Member 
+9 Dr. Arti Kashyup, Associate 
+Professor 
+Academic Block, Indian Institute of 
+Technology Mandi, PWD Rest House, Near 
+Bus Stand, Mandi - 175 001, Himachal 
+Pradesh 
+Member 
+10 Dr. Sanjeev Kumar Gupta, 
+Head, Technical Wing 
+National Institute of Electronics and 
+Information Technology, Electronics 
+Niketan, 6, CGO Complex, New Delhi 110 
+003 
+Chairman 
+11 Dr. B. Mahanty, Professor Indian Institute of Technology Kharagpur, Member 
+
+
+===== PAGE 45 =====
+
+    
+ 
+42 
+ 
+Computer Operator and Programming Assistant 
+ 
+Kharagpur, India - 721302  
+12 Dr. Narayanaswamy N S, 
+Associate Professor 
+D/o Computer Science and Engg 
+Indian Institute of Technology Madras 
+IIT P.O., Chennai 600 036 
+Member 
+13 Ms. Koushalya Barik,AD (VE) National Institute of Open Schooling, Noida Member 
+14 Prof. Ashis.K. Pani, 
+Professor, XLRI Jamshedpur 
+XLRI Jamshedpur Member 
+15 Shri S.K. Prasad National Institute of Open Schooling, Noida Member 
+16 P N Nayak, Head  - 
+Organizational Training 
+HCL Services Ltd., (A subsidiary of HCL 
+INFOSYSTEMS LTD.), Hyderabad  Campus, 
+Road No 2, Hardware Technology Park,  
+Kancha Imarat, Pahadi Shareef, Hyderabad 
+– 500005 
+Member 
+17 Hemant Darbadi, Ex. 
+Director 
+CDAC,  Pune University Campus, Pune-
+411007 Member 
+18 Arnab Bhattacharya, 
+Associate Professor 
+Department of Computer Science and 
+Engineering, IIT, Kanpur Member 
+19 Ms. Sheetal Chopra, Dy. 
+Director 
+NIELIT,Delhi, 2nd Floor Parshwanath Mero 
+Mall, Indralok Metro Station, New Delhi Member 
+20 Dr Vijayarajeswaran, 
+Managing Director VI Micro Systems Pvt. Ltd, Chennai Member 
+21 Pramod Tripathi, SEO National Institute of Open Schooling, Noida Member 
+22 Shri Naresh Chandra, Jt. 
+Director, DGET, HQ DGE&T Mentor  
+23 B.K. Singha, DDT CSTARI, Kolkata Representative of CSTARI 
+24 Shri Sundar Rajan, DPA Gr. 
+B NIMI, Chennai Representative of NIMI 
+25 Dr. M. Jayprakasan, DDT ATI, Chennai Champion Master Trainer 
+26 V. Babu, DDT DGET, New Delhi Member 
+27 K. Singh, DDT ATI, Ludhiana Member 
+28 Annapurna, TO ATI Hyderabad Member 
+29 S.K. Acharya, VI (DTP) NVTI, NOIDA Member 
+30 B.Biswas, VI COPA RVTI Kolkata Member 
+31 Sanjay Kr. Gupta, VI –COPA  RVTI Vadodara Member 
+32 Kunal Shanti Priya, VI  ITI, Daltonganj, Jharkhand Member 
+
+
+===== PAGE 46 =====
+
+    
+ 
+43 
+ 
+Computer Operator and Programming Assistant 
+ 
+33 Anwar Muhammed, VI RVTI, Trivendrum Member 
+34  Sunil. M.K. TO CTI, Chennai Member 
+35 Narmada, VI RVTI, Bangalore Member 
+36 Rohit Sama, ATO ITI Shantinagar, Hyderabad Member 
+37 J. Herman, Assistant 
+Training  Officer Govt. ITI (W), Nagarkoil, TN Member 
+38 P. Parthiban, Assistant 
+Training Officer (ITESM) Govt ITI(W),Salem, TN Member 
+39 S. Raja, ADT DET, Telangana Member 
+40 Mohd. Akram,  ITI, Shanthi Nagar, Hyderabad Member 
+41 Geeta Sikhen , VI RVTI, Panipat Member 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PAGE 47 =====
+
+    
+ 
+44 
+ 
+Computer Operator and Programming Assistant 
+ 
+ABBREVIATIONS 
+CTS Craftsmen Training Scheme 
+ATS Apprenticeship Training Scheme 
+CITS Craft Instructor Training Scheme 
+DGT Directorate General of Training 
+MSDE Ministry of Skill Development and Entrepreneurship 
+NTC National Trade Certificate 
+NAC National Apprenticeship Certificate 
+NCIC National Craft Instructor Certificate 
+LD Locomotor Disability 
+CP Cerebral Palsy 
+MD Multiple Disabilities 
+LV Low Vision 
+HH Hard of Hearing 
+ID Intellectual Disabilities 
+LC Leprosy Cured 
+SLD Specific Learning Disabilities 
+DW Dwarfism 
+MI Mental Illness 
+AA Acid Attack 
+PwD Person with disabilities 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PAGE 48 =====
+
+    
+ 
+45 
+ 
+Computer Operator and Programming Assistant 
+  
+ 
