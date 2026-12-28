@@ -1,0 +1,13 @@
+
+# Environment variables and passwords
+.env
+
+# Python virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Temporary files
+*.log

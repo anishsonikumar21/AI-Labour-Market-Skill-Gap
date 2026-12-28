@@ -1,0 +1,20 @@
+job_id,skill_id,skill_name,category,matched_phrase,extraction_method
+J001,SK001,Python,Programming,Python,Dictionary Matching
+J001,SK002,SQL,Database,SQL,Dictionary Matching
+J002,SK001,Python,Programming,Python,Dictionary Matching
+J002,SK002,SQL,Database,SQL,Dictionary Matching
+J002,SK005,Data Visualization,Data Analytics,Data Visualization,Dictionary Matching
+J002,SK006,Excel,Data Analytics,Excel,Dictionary Matching
+J003,SK001,Python,Programming,Python,Dictionary Matching
+J003,SK003,Machine Learning,AI/ML,machine learning,Dictionary Matching
+J003,SK013,Scikit-learn,AI/ML,Scikit-learn,Dictionary Matching
+J004,SK007,AWS,Cloud,AWS,Dictionary Matching
+J004,SK008,Linux,Operating Systems,Linux,Dictionary Matching
+J004,SK009,Networking,Networking,Networking,Dictionary Matching
+J005,SK001,Python,Programming,Python,Dictionary Matching
+J005,SK010,HTML,Web Development,HTML,Dictionary Matching
+J005,SK011,CSS,Web Development,CSS,Dictionary Matching
+J005,SK012,JavaScript,Programming,javascript,Dictionary Matching
+J006,SK001,Python,Programming,Python,Dictionary Matching
+J006,SK003,Machine Learning,AI/ML,machine learning,Dictionary Matching
+J006,SK004,Deep Learning,AI/ML,Deep Learning,Dictionary Matching

@@ -1,0 +1,7 @@
+job_id,job_title,source,job_description,state,district,posted_date,source_url
+J001,Python Developer,DEMO,Python programming and SQL skills required,Gujarat,Ahmedabad,2026-12-01,
+J002,Data Analyst,DEMO,Excel Python SQL and data visualization skills,Gujarat,Surat,2026-12-02,
+J003,ML Engineer,DEMO,Machine learning Python and scikit-learn experience,Maharashtra,Mumbai,2026-12-03,
+J004,Cloud Engineer,DEMO,AWS cloud Linux and networking knowledge required,Gujarat,Vadodara,2026-12-04,
+J005,Web Developer,DEMO,HTML CSS JavaScript and Python knowledge,Uttar Pradesh,Lucknow,2026-12-05,
+J006,AI Developer,DEMO,Python deep learning and machine learning skills,Gujarat,Ahmedabad,2026-12-06,
